@@ -1,0 +1,327 @@
+{
+  "artifacts": {
+    "grounding": [],
+    "plan_source": "deterministic",
+    "pre_research_flags_present": false,
+    "resolved": {
+      "context": "",
+      "entity": "site:news.ycombinator.com \"Show HN\" \"mobile app\"",
+      "github_repos": [],
+      "github_user": "",
+      "subreddits": [],
+      "x_handle": ""
+    }
+  },
+  "clusters": [
+    {
+      "candidate_ids": [
+        "https://tiktok.com/@ruil031/video/7711662229686324493"
+      ],
+      "cluster_id": "cluster-1",
+      "representative_ids": [
+        "https://tiktok.com/@ruil031/video/7711662229686324493"
+      ],
+      "score": 0.0,
+      "sources": [
+        "tiktok"
+      ],
+      "title": "#capcut #Have you ever wondered how to pull off the viral breaking\u2011news TV prank on your family members \ud83d\udcfa? In this video, I show you exactly",
+      "uncertainty": "single-source"
+    },
+    {
+      "candidate_ids": [
+        "https://tiktok.com/@secret_123.58/video/7707070830697565460"
+      ],
+      "cluster_id": "cluster-2",
+      "representative_ids": [
+        "https://tiktok.com/@secret_123.58/video/7707070830697565460"
+      ],
+      "score": 0.0,
+      "sources": [
+        "tiktok"
+      ],
+      "title": "#CapCut",
+      "uncertainty": "single-source"
+    }
+  ],
+  "errors_by_source": {},
+  "generated_at": "2026-12-06T12:59:11.911856+00:00",
+  "items_by_source": {
+    "instagram": [],
+    "tiktok": [
+      {
+        "author": "ruil031",
+        "body": "#capcut #Have you ever wondered how to pull off the viral breaking\u2011news TV prank on your family members \ud83d\udcfa? In this video, I show you exactly how I pranked my family and friends with an ultra\u2011realistic fake live\u2011news clip and got their hilarious, unexpected reactions\ud83d\ude02. If you want to make your own fake\u2011news prank at home for free, this complete step\u2011by\u2011step tutorial covers everything you need. I will recommend great free mobile apps, editable fake\u2011news prank templates, funny fake\u2011news reporter ideas, and the trending fake\u2011news prank filter in CapCut. We will also go over how to do the popular wanted\u2011news prank, and look through a compilation of hyper\u2011realistic AI prank clips for inspiration! No paid software is required! You can quickly and easily create a convincing TV\u2011style fake breaking\u2011news video to surprise your parents, grandparents or friends. \ud83d\udcf0 What you will learn in this video: \u2011 How to make a breaking\u2011news TV prank \u2011 Free apps for creating fake\u2011news pranks \u2011 Full CapCut tutorial for the fake\u2011news prank \u2011 Guide to fake\u2011news prank templates \u2011 Wanted\u2011news prank tutorial \u2011 Realistic AI prank\u2011makingideas #Howtodothefakenewsprank#fakenews#prank",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 0,
+          "likes": 20,
+          "shares": 2,
+          "views": 307
+        },
+        "engagement_score": 100,
+        "freshness": 60,
+        "item_id": "TK9",
+        "local_rank_score": 0.3345,
+        "local_relevance": 0.13,
+        "metadata": {
+          "hashtags": [
+            "capcut",
+            "have",
+            "howtodothefakenewsprank",
+            "fakenews",
+            "prank"
+          ],
+          "top_comments": []
+        },
+        "published_at": "2026-11-24",
+        "relevance_hint": 0.19,
+        "snippet": "#capcut #Have you ever wondered how to pull off the viral breaking\u2011news TV prank on your family members \ud83d\udcfa? In this video, I show you exactly how I pranked my family and friends with an ultra\u2011realistic fake live\u2011news clip and got their hilarious, unexpected reactions\ud83d\ude02. If you want to make your own fake\u2011news prank at home for free, this complete step\u2011by\u2011step tutorial covers everything you need. I will recommend great free mobile apps, editable fake\u2011news prank templates, funny fake\u2011news reporter ideas, and the trending fake\u2011news prank filter in CapCut. We will also go over how to do the popular wanted\u2011news prank, and look through a compilation of hyper\u2011realistic AI prank",
+        "source": "tiktok",
+        "source_quality": 0.58,
+        "title": "#capcut #Have you ever wondered how to pull off the viral breaking\u2011news TV prank on your family members \ud83d\udcfa? In this video, I show you exactly",
+        "url": "https://www.tiktok.com/@ruil031/video/7711662229686324493",
+        "why_relevant": "TikTok: #capcut #Have you ever wondered how to pull off the viral br"
+      },
+      {
+        "author": "secret_123.58",
+        "body": "#CapCut",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 0,
+          "likes": 5,
+          "shares": 0,
+          "views": 158
+        },
+        "engagement_score": 38,
+        "freshness": 19,
+        "item_id": "TK10",
+        "local_rank_score": 0.0855,
+        "local_relevance": 0.0,
+        "metadata": {
+          "hashtags": [
+            "capcut"
+          ],
+          "top_comments": []
+        },
+        "published_at": "2026-11-12",
+        "relevance_hint": 0.0,
+        "snippet": "#CapCut",
+        "source": "tiktok",
+        "source_quality": 0.58,
+        "title": "#CapCut",
+        "url": "https://www.tiktok.com/@secret_123.58/video/7707070830697565460",
+        "why_relevant": "TikTok: #CapCut"
+      }
+    ]
+  },
+  "provider_runtime": {
+    "planner_model": "google/gemini-flash-2.0",
+    "reasoning_provider": "openrouter",
+    "rerank_model": "google/gemini-flash-2.0",
+    "x_search_backend": "bird"
+  },
+  "query_plan": {
+    "cluster_mode": "story",
+    "freshness_mode": "strict_recent",
+    "intent": "breaking_news",
+    "notes": [
+      "fallback-plan (LLM error: HTTPError)"
+    ],
+    "raw_topic": "site:news.ycombinator.com \"Show HN\" \"mobile app\"",
+    "source_weights": {
+      "instagram": 0.5,
+      "tiktok": 0.5
+    },
+    "subqueries": [
+      {
+        "label": "primary",
+        "ranking_query": "What recent evidence from the last 30 days is most relevant to site:news.ycombinator.com \"Show HN\" \"mobile app\"?",
+        "search_query": "site:news.ycombinator.com \"show hn\" \"mobile app\"",
+        "sources": [
+          "tiktok",
+          "instagram"
+        ],
+        "weight": 0.5882352941176471
+      },
+      {
+        "label": "reaction",
+        "ranking_query": "What new reactions or follow-up reporting from the last 30 days matter for site:news.ycombinator.com \"Show HN\" \"mobile app\"?",
+        "search_query": "site:news.ycombinator.com \"show hn\" \"mobile app\" reaction update",
+        "sources": [
+          "tiktok",
+          "instagram"
+        ],
+        "weight": 0.4117647058823529
+      }
+    ]
+  },
+  "range_from": "2026-11-06",
+  "range_to": "2026-12-06",
+  "ranked_candidates": [
+    {
+      "candidate_id": "https://tiktok.com/@ruil031/video/7711662229686324493",
+      "cluster_id": "cluster-1",
+      "engagement": 100,
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 60,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 50,
+      "item_id": "TK9",
+      "local_relevance": 0.13,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "TK9",
+            "native_rank": 1,
+            "source": "tiktok",
+            "subquery_label": "primary"
+          },
+          {
+            "item_id": "TK9",
+            "native_rank": 1,
+            "source": "tiktok",
+            "subquery_label": "reaction"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:tiktok": 1,
+        "reaction:tiktok": 1
+      },
+      "rerank_score": 1.9000000000000021,
+      "rrf_score": 0.00819672131147541,
+      "snippet": "#capcut #Have you ever wondered how to pull off the viral breaking\u2011news TV prank on your family members \ud83d\udcfa? In this video, I show you exactly how I pranked my family and friends with an ultra\u2011realistic fake live\u2011news clip and got their hilarious, unexpected reactions\ud83d\ude02. If you want to make your own fake\u2011news prank at home for free, this complete step\u2011by\u2011step tutorial covers everything you need. I will recommend great free mobile apps, editable fake\u2011news prank templates, funny fake\u2011news reporter ideas, and the trending fake\u2011news prank filter in CapCut. We will also go over how to do the popular wanted\u2011news prank, and look through a compilation of hyper\u2011realistic AI prank",
+      "source": "tiktok",
+      "source_items": [
+        {
+          "author": "ruil031",
+          "body": "#capcut #Have you ever wondered how to pull off the viral breaking\u2011news TV prank on your family members \ud83d\udcfa? In this video, I show you exactly how I pranked my family and friends with an ultra\u2011realistic fake live\u2011news clip and got their hilarious, unexpected reactions\ud83d\ude02. If you want to make your own fake\u2011news prank at home for free, this complete step\u2011by\u2011step tutorial covers everything you need. I will recommend great free mobile apps, editable fake\u2011news prank templates, funny fake\u2011news reporter ideas, and the trending fake\u2011news prank filter in CapCut. We will also go over how to do the popular wanted\u2011news prank, and look through a compilation of hyper\u2011realistic AI prank clips for inspiration! No paid software is required! You can quickly and easily create a convincing TV\u2011style fake breaking\u2011news video to surprise your parents, grandparents or friends. \ud83d\udcf0 What you will learn in this video: \u2011 How to make a breaking\u2011news TV prank \u2011 Free apps for creating fake\u2011news pranks \u2011 Full CapCut tutorial for the fake\u2011news prank \u2011 Guide to fake\u2011news prank templates \u2011 Wanted\u2011news prank tutorial \u2011 Realistic AI prank\u2011makingideas #Howtodothefakenewsprank#fakenews#prank",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 0,
+            "likes": 20,
+            "shares": 2,
+            "views": 307
+          },
+          "engagement_score": 100,
+          "freshness": 60,
+          "item_id": "TK9",
+          "local_rank_score": 0.3345,
+          "local_relevance": 0.13,
+          "metadata": {
+            "hashtags": [
+              "capcut",
+              "have",
+              "howtodothefakenewsprank",
+              "fakenews",
+              "prank"
+            ],
+            "top_comments": []
+          },
+          "published_at": "2026-11-24",
+          "relevance_hint": 0.19,
+          "snippet": "#capcut #Have you ever wondered how to pull off the viral breaking\u2011news TV prank on your family members \ud83d\udcfa? In this video, I show you exactly how I pranked my family and friends with an ultra\u2011realistic fake live\u2011news clip and got their hilarious, unexpected reactions\ud83d\ude02. If you want to make your own fake\u2011news prank at home for free, this complete step\u2011by\u2011step tutorial covers everything you need. I will recommend great free mobile apps, editable fake\u2011news prank templates, funny fake\u2011news reporter ideas, and the trending fake\u2011news prank filter in CapCut. We will also go over how to do the popular wanted\u2011news prank, and look through a compilation of hyper\u2011realistic AI prank",
+          "source": "tiktok",
+          "source_quality": 0.58,
+          "title": "#capcut #Have you ever wondered how to pull off the viral breaking\u2011news TV prank on your family members \ud83d\udcfa? In this video, I show you exactly",
+          "url": "https://www.tiktok.com/@ruil031/video/7711662229686324493",
+          "why_relevant": "TikTok: #capcut #Have you ever wondered how to pull off the viral br"
+        }
+      ],
+      "source_quality": 0.58,
+      "sources": [
+        "tiktok"
+      ],
+      "subquery_labels": [
+        "primary",
+        "reaction"
+      ],
+      "title": "#capcut #Have you ever wondered how to pull off the viral breaking\u2011news TV prank on your family members \ud83d\udcfa? In this video, I show you exactly",
+      "url": "https://www.tiktok.com/@ruil031/video/7711662229686324493"
+    },
+    {
+      "candidate_id": "https://tiktok.com/@secret_123.58/video/7707070830697565460",
+      "cluster_id": "cluster-2",
+      "engagement": 38,
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 19,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 67.75,
+      "item_id": "TK10",
+      "local_relevance": 0.0,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "TK10",
+            "native_rank": 2,
+            "source": "tiktok",
+            "subquery_label": "primary"
+          },
+          {
+            "item_id": "TK10",
+            "native_rank": 2,
+            "source": "tiktok",
+            "subquery_label": "reaction"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:tiktok": 2,
+        "reaction:tiktok": 2
+      },
+      "rerank_score": 0.0,
+      "rrf_score": 0.008064516129032258,
+      "snippet": "#CapCut",
+      "source": "tiktok",
+      "source_items": [
+        {
+          "author": "secret_123.58",
+          "body": "#CapCut",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 0,
+            "likes": 5,
+            "shares": 0,
+            "views": 158
+          },
+          "engagement_score": 38,
+          "freshness": 19,
+          "item_id": "TK10",
+          "local_rank_score": 0.0855,
+          "local_relevance": 0.0,
+          "metadata": {
+            "hashtags": [
+              "capcut"
+            ],
+            "top_comments": []
+          },
+          "published_at": "2026-11-12",
+          "relevance_hint": 0.0,
+          "snippet": "#CapCut",
+          "source": "tiktok",
+          "source_quality": 0.58,
+          "title": "#CapCut",
+          "url": "https://www.tiktok.com/@secret_123.58/video/7707070830697565460",
+          "why_relevant": "TikTok: #CapCut"
+        }
+      ],
+      "source_quality": 0.58,
+      "sources": [
+        "tiktok"
+      ],
+      "subquery_labels": [
+        "primary",
+        "reaction"
+      ],
+      "title": "#CapCut",
+      "url": "https://www.tiktok.com/@secret_123.58/video/7707070830697565460"
+    }
+  ],
+  "topic": "site:news.ycombinator.com \"Show HN\" \"mobile app\"",
+  "warnings": [
+    "Evidence is thin for this topic."
+  ]
+}

@@ -1,0 +1,319 @@
+{
+  "artifacts": {
+    "grounding": [],
+    "plan_source": "deterministic",
+    "pre_research_flags_present": false,
+    "resolved": {
+      "context": "",
+      "entity": "site:news.ycombinator.com \"Ask HN\" \"is there an app\"",
+      "github_repos": [],
+      "github_user": "",
+      "subreddits": [],
+      "x_handle": ""
+    }
+  },
+  "clusters": [
+    {
+      "candidate_ids": [
+        "https://tiktok.com/@brycent_/video/7712509882334727454"
+      ],
+      "cluster_id": "cluster-1",
+      "representative_ids": [
+        "https://tiktok.com/@brycent_/video/7712509882334727454"
+      ],
+      "score": 0.0,
+      "sources": [
+        "tiktok"
+      ],
+      "title": "This Y Combinator-backed startup is building the search engine API for the real world, so AI agents can properly search any location on the",
+      "uncertainty": "single-source"
+    },
+    {
+      "candidate_ids": [
+        "https://tiktok.com/@sophiebuona/video/7714775479307259137"
+      ],
+      "cluster_id": "cluster-2",
+      "representative_ids": [
+        "https://tiktok.com/@sophiebuona/video/7714775479307259137"
+      ],
+      "score": 0.0,
+      "sources": [
+        "tiktok"
+      ],
+      "title": "It\u2019s YC demo day! Here\u2019s what to know about the Fall 2026 batch. #ycombinator #demoday #founders",
+      "uncertainty": "single-source"
+    }
+  ],
+  "errors_by_source": {},
+  "generated_at": "2026-12-06T12:59:49.418579+00:00",
+  "items_by_source": {
+    "instagram": [],
+    "tiktok": [
+      {
+        "author": "sophiebuona",
+        "body": "It\u2019s YC demo day! Here\u2019s what to know about the Fall 2026 batch. #ycombinator #demoday #founders\nToday's y C Demo Day for the Fall 2026 batch. Here are some key takeaways on the companies in this batch. First, the big picture. There are over 200 companies. The largest group by far is vertical AI software companies, then robotics and physical AI, then AI native services, and just below that, infrastructure for AI agents. After that comes health training, data for AI, energy and defense. Now the biggest story, though not a new one, is vertical AI. Over 70 companies are building AI for one specific industry. If you add the AI native firms doing the work itself, that's almost half the batch and it's getting really niche. Companies in it include ones that write expert witnesses for you and an operating system specifically for construction. Like I said, this isn't necessarily new news. Vertical AI has been about three in 10 companies in every batch for the past two years. So it's not a spike. It's more of a representation overall of the momentum around vertical AI application use cases. An interesting trend is there's a whole wave of companies building for AI agents, not people. Some build computers for agents to run on, some build websites designed for agents to read them instead of humans. One is basically Slack for your team's agents. Tools for agents has shown up in every batch for the past two years, but this is by far the most that we've seen in one batch as agents continuously do more And more work. Somebody's got to build their tools. Another trend in the batch, AI is leaving the screen. Robotics is having a moment. In early 2025, robots were about one in 40 y C companies. Now it's closer to one in 10, more than triple in under two years. There are companies building humanoids that restock store shelves, robots built to care for people and companies that make the motors that robots run on. And this one is brand new. In 2025, y C barely had any companies building new a I hardware. This batch has seven. There are two a I phones. There's a bracelet that remembers your day, glasses that read your brain through eye movements, and a way to talk to your computer without making a sound. And if you look at this trend, screens may not be the way that we talk to AI for much longer. Two more categories. Surging energy used to barely be a category 0 to 3% kind of thing. This time it's 6%. And half of those companies exist to power AI itself with gas turbines for data centers and offshore data centers powered by wind. Defense and space have roughly doubled their share. This batch has reusable rockets with $3.8 billion in reservations. A company building a replacement for GPS and drones that can fly and swim. Then there's the long tail and it's full of good stuff. Finance has 18 companies and almost all of them sell to...",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 3,
+          "likes": 74,
+          "shares": 2,
+          "views": 956
+        },
+        "engagement_score": 48,
+        "freshness": 86,
+        "item_id": "TK2",
+        "local_rank_score": 0.41250000000000003,
+        "local_relevance": 0.23,
+        "metadata": {
+          "hashtags": [
+            "ycombinator",
+            "demoday",
+            "founders"
+          ],
+          "top_comments": []
+        },
+        "published_at": "2026-12-02",
+        "relevance_hint": 0.19,
+        "snippet": "Today's y C Demo Day for the Fall 2026 batch. Here are some key takeaways on the companies in this batch. First, the big picture. There are over 200 companies. The largest group by far is vertical AI software companies, then robotics and physical AI, then AI native services, and just below that, infrastructure for AI agents. After that comes health training, data for AI, energy and defense. Now the biggest story, though not a new one, is vertical AI. Over 70 companies are building AI for one specific industry. If you add the AI native firms doing the work itself, that's almost half the batch and it's getting really niche. Companies in it include ones that write expert witnesses...",
+        "source": "tiktok",
+        "source_quality": 0.58,
+        "title": "It\u2019s YC demo day! Here\u2019s what to know about the Fall 2026 batch. #ycombinator #demoday #founders",
+        "url": "https://www.tiktok.com/@sophiebuona/video/7714775479307259137",
+        "why_relevant": "TikTok: It\u2019s YC demo day! Here\u2019s what to know about the Fall 2026 ba"
+      },
+      {
+        "author": "brycent_",
+        "body": "This Y Combinator-backed startup is building the search engine API for the real world, so AI agents can properly search any location on the map. Mireye (mireye.com)  Mireye is building the infrastructure that powers agents to make decisions and act in the real world. They are building one API and MCP to connect agents to the physical world with accurate data enrichment signals and tools.  Their mission is to index every inch of the Earth and make it as queryable as the web.  Startup founder pitches Brycent at Y Combinator Demo Day. And this will allow AI agents to search any part of the physical world in real time at light speed.\nSearch engine for the real world. For every single location. You're trying to create an API for? Exactly. So you're a YC startup founder, correct? Can you pitch me your startup? So building search engine for the physical world. We give AI agents accurate real world data and tools to make decisions. And we are also indexing billions of data points across every U S. Location so AI agents can access it. Search engine for the real world? For every single location, every step, every foot on the planet. You're trying to create an API for? Exactly. For now, we are covering U S, but our goal is to index every inch of the earth and make it as queryable as the web. What is the value in indexing every piece of the earth? We already have, like, a Google Maps and ways and all these things. Those platforms are built for humans. We're building it for agent scale. Like, agents are not going to look at maps and make decisions. They need an E P I, and that's what we're solving for. What made you come up with this idea? And how difficult is it to map the entire world? Yeah, it was from a problem I felt myself. Before this, I was building agents for construction risk, and there was so much data I had to collect from the ground, look at, like, fragmented sources and county portals, and figure out what's on the ground and what's around it. If I solve the infra problem, everyone can build on top of it for their use case, and that's what we've seen. Like, we have two and a half million queries in just eight weeks. Wow. What are some of the use cases that you guys are seeing from these queries? Data center site selection is the biggest one. Figuring out where power is connected to the land is our biggest. So you provide data for everything that is on that plot of land? Everything. Every pipe, every energy grid, all of it? Yes. Where are the transmission lines? How far is it from your parcel? Sewer data? Sewer is, like, one of the toughest things to find out, and we literally call county contractors, and we ask them for old pdfs, and then we normalize it. If I'm somebody who needs information on every step of the United States, where should I go today? Mireye.com. M I R E Y E dot com, bro. Thank you so much.",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 22,
+          "likes": 819,
+          "shares": 72,
+          "views": 16950
+        },
+        "engagement_score": 100,
+        "freshness": 66,
+        "item_id": "TK1",
+        "local_rank_score": 0.38850000000000007,
+        "local_relevance": 0.19,
+        "metadata": {
+          "hashtags": [],
+          "top_comments": []
+        },
+        "published_at": "2026-11-26",
+        "relevance_hint": 0.09,
+        "snippet": "Search engine for the real world. For every single location. You're trying to create an API for? Exactly. So you're a YC startup founder, correct? Can you pitch me your startup? So building search engine for the physical world. We give AI agents accurate real world data and tools to make decisions. And we are also indexing billions of data points across every U S. Location so AI agents can access it. Search engine for the real world? For every single location, every step, every foot on the planet. You're trying to create an API for? Exactly. For now, we are covering U S, but our goal is to index every inch of the earth and make it as queryable...",
+        "source": "tiktok",
+        "source_quality": 0.58,
+        "title": "This Y Combinator-backed startup is building the search engine API for the real world, so AI agents can properly search any location on the",
+        "url": "https://www.tiktok.com/@brycent_/video/7712509882334727454",
+        "why_relevant": "TikTok: This Y Combinator-backed startup is building the search engi"
+      }
+    ]
+  },
+  "provider_runtime": {
+    "planner_model": "google/gemini-flash-2.0",
+    "reasoning_provider": "openrouter",
+    "rerank_model": "google/gemini-flash-2.0",
+    "x_search_backend": "bird"
+  },
+  "query_plan": {
+    "cluster_mode": "story",
+    "freshness_mode": "strict_recent",
+    "intent": "breaking_news",
+    "notes": [
+      "fallback-plan (LLM error: HTTPError)"
+    ],
+    "raw_topic": "site:news.ycombinator.com \"Ask HN\" \"is there an app\"",
+    "source_weights": {
+      "instagram": 0.5,
+      "tiktok": 0.5
+    },
+    "subqueries": [
+      {
+        "label": "primary",
+        "ranking_query": "What recent evidence from the last 30 days is most relevant to site:news.ycombinator.com \"Ask HN\" \"is there an app\", especially about site:news.ycombinator.com \"ask hn\" \"is there app\"?",
+        "search_query": "site:news.ycombinator.com \"ask hn\" \"is there app\"",
+        "sources": [
+          "tiktok",
+          "instagram"
+        ],
+        "weight": 0.5882352941176471
+      },
+      {
+        "label": "reaction",
+        "ranking_query": "What new reactions or follow-up reporting from the last 30 days matter for site:news.ycombinator.com \"Ask HN\" \"is there an app\"?",
+        "search_query": "site:news.ycombinator.com \"ask hn\" \"is there app\" reaction update",
+        "sources": [
+          "tiktok",
+          "instagram"
+        ],
+        "weight": 0.4117647058823529
+      }
+    ]
+  },
+  "range_from": "2026-11-06",
+  "range_to": "2026-12-06",
+  "ranked_candidates": [
+    {
+      "candidate_id": "https://tiktok.com/@brycent_/video/7712509882334727454",
+      "cluster_id": "cluster-1",
+      "engagement": 100,
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 66,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 40,
+      "item_id": "TK1",
+      "local_relevance": 0.19,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "TK1",
+            "native_rank": 2,
+            "source": "tiktok",
+            "subquery_label": "primary"
+          },
+          {
+            "item_id": "TK1",
+            "native_rank": 2,
+            "source": "tiktok",
+            "subquery_label": "reaction"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:tiktok": 2,
+        "reaction:tiktok": 2
+      },
+      "rerank_score": 7.299999999999997,
+      "rrf_score": 0.008064516129032258,
+      "snippet": "Search engine for the real world. For every single location. You're trying to create an API for? Exactly. So you're a YC startup founder, correct? Can you pitch me your startup? So building search engine for the physical world. We give AI agents accurate real world data and tools to make decisions. And we are also indexing billions of data points across every U S. Location so AI agents can access it. Search engine for the real world? For every single location, every step, every foot on the planet. You're trying to create an API for? Exactly. For now, we are covering U S, but our goal is to index every inch of the earth and make it as queryable...",
+      "source": "tiktok",
+      "source_items": [
+        {
+          "author": "brycent_",
+          "body": "This Y Combinator-backed startup is building the search engine API for the real world, so AI agents can properly search any location on the map. Mireye (mireye.com)  Mireye is building the infrastructure that powers agents to make decisions and act in the real world. They are building one API and MCP to connect agents to the physical world with accurate data enrichment signals and tools.  Their mission is to index every inch of the Earth and make it as queryable as the web.  Startup founder pitches Brycent at Y Combinator Demo Day. And this will allow AI agents to search any part of the physical world in real time at light speed.\nSearch engine for the real world. For every single location. You're trying to create an API for? Exactly. So you're a YC startup founder, correct? Can you pitch me your startup? So building search engine for the physical world. We give AI agents accurate real world data and tools to make decisions. And we are also indexing billions of data points across every U S. Location so AI agents can access it. Search engine for the real world? For every single location, every step, every foot on the planet. You're trying to create an API for? Exactly. For now, we are covering U S, but our goal is to index every inch of the earth and make it as queryable as the web. What is the value in indexing every piece of the earth? We already have, like, a Google Maps and ways and all these things. Those platforms are built for humans. We're building it for agent scale. Like, agents are not going to look at maps and make decisions. They need an E P I, and that's what we're solving for. What made you come up with this idea? And how difficult is it to map the entire world? Yeah, it was from a problem I felt myself. Before this, I was building agents for construction risk, and there was so much data I had to collect from the ground, look at, like, fragmented sources and county portals, and figure out what's on the ground and what's around it. If I solve the infra problem, everyone can build on top of it for their use case, and that's what we've seen. Like, we have two and a half million queries in just eight weeks. Wow. What are some of the use cases that you guys are seeing from these queries? Data center site selection is the biggest one. Figuring out where power is connected to the land is our biggest. So you provide data for everything that is on that plot of land? Everything. Every pipe, every energy grid, all of it? Yes. Where are the transmission lines? How far is it from your parcel? Sewer data? Sewer is, like, one of the toughest things to find out, and we literally call county contractors, and we ask them for old pdfs, and then we normalize it. If I'm somebody who needs information on every step of the United States, where should I go today? Mireye.com. M I R E Y E dot com, bro. Thank you so much.",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 22,
+            "likes": 819,
+            "shares": 72,
+            "views": 16950
+          },
+          "engagement_score": 100,
+          "freshness": 66,
+          "item_id": "TK1",
+          "local_rank_score": 0.38850000000000007,
+          "local_relevance": 0.19,
+          "metadata": {
+            "hashtags": [],
+            "top_comments": []
+          },
+          "published_at": "2026-11-26",
+          "relevance_hint": 0.09,
+          "snippet": "Search engine for the real world. For every single location. You're trying to create an API for? Exactly. So you're a YC startup founder, correct? Can you pitch me your startup? So building search engine for the physical world. We give AI agents accurate real world data and tools to make decisions. And we are also indexing billions of data points across every U S. Location so AI agents can access it. Search engine for the real world? For every single location, every step, every foot on the planet. You're trying to create an API for? Exactly. For now, we are covering U S, but our goal is to index every inch of the earth and make it as queryable...",
+          "source": "tiktok",
+          "source_quality": 0.58,
+          "title": "This Y Combinator-backed startup is building the search engine API for the real world, so AI agents can properly search any location on the",
+          "url": "https://www.tiktok.com/@brycent_/video/7712509882334727454",
+          "why_relevant": "TikTok: This Y Combinator-backed startup is building the search engi"
+        }
+      ],
+      "source_quality": 0.58,
+      "sources": [
+        "tiktok"
+      ],
+      "subquery_labels": [
+        "primary",
+        "reaction"
+      ],
+      "title": "This Y Combinator-backed startup is building the search engine API for the real world, so AI agents can properly search any location on the",
+      "url": "https://www.tiktok.com/@brycent_/video/7712509882334727454"
+    },
+    {
+      "candidate_id": "https://tiktok.com/@sophiebuona/video/7714775479307259137",
+      "cluster_id": "cluster-2",
+      "engagement": 48,
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 86,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 40,
+      "item_id": "TK2",
+      "local_relevance": 0.23,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "TK2",
+            "native_rank": 1,
+            "source": "tiktok",
+            "subquery_label": "primary"
+          },
+          {
+            "item_id": "TK2",
+            "native_rank": 1,
+            "source": "tiktok",
+            "subquery_label": "reaction"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:tiktok": 1,
+        "reaction:tiktok": 1
+      },
+      "rerank_score": 14.099999999999994,
+      "rrf_score": 0.00819672131147541,
+      "snippet": "Today's y C Demo Day for the Fall 2026 batch. Here are some key takeaways on the companies in this batch. First, the big picture. There are over 200 companies. The largest group by far is vertical AI software companies, then robotics and physical AI, then AI native services, and just below that, infrastructure for AI agents. After that comes health training, data for AI, energy and defense. Now the biggest story, though not a new one, is vertical AI. Over 70 companies are building AI for one specific industry. If you add the AI native firms doing the work itself, that's almost half the batch and it's getting really niche. Companies in it include ones that write expert witnesses...",
+      "source": "tiktok",
+      "source_items": [
+        {
+          "author": "sophiebuona",
+          "body": "It\u2019s YC demo day! Here\u2019s what to know about the Fall 2026 batch. #ycombinator #demoday #founders\nToday's y C Demo Day for the Fall 2026 batch. Here are some key takeaways on the companies in this batch. First, the big picture. There are over 200 companies. The largest group by far is vertical AI software companies, then robotics and physical AI, then AI native services, and just below that, infrastructure for AI agents. After that comes health training, data for AI, energy and defense. Now the biggest story, though not a new one, is vertical AI. Over 70 companies are building AI for one specific industry. If you add the AI native firms doing the work itself, that's almost half the batch and it's getting really niche. Companies in it include ones that write expert witnesses for you and an operating system specifically for construction. Like I said, this isn't necessarily new news. Vertical AI has been about three in 10 companies in every batch for the past two years. So it's not a spike. It's more of a representation overall of the momentum around vertical AI application use cases. An interesting trend is there's a whole wave of companies building for AI agents, not people. Some build computers for agents to run on, some build websites designed for agents to read them instead of humans. One is basically Slack for your team's agents. Tools for agents has shown up in every batch for the past two years, but this is by far the most that we've seen in one batch as agents continuously do more And more work. Somebody's got to build their tools. Another trend in the batch, AI is leaving the screen. Robotics is having a moment. In early 2025, robots were about one in 40 y C companies. Now it's closer to one in 10, more than triple in under two years. There are companies building humanoids that restock store shelves, robots built to care for people and companies that make the motors that robots run on. And this one is brand new. In 2025, y C barely had any companies building new a I hardware. This batch has seven. There are two a I phones. There's a bracelet that remembers your day, glasses that read your brain through eye movements, and a way to talk to your computer without making a sound. And if you look at this trend, screens may not be the way that we talk to AI for much longer. Two more categories. Surging energy used to barely be a category 0 to 3% kind of thing. This time it's 6%. And half of those companies exist to power AI itself with gas turbines for data centers and offshore data centers powered by wind. Defense and space have roughly doubled their share. This batch has reusable rockets with $3.8 billion in reservations. A company building a replacement for GPS and drones that can fly and swim. Then there's the long tail and it's full of good stuff. Finance has 18 companies and almost all of them sell to...",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 3,
+            "likes": 74,
+            "shares": 2,
+            "views": 956
+          },
+          "engagement_score": 48,
+          "freshness": 86,
+          "item_id": "TK2",
+          "local_rank_score": 0.41250000000000003,
+          "local_relevance": 0.23,
+          "metadata": {
+            "hashtags": [
+              "ycombinator",
+              "demoday",
+              "founders"
+            ],
+            "top_comments": []
+          },
+          "published_at": "2026-12-02",
+          "relevance_hint": 0.19,
+          "snippet": "Today's y C Demo Day for the Fall 2026 batch. Here are some key takeaways on the companies in this batch. First, the big picture. There are over 200 companies. The largest group by far is vertical AI software companies, then robotics and physical AI, then AI native services, and just below that, infrastructure for AI agents. After that comes health training, data for AI, energy and defense. Now the biggest story, though not a new one, is vertical AI. Over 70 companies are building AI for one specific industry. If you add the AI native firms doing the work itself, that's almost half the batch and it's getting really niche. Companies in it include ones that write expert witnesses...",
+          "source": "tiktok",
+          "source_quality": 0.58,
+          "title": "It\u2019s YC demo day! Here\u2019s what to know about the Fall 2026 batch. #ycombinator #demoday #founders",
+          "url": "https://www.tiktok.com/@sophiebuona/video/7714775479307259137",
+          "why_relevant": "TikTok: It\u2019s YC demo day! Here\u2019s what to know about the Fall 2026 ba"
+        }
+      ],
+      "source_quality": 0.58,
+      "sources": [
+        "tiktok"
+      ],
+      "subquery_labels": [
+        "primary",
+        "reaction"
+      ],
+      "title": "It\u2019s YC demo day! Here\u2019s what to know about the Fall 2026 batch. #ycombinator #demoday #founders",
+      "url": "https://www.tiktok.com/@sophiebuona/video/7714775479307259137"
+    }
+  ],
+  "topic": "site:news.ycombinator.com \"Ask HN\" \"is there an app\"",
+  "warnings": [
+    "Evidence is thin for this topic."
+  ]
+}

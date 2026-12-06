@@ -1,0 +1,185 @@
+{
+  "artifacts": {
+    "grounding": [],
+    "plan_source": "deterministic",
+    "pre_research_flags_present": false,
+    "resolved": {
+      "context": "",
+      "entity": "site:producthunt.com mobile app comments",
+      "github_repos": [],
+      "github_user": "",
+      "subreddits": [],
+      "x_handle": ""
+    }
+  },
+  "clusters": [
+    {
+      "candidate_ids": [
+        "https://tiktok.com/@jansytzeh/video/7712513253322034439"
+      ],
+      "cluster_id": "cluster-1",
+      "representative_ids": [
+        "https://tiktok.com/@jansytzeh/video/7712513253322034439"
+      ],
+      "score": 0.0,
+      "sources": [
+        "tiktok"
+      ],
+      "title": "Comment \"LAUNCHLIST\" and I'll send you all 37 free places to list your app \ud83d\udc47 Get your app seen on 37 free sites: \u2192 Launch sites like Product"
+    }
+  ],
+  "errors_by_source": {},
+  "generated_at": "2026-12-06T13:00:33.299748+00:00",
+  "items_by_source": {
+    "instagram": [],
+    "tiktok": [
+      {
+        "author": "jansytzeh",
+        "body": "Comment \"LAUNCHLIST\" and I'll send you all 37 free places to list your app \ud83d\udc47 Get your app seen on 37 free sites: \u2192 Launch sites like Product Hunt and Uneed \u2192 Review sites like G2 and AlternativeTo \u2192 Stores like Samsung Galaxy and Microsoft The list says which ones are free, and the catch on each one. Once you have the list, give it to your AI agent and say: \"List my app on all of these.\" Comment \"LAUNCHLIST\" and it's yours \ud83d\udce9 TestMyBuild is where app builders get their first users and honest feedback. #appdeveloper #indiedev #buildinpublic #appmarketing #startup",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 0,
+          "likes": 22,
+          "shares": 1,
+          "views": 592
+        },
+        "engagement_score": 50,
+        "freshness": 79,
+        "item_id": "TK6",
+        "local_rank_score": 0.28,
+        "local_relevance": 0.05,
+        "metadata": {
+          "hashtags": [
+            "appdeveloper",
+            "indiedev",
+            "buildinpublic",
+            "appmarketing",
+            "startup"
+          ],
+          "top_comments": []
+        },
+        "published_at": "2026-11-26",
+        "relevance_hint": 0.11,
+        "snippet": "Comment \"LAUNCHLIST\" and I'll send you all 37 free places to list your app \ud83d\udc47 Get your app seen on 37 free sites: \u2192 Launch sites like Product Hunt and Uneed \u2192 Review sites like G2 and AlternativeTo \u2192 Stores like Samsung Galaxy and Microsoft The list says which ones are free, and the catch on each one. Once you have the list, give it to your AI agent and say: \"List my app on all of these.\" Comment \"LAUNCHLIST\" and it's yours \ud83d\udce9 TestMyBuild is where app builders get their first users and honest feedback. #appdeveloper #indiedev #buildinpublic #appmarketing #startup",
+        "source": "tiktok",
+        "source_quality": 0.58,
+        "title": "Comment \"LAUNCHLIST\" and I'll send you all 37 free places to list your app \ud83d\udc47 Get your app seen on 37 free sites: \u2192 Launch sites like Product",
+        "url": "https://www.tiktok.com/@jansytzeh/video/7712513253322034439",
+        "why_relevant": "TikTok: Comment \"LAUNCHLIST\" and I'll send you all 37 free places to"
+      }
+    ]
+  },
+  "provider_runtime": {
+    "planner_model": "google/gemini-flash-2.0",
+    "reasoning_provider": "openrouter",
+    "rerank_model": "google/gemini-flash-2.0",
+    "x_search_backend": "bird"
+  },
+  "query_plan": {
+    "cluster_mode": "none",
+    "freshness_mode": "evergreen_ok",
+    "intent": "concept",
+    "notes": [
+      "fallback-plan (LLM error: HTTPError)"
+    ],
+    "raw_topic": "site:producthunt.com mobile app comments",
+    "source_weights": {
+      "instagram": 0.5,
+      "tiktok": 0.5
+    },
+    "subqueries": [
+      {
+        "label": "primary",
+        "ranking_query": "What recent evidence from the last 30 days is most relevant to site:producthunt.com mobile app comments?",
+        "search_query": "site:producthunt.com mobile app comments",
+        "sources": [
+          "tiktok",
+          "instagram"
+        ],
+        "weight": 1.0
+      }
+    ]
+  },
+  "range_from": "2026-11-06",
+  "range_to": "2026-12-06",
+  "ranked_candidates": [
+    {
+      "candidate_id": "https://tiktok.com/@jansytzeh/video/7712513253322034439",
+      "cluster_id": "cluster-1",
+      "engagement": 50,
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 79,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 40,
+      "item_id": "TK6",
+      "local_relevance": 0.05,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "TK6",
+            "native_rank": 1,
+            "source": "tiktok",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:tiktok": 1
+      },
+      "rerank_score": 0.10000000000000142,
+      "rrf_score": 0.00819672131147541,
+      "snippet": "Comment \"LAUNCHLIST\" and I'll send you all 37 free places to list your app \ud83d\udc47 Get your app seen on 37 free sites: \u2192 Launch sites like Product Hunt and Uneed \u2192 Review sites like G2 and AlternativeTo \u2192 Stores like Samsung Galaxy and Microsoft The list says which ones are free, and the catch on each one. Once you have the list, give it to your AI agent and say: \"List my app on all of these.\" Comment \"LAUNCHLIST\" and it's yours \ud83d\udce9 TestMyBuild is where app builders get their first users and honest feedback. #appdeveloper #indiedev #buildinpublic #appmarketing #startup",
+      "source": "tiktok",
+      "source_items": [
+        {
+          "author": "jansytzeh",
+          "body": "Comment \"LAUNCHLIST\" and I'll send you all 37 free places to list your app \ud83d\udc47 Get your app seen on 37 free sites: \u2192 Launch sites like Product Hunt and Uneed \u2192 Review sites like G2 and AlternativeTo \u2192 Stores like Samsung Galaxy and Microsoft The list says which ones are free, and the catch on each one. Once you have the list, give it to your AI agent and say: \"List my app on all of these.\" Comment \"LAUNCHLIST\" and it's yours \ud83d\udce9 TestMyBuild is where app builders get their first users and honest feedback. #appdeveloper #indiedev #buildinpublic #appmarketing #startup",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 0,
+            "likes": 22,
+            "shares": 1,
+            "views": 592
+          },
+          "engagement_score": 50,
+          "freshness": 79,
+          "item_id": "TK6",
+          "local_rank_score": 0.28,
+          "local_relevance": 0.05,
+          "metadata": {
+            "hashtags": [
+              "appdeveloper",
+              "indiedev",
+              "buildinpublic",
+              "appmarketing",
+              "startup"
+            ],
+            "top_comments": []
+          },
+          "published_at": "2026-11-26",
+          "relevance_hint": 0.11,
+          "snippet": "Comment \"LAUNCHLIST\" and I'll send you all 37 free places to list your app \ud83d\udc47 Get your app seen on 37 free sites: \u2192 Launch sites like Product Hunt and Uneed \u2192 Review sites like G2 and AlternativeTo \u2192 Stores like Samsung Galaxy and Microsoft The list says which ones are free, and the catch on each one. Once you have the list, give it to your AI agent and say: \"List my app on all of these.\" Comment \"LAUNCHLIST\" and it's yours \ud83d\udce9 TestMyBuild is where app builders get their first users and honest feedback. #appdeveloper #indiedev #buildinpublic #appmarketing #startup",
+          "source": "tiktok",
+          "source_quality": 0.58,
+          "title": "Comment \"LAUNCHLIST\" and I'll send you all 37 free places to list your app \ud83d\udc47 Get your app seen on 37 free sites: \u2192 Launch sites like Product",
+          "url": "https://www.tiktok.com/@jansytzeh/video/7712513253322034439",
+          "why_relevant": "TikTok: Comment \"LAUNCHLIST\" and I'll send you all 37 free places to"
+        }
+      ],
+      "source_quality": 0.58,
+      "sources": [
+        "tiktok"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "Comment \"LAUNCHLIST\" and I'll send you all 37 free places to list your app \ud83d\udc47 Get your app seen on 37 free sites: \u2192 Launch sites like Product",
+      "url": "https://www.tiktok.com/@jansytzeh/video/7712513253322034439"
+    }
+  ],
+  "topic": "site:producthunt.com mobile app comments",
+  "warnings": [
+    "Evidence is thin for this topic."
+  ]
+}
