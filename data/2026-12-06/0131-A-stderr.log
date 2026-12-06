@@ -1,0 +1,273 @@
+Batch A sources=reddit,hackernews
+Started at 2026-12-06T01:31:06Z
+Run URL: https://github.com/abhishekdubey331/app-ideas-30-days-extension/actions/runs/47593471417
+----
+
+===== Seed: realtors "any good app for" =====
+/last30days · researching: realtors "any good app for"
+⏳ [95mProcessing[0m Scoring and ranking...
+[Planner] LLM planning failed, using deterministic fallback: HTTPError: HTTP 401: Unauthorized
+[Planner] Plan: intent=concept, freshness=evergreen_ok, cluster_mode=none, subqueries=1, source=deterministic
+[Planner]   sq1 label=primary search="realtors "any app for"" sources=[reddit,hackernews]
+[RedditPublic] 403 forbidden: https://www.reddit.com/search.json?q=realtors+%22any+good+app+for%22&sort=relevance&t=month&limit=25&raw_json=1
+[Reddit] Expanded 'realtors "any good app for"' into 2 queries: ['realtors "any app for"', 'realtors "any good app for"']
+[Reddit] Global search 1/2: 'realtors "any app for"' (sort=relevance)
+[Reddit] Global search 2/2: 'realtors "any good app for"' (sort=top)
+[Reddit]   -> 0 results for 'realtors "any good app for"'
+[Reddit]   -> 0 results for 'realtors "any app for"'
+[Reddit] Discovered subreddits: []
+[Reddit] After dedup: 0 unique posts
+[Reddit] No posts within date range, keeping all 0
+[Reddit] Final: 0 Reddit posts
+[RedditPublic] 403 forbidden: https://www.reddit.com/search.json?q=realtors+%22any+good+app+for%22&sort=relevance&t=month&limit=25&raw_json=1
+[Reddit] Expanded 'realtors "any good app for"' into 2 queries: ['realtors "any app for"', 'realtors "any good app for"']
+[Reddit] Global search 1/2: 'realtors "any app for"' (sort=relevance)
+[Reddit] Global search 2/2: 'realtors "any good app for"' (sort=top)
+[Reddit]   -> 0 results for 'realtors "any app for"'
+[Reddit]   -> 0 results for 'realtors "any good app for"'
+[Reddit] Discovered subreddits: []
+[Reddit] After dedup: 0 unique posts
+[Reddit] No posts within date range, keeping all 0
+[Reddit] Final: 0 Reddit posts
+✓ Research complete (1.7s) - Reddit: 0 threads, HN: 0 stories
+
+💡 You can unlock native grounded web search with BRAVE_API_KEY or SERPER_API_KEY.
+
+Research quality: 4/5 core sources.
+Missing: YouTube.
+
+Free fixes:
+  - YouTube: video transcripts with key moments - often the deepest explanations on any topic. Install yt-dlp: brew install yt-dlp (free)
+  - Your SC key also powers Threads, Pinterest and YouTube comments. Add them to INCLUDE_SOURCES in your .env to enable.
+
+last30days has no affiliation with any API provider.
+[last30days] Saved batch JSON to data/2026-12-06/0131-realtors-any-good-app-for.json
+[OK] seed succeeded
+
+===== Seed: truckers "is there an app that" paid =====
+/last30days · researching: truckers "is there an app that" paid
+⏳ [95mProcessing[0m Removing duplicates...
+[Planner] LLM planning failed, using deterministic fallback: HTTPError: HTTP 401: Unauthorized
+[Planner] Plan: intent=concept, freshness=evergreen_ok, cluster_mode=none, subqueries=1, source=deterministic
+[Planner]   sq1 label=primary search="truckers "is there app that" paid" sources=[reddit,hackernews]
+[RedditPublic] 403 forbidden: https://www.reddit.com/search.json?q=truckers+%22is+there+an+app+that%22+paid&sort=relevance&t=month&limit=25&raw_json=1
+[Reddit] Expanded 'truckers "is there an app that" paid' into 2 queries: ['truckers "is there app that" paid', 'truckers "is there an app that" paid']
+[Reddit] Global search 1/2: 'truckers "is there app that" paid' (sort=relevance)
+[Reddit] Global search 2/2: 'truckers "is there an app that" paid' (sort=top)
+[Reddit]   -> 25 results for 'truckers "is there app that" paid'
+[Reddit]   -> 25 results for 'truckers "is there an app that" paid'
+[Reddit] Discovered subreddits: ['Truckers', 'TalesFromTheCreeps', 'nosleep']
+[Reddit] Subreddit search: r/Truckers for 'truckers "is there app that" paid'
+[Reddit] Subreddit search: r/TalesFromTheCreeps for 'truckers "is there app that" paid'
+[Reddit] Subreddit search: r/nosleep for 'truckers "is there app that" paid'
+[Reddit]   -> 0 results from r/TalesFromTheCreeps
+[Reddit]   -> 0 results from r/Truckers
+[Reddit]   -> 0 results from r/nosleep
+[Reddit] After dedup: 49 unique posts
+[Reddit] Final: 49 Reddit posts
+[Reddit] Enriching comments for 5 posts (by total engagement)
+[Reddit] Enriched 5/5 posts in 7.0s
+[Rerank] LLM reranking failed, using local fallback: HTTPError: HTTP 401: Unauthorized
+[FunJudge] LLM scoring failed: HTTPError: HTTP 401: Unauthorized
+✓ Research complete (15.9s) - Reddit: 5 threads, HN: 0 stories
+
+💡 You can unlock native grounded web search with BRAVE_API_KEY or SERPER_API_KEY.
+
+Research quality: 4/5 core sources.
+Missing: YouTube.
+
+Free fixes:
+  - YouTube: video transcripts with key moments - often the deepest explanations on any topic. Install yt-dlp: brew install yt-dlp (free)
+  - Your SC key also powers Threads, Pinterest and YouTube comments. Add them to INCLUDE_SOURCES in your .env to enable.
+
+last30days has no affiliation with any API provider.
+[last30days] Saved batch JSON to data/2026-12-06/0131-truckers-is-there-an-app-that-paid.json
+[OK] seed succeeded
+
+===== Seed: site:reddit.com/r/androidapps =====
+/last30days · researching: site:reddit.com/r/androidapps
+⏳ [95mProcessing[0m Removing duplicates...
+[Competitors] vs-mode: routing to N-pass fanout: site:reddit.com vs r vs androidapps
+[Competitors] Comparing: site:reddit.com vs r vs androidapps
+[Competitors] r: x=@- subs=0 gh=- (auto)
+[Competitors] androidapps: x=@- subs=0 gh=- (auto)
+[Planner] LLM planning failed, using deterministic fallback: HTTPError: HTTP 401: Unauthorized
+[Planner] Plan: intent=concept, freshness=evergreen_ok, cluster_mode=none, subqueries=1, source=deterministic
+[Planner]   sq1 label=primary search="site:reddit.com" sources=[reddit,hackernews]
+[Planner] LLM planning failed, using deterministic fallback: HTTPError: HTTP 401: Unauthorized
+[Planner] Plan: intent=concept, freshness=evergreen_ok, cluster_mode=none, subqueries=1, source=deterministic
+[Planner]   sq1 label=primary search="r" sources=[reddit,hackernews]
+[Planner] LLM planning failed, using deterministic fallback: HTTPError: HTTP 401: Unauthorized
+[Planner] Plan: intent=concept, freshness=evergreen_ok, cluster_mode=none, subqueries=1, source=deterministic
+[Planner]   sq1 label=primary search="androidapps" sources=[reddit,hackernews]
+[RedditPublic] 403 forbidden: https://www.reddit.com/search.json?q=r&sort=relevance&t=month&limit=25&raw_json=1
+[Reddit] Expanded 'r' into 1 queries: ['r']
+[Reddit] Global search 1/2: 'r' (sort=relevance)
+[RedditPublic] 403 forbidden: https://www.reddit.com/search.json?q=site%3Areddit.com&sort=relevance&t=month&limit=25&raw_json=1
+[Reddit] Expanded 'site:reddit.com' into 1 queries: ['site:reddit.com']
+[Reddit] Global search 1/2: 'site:reddit.com' (sort=relevance)
+[RedditPublic] 403 forbidden: https://www.reddit.com/search.json?q=androidapps&sort=relevance&t=month&limit=25&raw_json=1
+[Reddit] Expanded 'androidapps' into 1 queries: ['androidapps']
+[Reddit] Global search 1/2: 'androidapps' (sort=relevance)
+[Reddit]   -> 25 results for 'r'
+[Reddit] Discovered subreddits: ['hatethissmug', '20sIndiaReal', 'MtF']
+[Reddit] Subreddit search: r/hatethissmug for 'r'
+[Reddit] Subreddit search: r/20sIndiaReal for 'r'
+[Reddit] Subreddit search: r/MtF for 'r'
+[Reddit]   -> 25 results for 'androidapps'
+[Reddit] Discovered subreddits: ['androidapps', 'fossdroid', 'AskReddit']
+[Reddit] Subreddit search: r/androidapps for 'androidapps'
+[Reddit] Subreddit search: r/fossdroid for 'androidapps'
+[Reddit] Subreddit search: r/AskReddit for 'androidapps'
+[Reddit]   -> 25 results for 'site:reddit.com'
+[Reddit] Discovered subreddits: ['golpes', 'CalisthenicsCulture', 'ihatethissmug']
+[Reddit] Subreddit search: r/golpes for 'site:reddit.com'
+[Reddit] Subreddit search: r/CalisthenicsCulture for 'site:reddit.com'
+[Reddit] Subreddit search: r/ihatethissmug for 'site:reddit.com'
+[Reddit]   -> 7 results from r/ihatethissmug
+[Reddit]   -> 7 results from r/20sIndiaReal
+[Reddit]   -> 7 results from r/hatethissmug
+[Reddit]   -> 7 results from r/golpes
+[Reddit]   -> 7 results from r/fossdroid
+[Reddit]   -> 7 results from r/AskReddit
+[Reddit]   -> 7 results from r/androidapps
+[Reddit] After dedup: 38 unique posts
+[Reddit] Filtered 2 posts outside date range
+[Reddit] Final: 36 Reddit posts
+[Reddit] Enriching comments for 5 posts (by total engagement)
+[Reddit]   -> 7 results from r/CalisthenicsCulture
+[Reddit] After dedup: 45 unique posts
+[Reddit] Filtered 8 posts outside date range
+[Reddit] Final: 37 Reddit posts
+[Reddit] Enriching comments for 5 posts (by total engagement)
+[Reddit]   -> 7 results from r/MtF
+[Reddit] After dedup: 44 unique posts
+[Reddit] Filtered 1 posts outside date range
+[Reddit] Final: 43 Reddit posts
+[Reddit] Enriching comments for 5 posts (by total engagement)
+[Reddit] Enriched 4/5 posts in 13.0s
+[RedditPublic] 403 forbidden: https://www.reddit.com/search.json?q=androidapps&sort=relevance&t=month&limit=25&raw_json=1
+[Reddit] Expanded 'androidapps' into 1 queries: ['androidapps']
+[Reddit] Global search 1/2: 'androidapps' (sort=relevance)
+[Reddit]   -> 25 results for 'androidapps'
+[Reddit] Discovered subreddits: ['androidapps', 'fossdroid', 'AskReddit']
+[Reddit] Subreddit search: r/androidapps for 'androidapps'
+[Reddit] Subreddit search: r/fossdroid for 'androidapps'
+[Reddit] Subreddit search: r/AskReddit for 'androidapps'
+[Reddit]   -> 7 results from r/androidapps
+[Reddit]   -> 7 results from r/AskReddit
+[Reddit]   -> 7 results from r/fossdroid
+[Reddit] After dedup: 38 unique posts
+[Reddit] Filtered 2 posts outside date range
+[Reddit] Final: 36 Reddit posts
+[Reddit] Enriching comments for 5 posts (by total engagement)
+[Reddit] Enriched 4/5 posts in 0.0s
+[Rerank] LLM reranking failed, using local fallback: HTTPError: HTTP 401: Unauthorized
+[FunJudge] LLM scoring failed: HTTPError: HTTP 401: Unauthorized
+[Reddit] Enriched 5/5 posts in 9.4s
+[Rerank] LLM reranking failed, using local fallback: HTTPError: HTTP 401: Unauthorized
+[FunJudge] LLM scoring failed: HTTPError: HTTP 401: Unauthorized
+[Reddit] Enriched 4/5 posts in 6.5s
+[Rerank] LLM reranking failed, using local fallback: HTTPError: HTTP 401: Unauthorized
+[FunJudge] LLM scoring failed: HTTPError: HTTP 401: Unauthorized
+✓ Research complete (22.5s) - Reddit: 12 threads, HN: 0 stories
+
+💡 You can unlock native grounded web search with BRAVE_API_KEY or SERPER_API_KEY.
+
+Research quality: 4/5 core sources.
+Missing: YouTube.
+
+Free fixes:
+  - YouTube: video transcripts with key moments - often the deepest explanations on any topic. Install yt-dlp: brew install yt-dlp (free)
+  - Your SC key also powers Threads, Pinterest and YouTube comments. Add them to INCLUDE_SOURCES in your .env to enable.
+
+last30days has no affiliation with any API provider.
+[last30days] Saved batch JSON to data/2026-12-06/0131-site-reddit-com.json
+[OK] seed succeeded
+
+===== Seed: site:reddit.com/r/Android =====
+/last30days · researching: site:reddit.com/r/Android
+⏳ [95mProcessing[0m Removing duplicates...
+[Competitors] vs-mode: routing to N-pass fanout: site:reddit.com vs r vs Android
+[Competitors] Comparing: site:reddit.com vs r vs Android
+[Competitors] r: x=@- subs=0 gh=- (auto)
+[Competitors] Android: x=@- subs=0 gh=- (auto)
+[Planner] LLM planning failed, using deterministic fallback: HTTPError: HTTP 401: Unauthorized
+[Planner] Plan: intent=concept, freshness=evergreen_ok, cluster_mode=none, subqueries=1, source=deterministic
+[Planner]   sq1 label=primary search="android" sources=[reddit,hackernews]
+[Planner] LLM planning failed, using deterministic fallback: HTTPError: HTTP 401: Unauthorized
+[Planner] Plan: intent=concept, freshness=evergreen_ok, cluster_mode=none, subqueries=1, source=deterministic
+[Planner]   sq1 label=primary search="site:reddit.com" sources=[reddit,hackernews]
+[Planner] LLM planning failed, using deterministic fallback: HTTPError: HTTP 401: Unauthorized
+[Planner] Plan: intent=concept, freshness=evergreen_ok, cluster_mode=none, subqueries=1, source=deterministic
+[Planner]   sq1 label=primary search="r" sources=[reddit,hackernews]
+[RedditPublic] 403 forbidden: https://www.reddit.com/search.json?q=Android&sort=relevance&t=month&limit=25&raw_json=1
+[Reddit] Expanded 'Android' into 1 queries: ['android']
+[Reddit] Global search 1/2: 'android' (sort=relevance)
+[RedditPublic] 403 forbidden: https://www.reddit.com/search.json?q=site%3Areddit.com&sort=relevance&t=month&limit=25&raw_json=1
+[Reddit] Expanded 'site:reddit.com' into 1 queries: ['site:reddit.com']
+[Reddit] Global search 1/2: 'site:reddit.com' (sort=relevance)
+[Reddit]   -> 25 results for 'site:reddit.com'
+[RedditPublic] 403 forbidden: https://www.reddit.com/search.json?q=r&sort=relevance&t=month&limit=25&raw_json=1
+[Reddit] Discovered subreddits: ['golpes', 'CalisthenicsCulture', 'ihatethissmug']
+[Reddit] Subreddit search: r/golpes for 'site:reddit.com'
+[Reddit] Expanded 'r' into 1 queries: ['r']
+[Reddit] Global search 1/2: 'r' (sort=relevance)
+[Reddit] Subreddit search: r/CalisthenicsCulture for 'site:reddit.com'
+[Reddit] Subreddit search: r/ihatethissmug for 'site:reddit.com'
+[Reddit]   -> 7 results from r/ihatethissmug
+[Reddit]   -> 7 results from r/golpes
+[Reddit]   -> 25 results for 'r'
+[Reddit] Discovered subreddits: ['hatethissmug', '20sIndiaReal', 'MtF']
+[Reddit] Subreddit search: r/hatethissmug for 'r'
+[Reddit]   -> 7 results from r/CalisthenicsCulture
+[Reddit] Subreddit search: r/20sIndiaReal for 'r'
+[Reddit] Subreddit search: r/MtF for 'r'
+[Reddit] After dedup: 45 unique posts
+[Reddit] Filtered 8 posts outside date range
+[Reddit] Final: 37 Reddit posts
+[Reddit] Enriching comments for 5 posts (by total engagement)
+[Reddit]   -> 7 results from r/hatethissmug
+[Reddit]   -> 7 results from r/20sIndiaReal
+[Reddit]   -> 7 results from r/MtF
+[Reddit] After dedup: 44 unique posts
+[Reddit] Filtered 1 posts outside date range
+[Reddit] Final: 43 Reddit posts
+[Reddit] Enriching comments for 5 posts (by total engagement)
+[Reddit] Enriched 4/5 posts in 0.0s
+[Reddit] Enriched 5/5 posts in 0.0s
+[Rerank] LLM reranking failed, using local fallback: HTTPError: HTTP 401: Unauthorized
+[FunJudge] LLM scoring failed: HTTPError: HTTP 401: Unauthorized
+[Rerank] LLM reranking failed, using local fallback: HTTPError: HTTP 401: Unauthorized
+[FunJudge] LLM scoring failed: HTTPError: HTTP 401: Unauthorized
+[Reddit]   -> 25 results for 'android'
+[Reddit] Discovered subreddits: ['EmulationOnAndroid', 'AndroidNativePorts', 'degoogle']
+[Reddit] Subreddit search: r/EmulationOnAndroid for 'android'
+[Reddit] Subreddit search: r/AndroidNativePorts for 'android'
+[Reddit] Subreddit search: r/degoogle for 'android'
+[Reddit]   -> 6 results from r/degoogle
+[Reddit]   -> 7 results from r/EmulationOnAndroid
+[Reddit]   -> 7 results from r/AndroidNativePorts
+[Reddit] After dedup: 40 unique posts
+[Reddit] Final: 40 Reddit posts
+[Reddit] Enriching comments for 5 posts (by total engagement)
+[Reddit] Enriched 5/5 posts in 6.6s
+[Rerank] LLM reranking failed, using local fallback: HTTPError: HTTP 401: Unauthorized
+[FunJudge] LLM scoring failed: HTTPError: HTTP 401: Unauthorized
+✓ Research complete (17.1s) - Reddit: 12 threads, HN: 0 stories
+
+💡 You can unlock native grounded web search with BRAVE_API_KEY or SERPER_API_KEY.
+
+Research quality: 4/5 core sources.
+Missing: YouTube.
+
+Free fixes:
+  - YouTube: video transcripts with key moments - often the deepest explanations on any topic. Install yt-dlp: brew install yt-dlp (free)
+  - Your SC key also powers Threads, Pinterest and YouTube comments. Add them to INCLUDE_SOURCES in your .env to enable.
+
+last30days has no affiliation with any API provider.
+[last30days] Saved batch JSON to data/2026-12-06/0132-site-reddit-com.json
+[OK] seed succeeded
+
+----
+Batch summary: 4 succeeded, 0 failed
