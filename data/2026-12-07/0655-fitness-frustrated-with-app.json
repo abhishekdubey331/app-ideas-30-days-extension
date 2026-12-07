@@ -1,0 +1,382 @@
+{
+  "artifacts": {
+    "grounding": [],
+    "plan_source": "deterministic",
+    "pre_research_flags_present": false,
+    "resolved": {
+      "context": "",
+      "entity": "fitness \"frustrated with\" app",
+      "github_repos": [],
+      "github_user": "",
+      "subreddits": [],
+      "x_handle": ""
+    }
+  },
+  "clusters": [
+    {
+      "candidate_ids": [
+        "https://reddit.com/r/appmarketing/comments/1ycqe71/im_18_built_my_first_fitness_app_spent_275_and"
+      ],
+      "cluster_id": "cluster-1",
+      "representative_ids": [
+        "https://reddit.com/r/appmarketing/comments/1ycqe71/im_18_built_my_first_fitness_app_spent_275_and"
+      ],
+      "score": 0.0,
+      "sources": [
+        "reddit"
+      ],
+      "title": "I'm 18, built my first fitness app, spent \u20ac275, and just made my first \u20ac1.49. Here's what I've learned so far."
+    },
+    {
+      "candidate_ids": [
+        "https://reddit.com/r/fitbit/comments/1y27sgd/google_health_experience_after_a_year_from"
+      ],
+      "cluster_id": "cluster-2",
+      "representative_ids": [
+        "https://reddit.com/r/fitbit/comments/1y27sgd/google_health_experience_after_a_year_from"
+      ],
+      "score": 0.0,
+      "sources": [
+        "reddit"
+      ],
+      "title": "Google Health experience after a year: From \u201cpromising\u201d to \u201cmeh!\u201d"
+    },
+    {
+      "candidate_ids": [
+        "https://reddit.com/r/fitnesstrackers/comments/1xutr5d/full_send_on_my_frustrations_with_fitness"
+      ],
+      "cluster_id": "cluster-3",
+      "representative_ids": [
+        "https://reddit.com/r/fitnesstrackers/comments/1xutr5d/full_send_on_my_frustrations_with_fitness"
+      ],
+      "score": 0.0,
+      "sources": [
+        "reddit"
+      ],
+      "title": "Full Send on my Frustrations with Fitness Wearables and Apps"
+    }
+  ],
+  "errors_by_source": {},
+  "generated_at": "2026-12-07T06:55:36.278693+00:00",
+  "items_by_source": {
+    "hackernews": [],
+    "reddit": [
+      {
+        "body": "I'm 18, built my first fitness app, spent \u20ac275, and just made my first \u20ac1.49. Here's what I've learned so far.\nHey everyone!\n\nI'm 18, still in school, and I've always been fascinated by entrepreneurship.\n\nEarlier this year, I tried building and selling websites to small businesses. It didn't really work out, but it eventually led me to mobile app development.\n\nI've been going to the gym for a while, and something always bothered me. I had one app for tracking workouts, another for nutrition, and most of the features I wanted were locked behind subscriptions.\n\nAs a student, I didn't really want to pay for",
+        "container": "appmarketing",
+        "date_confidence": "high",
+        "engagement": {
+          "num_comments": 4,
+          "score": 1
+        },
+        "engagement_score": 13,
+        "freshness": 94,
+        "item_id": "R22",
+        "local_rank_score": 0.3975,
+        "local_relevance": 0.23,
+        "metadata": {
+          "comment_insights": [],
+          "top_comments": []
+        },
+        "published_at": "2026-12-04",
+        "relevance_hint": 0.54,
+        "snippet": "Hey everyone!\n\nI'm 18, still in school, and I've always been fascinated by entrepreneurship.\n\nEarlier this year, I tried building and selling websites to small businesses. It didn't really work out, but it eventually led me to mobile app development.\n\nI've been going to the gym for a while, and something always bothered me. I had one app for tracking workouts, another for nutrition, and most of th",
+        "source": "reddit",
+        "source_quality": 0.6,
+        "title": "I'm 18, built my first fitness app, spent \u20ac275, and just made my first \u20ac1.49. Here's what I've learned so far.",
+        "url": "https://www.reddit.com/r/appmarketing/comments/1ycqe71/im_18_built_my_first_fitness_app_spent_275_and/",
+        "why_relevant": "Reddit global search"
+      },
+      {
+        "body": "Full Send on my Frustrations with Fitness Wearables and Apps\nI\u2019ve been obsessively tracking my training and biometrics since the Palm Pilot and Garmin Forerunner 101. Over the last five years alone, I\u2019ve daily driven through everything from Samsung, Fitbit, Whoop,Oura, Garmin, Polar AND the training apps. I still found myself frustrated. I was wearing multiple devices at once, trying to make sense of conflicting data, and realizing no single device/app was completing the puzzle. Realizing that certain wearables fall short in specific areas made me second-",
+        "container": "FitnessTrackers",
+        "date_confidence": "high",
+        "engagement": {
+          "num_comments": 0,
+          "score": 1
+        },
+        "engagement_score": 0,
+        "freshness": 51,
+        "item_id": "R29",
+        "local_rank_score": 0.3355,
+        "local_relevance": 0.32,
+        "metadata": {
+          "comment_insights": [],
+          "top_comments": []
+        },
+        "published_at": "2026-11-13",
+        "relevance_hint": 0.4,
+        "snippet": "I\u2019ve been obsessively tracking my training and biometrics since the Palm Pilot and Garmin Forerunner 101. Over the last five years alone, I\u2019ve daily driven through everything from Samsung, Fitbit, Whoop,Oura, Garmin, Polar AND the training apps. I still found myself frustrated. I was wearing multiple devices at once, trying to make sense of conflicting data, and realizing no single device/app was",
+        "source": "reddit",
+        "source_quality": 0.6,
+        "title": "Full Send on my Frustrations with Fitness Wearables and Apps",
+        "url": "https://www.reddit.com/r/FitnessTrackers/comments/1xutr5d/full_send_on_my_frustrations_with_fitness/",
+        "why_relevant": "Reddit global search"
+      },
+      {
+        "body": "Google Health experience after a year: From \u201cpromising\u201d to \u201cmeh!\u201d\nI\u2019ve been using the Pixel Watch 4 since November 2025. Before that, I had several Fitbit trackers, and I always found Fitbit sleep tracking to be the most accurate. A few years ago, I switched to the Samsung Galaxy Watch 5, but I always missed the Fitbit app experience.\n\nAfter getting the Pixel 10 Pro and Pixel Watch 4 last year, I was thrilled to be back in the Fitbit camp. However, when Google replaced Fitbit with Google Health in May, I was initially indifferent to the Coach. It wasn\u2019t until",
+        "container": "fitbit",
+        "date_confidence": "high",
+        "engagement": {
+          "num_comments": 7,
+          "score": 0
+        },
+        "engagement_score": 9,
+        "freshness": 67,
+        "item_id": "R16",
+        "local_rank_score": 0.32600000000000007,
+        "local_relevance": 0.23,
+        "metadata": {
+          "comment_insights": [],
+          "top_comments": []
+        },
+        "published_at": "2026-11-21",
+        "relevance_hint": 0.14,
+        "snippet": "I\u2019ve been using the Pixel Watch 4 since November 2025. Before that, I had several Fitbit trackers, and I always found Fitbit sleep tracking to be the most accurate. A few years ago, I switched to the Samsung Galaxy Watch 5, but I always missed the Fitbit app experience.\n\nAfter getting the Pixel 10 Pro and Pixel Watch 4 last year, I was thrilled to be back in the Fitbit camp. However, when Google r",
+        "source": "reddit",
+        "source_quality": 0.6,
+        "title": "Google Health experience after a year: From \u201cpromising\u201d to \u201cmeh!\u201d",
+        "url": "https://www.reddit.com/r/fitbit/comments/1y27sgd/google_health_experience_after_a_year_from/",
+        "why_relevant": "Reddit global search"
+      }
+    ]
+  },
+  "provider_runtime": {
+    "planner_model": "google/gemini-flash-2.0",
+    "reasoning_provider": "openrouter",
+    "rerank_model": "google/gemini-flash-2.0",
+    "x_search_backend": "bird"
+  },
+  "query_plan": {
+    "cluster_mode": "none",
+    "freshness_mode": "evergreen_ok",
+    "intent": "concept",
+    "notes": [
+      "fallback-plan (LLM error: HTTPError)"
+    ],
+    "raw_topic": "fitness \"frustrated with\" app",
+    "source_weights": {
+      "hackernews": 0.5,
+      "reddit": 0.5
+    },
+    "subqueries": [
+      {
+        "label": "primary",
+        "ranking_query": "What recent evidence from the last 30 days is most relevant to fitness \"frustrated with\" app?",
+        "search_query": "fitness \"frustrated with\" app",
+        "sources": [
+          "reddit",
+          "hackernews"
+        ],
+        "weight": 1.0
+      }
+    ]
+  },
+  "range_from": "2026-11-07",
+  "range_to": "2026-12-07",
+  "ranked_candidates": [
+    {
+      "candidate_id": "https://reddit.com/r/appmarketing/comments/1ycqe71/im_18_built_my_first_fitness_app_spent_275_and",
+      "cluster_id": "cluster-1",
+      "engagement": 13,
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 94,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 26.0,
+      "item_id": "R22",
+      "local_relevance": 0.23,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "R22",
+            "native_rank": 1,
+            "source": "reddit",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:reddit": 1
+      },
+      "rerank_score": 15.899999999999999,
+      "rrf_score": 0.00819672131147541,
+      "snippet": "Hey everyone!\n\nI'm 18, still in school, and I've always been fascinated by entrepreneurship.\n\nEarlier this year, I tried building and selling websites to small businesses. It didn't really work out, but it eventually led me to mobile app development.\n\nI've been going to the gym for a while, and something always bothered me. I had one app for tracking workouts, another for nutrition, and most of th",
+      "source": "reddit",
+      "source_items": [
+        {
+          "body": "I'm 18, built my first fitness app, spent \u20ac275, and just made my first \u20ac1.49. Here's what I've learned so far.\nHey everyone!\n\nI'm 18, still in school, and I've always been fascinated by entrepreneurship.\n\nEarlier this year, I tried building and selling websites to small businesses. It didn't really work out, but it eventually led me to mobile app development.\n\nI've been going to the gym for a while, and something always bothered me. I had one app for tracking workouts, another for nutrition, and most of the features I wanted were locked behind subscriptions.\n\nAs a student, I didn't really want to pay for",
+          "container": "appmarketing",
+          "date_confidence": "high",
+          "engagement": {
+            "num_comments": 4,
+            "score": 1
+          },
+          "engagement_score": 13,
+          "freshness": 94,
+          "item_id": "R22",
+          "local_rank_score": 0.3975,
+          "local_relevance": 0.23,
+          "metadata": {
+            "comment_insights": [],
+            "top_comments": []
+          },
+          "published_at": "2026-12-04",
+          "relevance_hint": 0.54,
+          "snippet": "Hey everyone!\n\nI'm 18, still in school, and I've always been fascinated by entrepreneurship.\n\nEarlier this year, I tried building and selling websites to small businesses. It didn't really work out, but it eventually led me to mobile app development.\n\nI've been going to the gym for a while, and something always bothered me. I had one app for tracking workouts, another for nutrition, and most of th",
+          "source": "reddit",
+          "source_quality": 0.6,
+          "title": "I'm 18, built my first fitness app, spent \u20ac275, and just made my first \u20ac1.49. Here's what I've learned so far.",
+          "url": "https://www.reddit.com/r/appmarketing/comments/1ycqe71/im_18_built_my_first_fitness_app_spent_275_and/",
+          "why_relevant": "Reddit global search"
+        }
+      ],
+      "source_quality": 0.6,
+      "sources": [
+        "reddit"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "I'm 18, built my first fitness app, spent \u20ac275, and just made my first \u20ac1.49. Here's what I've learned so far.",
+      "url": "https://www.reddit.com/r/appmarketing/comments/1ycqe71/im_18_built_my_first_fitness_app_spent_275_and/"
+    },
+    {
+      "candidate_id": "https://reddit.com/r/fitbit/comments/1y27sgd/google_health_experience_after_a_year_from",
+      "cluster_id": "cluster-2",
+      "engagement": 9,
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 67,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 18.0,
+      "item_id": "R16",
+      "local_relevance": 0.23,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "R16",
+            "native_rank": 3,
+            "source": "reddit",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:reddit": 3
+      },
+      "rerank_score": 10.5,
+      "rrf_score": 0.007936507936507936,
+      "snippet": "I\u2019ve been using the Pixel Watch 4 since November 2025. Before that, I had several Fitbit trackers, and I always found Fitbit sleep tracking to be the most accurate. A few years ago, I switched to the Samsung Galaxy Watch 5, but I always missed the Fitbit app experience.\n\nAfter getting the Pixel 10 Pro and Pixel Watch 4 last year, I was thrilled to be back in the Fitbit camp. However, when Google r",
+      "source": "reddit",
+      "source_items": [
+        {
+          "body": "Google Health experience after a year: From \u201cpromising\u201d to \u201cmeh!\u201d\nI\u2019ve been using the Pixel Watch 4 since November 2025. Before that, I had several Fitbit trackers, and I always found Fitbit sleep tracking to be the most accurate. A few years ago, I switched to the Samsung Galaxy Watch 5, but I always missed the Fitbit app experience.\n\nAfter getting the Pixel 10 Pro and Pixel Watch 4 last year, I was thrilled to be back in the Fitbit camp. However, when Google replaced Fitbit with Google Health in May, I was initially indifferent to the Coach. It wasn\u2019t until",
+          "container": "fitbit",
+          "date_confidence": "high",
+          "engagement": {
+            "num_comments": 7,
+            "score": 0
+          },
+          "engagement_score": 9,
+          "freshness": 67,
+          "item_id": "R16",
+          "local_rank_score": 0.32600000000000007,
+          "local_relevance": 0.23,
+          "metadata": {
+            "comment_insights": [],
+            "top_comments": []
+          },
+          "published_at": "2026-11-21",
+          "relevance_hint": 0.14,
+          "snippet": "I\u2019ve been using the Pixel Watch 4 since November 2025. Before that, I had several Fitbit trackers, and I always found Fitbit sleep tracking to be the most accurate. A few years ago, I switched to the Samsung Galaxy Watch 5, but I always missed the Fitbit app experience.\n\nAfter getting the Pixel 10 Pro and Pixel Watch 4 last year, I was thrilled to be back in the Fitbit camp. However, when Google r",
+          "source": "reddit",
+          "source_quality": 0.6,
+          "title": "Google Health experience after a year: From \u201cpromising\u201d to \u201cmeh!\u201d",
+          "url": "https://www.reddit.com/r/fitbit/comments/1y27sgd/google_health_experience_after_a_year_from/",
+          "why_relevant": "Reddit global search"
+        }
+      ],
+      "source_quality": 0.6,
+      "sources": [
+        "reddit"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "Google Health experience after a year: From \u201cpromising\u201d to \u201cmeh!\u201d",
+      "url": "https://www.reddit.com/r/fitbit/comments/1y27sgd/google_health_experience_after_a_year_from/"
+    },
+    {
+      "candidate_id": "https://reddit.com/r/fitnesstrackers/comments/1xutr5d/full_send_on_my_frustrations_with_fitness",
+      "cluster_id": "cluster-3",
+      "engagement": 0,
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 51,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 10.0,
+      "item_id": "R29",
+      "local_relevance": 0.32,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "R29",
+            "native_rank": 2,
+            "source": "reddit",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:reddit": 2
+      },
+      "rerank_score": 13.600000000000001,
+      "rrf_score": 0.008064516129032258,
+      "snippet": "I\u2019ve been obsessively tracking my training and biometrics since the Palm Pilot and Garmin Forerunner 101. Over the last five years alone, I\u2019ve daily driven through everything from Samsung, Fitbit, Whoop,Oura, Garmin, Polar AND the training apps. I still found myself frustrated. I was wearing multiple devices at once, trying to make sense of conflicting data, and realizing no single device/app was",
+      "source": "reddit",
+      "source_items": [
+        {
+          "body": "Full Send on my Frustrations with Fitness Wearables and Apps\nI\u2019ve been obsessively tracking my training and biometrics since the Palm Pilot and Garmin Forerunner 101. Over the last five years alone, I\u2019ve daily driven through everything from Samsung, Fitbit, Whoop,Oura, Garmin, Polar AND the training apps. I still found myself frustrated. I was wearing multiple devices at once, trying to make sense of conflicting data, and realizing no single device/app was completing the puzzle. Realizing that certain wearables fall short in specific areas made me second-",
+          "container": "FitnessTrackers",
+          "date_confidence": "high",
+          "engagement": {
+            "num_comments": 0,
+            "score": 1
+          },
+          "engagement_score": 0,
+          "freshness": 51,
+          "item_id": "R29",
+          "local_rank_score": 0.3355,
+          "local_relevance": 0.32,
+          "metadata": {
+            "comment_insights": [],
+            "top_comments": []
+          },
+          "published_at": "2026-11-13",
+          "relevance_hint": 0.4,
+          "snippet": "I\u2019ve been obsessively tracking my training and biometrics since the Palm Pilot and Garmin Forerunner 101. Over the last five years alone, I\u2019ve daily driven through everything from Samsung, Fitbit, Whoop,Oura, Garmin, Polar AND the training apps. I still found myself frustrated. I was wearing multiple devices at once, trying to make sense of conflicting data, and realizing no single device/app was",
+          "source": "reddit",
+          "source_quality": 0.6,
+          "title": "Full Send on my Frustrations with Fitness Wearables and Apps",
+          "url": "https://www.reddit.com/r/FitnessTrackers/comments/1xutr5d/full_send_on_my_frustrations_with_fitness/",
+          "why_relevant": "Reddit global search"
+        }
+      ],
+      "source_quality": 0.6,
+      "sources": [
+        "reddit"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "Full Send on my Frustrations with Fitness Wearables and Apps",
+      "url": "https://www.reddit.com/r/FitnessTrackers/comments/1xutr5d/full_send_on_my_frustrations_with_fitness/"
+    }
+  ],
+  "topic": "fitness \"frustrated with\" app",
+  "warnings": [
+    "Evidence is thin for this topic.",
+    "Top evidence is highly concentrated in one source."
+  ]
+}
