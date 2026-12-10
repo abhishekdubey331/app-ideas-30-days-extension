@@ -1,0 +1,315 @@
+{
+  "artifacts": {
+    "grounding": [],
+    "plan_source": "deterministic",
+    "pre_research_flags_present": false,
+    "resolved": {
+      "context": "",
+      "entity": "creators \"I would pay for\"",
+      "github_repos": [],
+      "github_user": "",
+      "subreddits": [],
+      "x_handle": ""
+    }
+  },
+  "clusters": [
+    {
+      "candidate_ids": [
+        "https://reddit.com/r/gameboy/comments/1y7dn1s/just_finished_my_first_game_on_gbc_gameboy_horror"
+      ],
+      "cluster_id": "cluster-1",
+      "representative_ids": [
+        "https://reddit.com/r/gameboy/comments/1y7dn1s/just_finished_my_first_game_on_gbc_gameboy_horror"
+      ],
+      "score": 0.0,
+      "sources": [
+        "reddit"
+      ],
+      "title": "Just finished my first game on gbc \"GameBoy Horror\""
+    },
+    {
+      "candidate_ids": [
+        "https://reddit.com/r/crimsondesert/comments/1yc73i7/just_a_thought"
+      ],
+      "cluster_id": "cluster-2",
+      "representative_ids": [
+        "https://reddit.com/r/crimsondesert/comments/1yc73i7/just_a_thought"
+      ],
+      "score": 0.0,
+      "sources": [
+        "reddit"
+      ],
+      "title": "Just a thought.."
+    }
+  ],
+  "errors_by_source": {},
+  "generated_at": "2026-12-10T19:19:30.488584+00:00",
+  "items_by_source": {
+    "hackernews": [],
+    "reddit": [
+      {
+        "body": "Just finished my first game on gbc \"GameBoy Horror\"\nThe game is gameboy horror\n\nhttps://davidmarin.itch.io/game-boy-horror credits to this person they did an amazing job on this game I love it so much amazing puzzles and beautiful graphics im truly happy I would pay for this game and thats saying something cause I wouldn't pay for any other homebrew for gbc (besides fnaf thats amazing also) truly an amazing game highly recommend you try it out and spread some love to this person who made it\nIs there a way to buy a cart like in the picture in the link? I\u2019d love to support the creator!",
+        "container": "Gameboy",
+        "date_confidence": "high",
+        "engagement": {
+          "num_comments": 5,
+          "score": 56
+        },
+        "engagement_score": 100,
+        "freshness": 76,
+        "item_id": "R1",
+        "local_rank_score": 0.37450000000000006,
+        "local_relevance": 0.13,
+        "metadata": {
+          "comment_insights": [
+            "Is there a way to buy a cart like in the picture in the link? I\u2019d love to support the creator!"
+          ],
+          "top_comments": [
+            {
+              "author": "derdowaggy",
+              "date": "2026-11-28",
+              "excerpt": "Is there a way to buy a cart like in the picture in the link? I\u2019d love to support the creator!",
+              "score": 4,
+              "url": "https://reddit.com/r/Gameboy/comments/1y7dn1s/comment/19tawsbowr29s/"
+            }
+          ]
+        },
+        "published_at": "2026-11-28",
+        "relevance_hint": 0.14,
+        "snippet": "Is there a way to buy a cart like in the picture in the link? I\u2019d love to support the creator!",
+        "source": "reddit",
+        "source_quality": 0.6,
+        "title": "Just finished my first game on gbc \"GameBoy Horror\"",
+        "url": "https://www.reddit.com/r/Gameboy/comments/1y7dn1s/just_finished_my_first_game_on_gbc_gameboy_horror/",
+        "why_relevant": "Reddit global search"
+      },
+      {
+        "body": "Just a thought..\nJust a pitch I sent to pearl when i hot stuck using the new route to the house of healing adter making that sweet bridge for them.. and it went so wrong..  hope they bite. Haha.\n\n*Apologies in advance for any spelling or grammar errors.*\n\nExpansion & Feature Pitch: Rebuilding Pywel\n\nOverview\n\nCrimson Desert already gives players an incredible foundation for restoration through Greymane camp dispatches, constructions (like the bridge connecting to St. Halssius's House of Healing), and facility ma\nI didn\u2019t read the whole thing, but ironically I thought of something similar this morning while playing. I was going through Dewhaven saying \u201cman, they should have part of a future DLC to help rebuild this war-torn area!\u201d",
+        "container": "CrimsonDesert",
+        "date_confidence": "high",
+        "engagement": {
+          "num_comments": 1,
+          "score": 1
+        },
+        "engagement_score": 0,
+        "freshness": 85,
+        "item_id": "R2",
+        "local_rank_score": 0.2125,
+        "local_relevance": 0.0,
+        "metadata": {
+          "comment_insights": [
+            "I didn\u2019t read the whole thing, but ironically I thought of something similar this morning while playing."
+          ],
+          "top_comments": [
+            {
+              "author": "mvallas1073",
+              "date": "2026-12-03",
+              "excerpt": "I didn\u2019t read the whole thing, but ironically I thought of something similar this morning while playing. I was going through Dewhaven saying \u201cman, they should have part of a future DLC to help rebuild this war-torn area!\u201d",
+              "score": 2,
+              "url": "https://reddit.com/r/CrimsonDesert/comments/1yc73i7/comment/19tl35jy5i1mp/"
+            }
+          ]
+        },
+        "published_at": "2026-12-03",
+        "relevance_hint": 0.14,
+        "snippet": "I didn\u2019t read the whole thing, but ironically I thought of something similar this morning while playing. I was going through Dewhaven saying \u201cman, they should have part of a future DLC to help rebuild this war-torn area!\u201d",
+        "source": "reddit",
+        "source_quality": 0.6,
+        "title": "Just a thought..",
+        "url": "https://www.reddit.com/r/CrimsonDesert/comments/1yc73i7/just_a_thought/",
+        "why_relevant": "Reddit global search"
+      }
+    ]
+  },
+  "provider_runtime": {
+    "planner_model": "google/gemini-flash-2.0",
+    "reasoning_provider": "openrouter",
+    "rerank_model": "google/gemini-flash-2.0",
+    "x_search_backend": "bird"
+  },
+  "query_plan": {
+    "cluster_mode": "none",
+    "freshness_mode": "evergreen_ok",
+    "intent": "concept",
+    "notes": [
+      "fallback-plan (LLM error: HTTPError)"
+    ],
+    "raw_topic": "creators \"I would pay for\"",
+    "source_weights": {
+      "hackernews": 0.5,
+      "reddit": 0.5
+    },
+    "subqueries": [
+      {
+        "label": "primary",
+        "ranking_query": "What recent evidence from the last 30 days is most relevant to creators \"I would pay for\", especially about creators \"i pay for\"?",
+        "search_query": "creators \"i pay for\"",
+        "sources": [
+          "reddit",
+          "hackernews"
+        ],
+        "weight": 1.0
+      }
+    ]
+  },
+  "range_from": "2026-11-10",
+  "range_to": "2026-12-10",
+  "ranked_candidates": [
+    {
+      "candidate_id": "https://reddit.com/r/gameboy/comments/1y7dn1s/just_finished_my_first_game_on_gbc_gameboy_horror",
+      "cluster_id": "cluster-1",
+      "engagement": 100,
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 76,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 40,
+      "item_id": "R1",
+      "local_relevance": 0.13,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "R1",
+            "native_rank": 1,
+            "source": "reddit",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:reddit": 1
+      },
+      "rerank_score": 5.300000000000001,
+      "rrf_score": 0.00819672131147541,
+      "snippet": "Is there a way to buy a cart like in the picture in the link? I\u2019d love to support the creator!",
+      "source": "reddit",
+      "source_items": [
+        {
+          "body": "Just finished my first game on gbc \"GameBoy Horror\"\nThe game is gameboy horror\n\nhttps://davidmarin.itch.io/game-boy-horror credits to this person they did an amazing job on this game I love it so much amazing puzzles and beautiful graphics im truly happy I would pay for this game and thats saying something cause I wouldn't pay for any other homebrew for gbc (besides fnaf thats amazing also) truly an amazing game highly recommend you try it out and spread some love to this person who made it\nIs there a way to buy a cart like in the picture in the link? I\u2019d love to support the creator!",
+          "container": "Gameboy",
+          "date_confidence": "high",
+          "engagement": {
+            "num_comments": 5,
+            "score": 56
+          },
+          "engagement_score": 100,
+          "freshness": 76,
+          "item_id": "R1",
+          "local_rank_score": 0.37450000000000006,
+          "local_relevance": 0.13,
+          "metadata": {
+            "comment_insights": [
+              "Is there a way to buy a cart like in the picture in the link? I\u2019d love to support the creator!"
+            ],
+            "top_comments": [
+              {
+                "author": "derdowaggy",
+                "date": "2026-11-28",
+                "excerpt": "Is there a way to buy a cart like in the picture in the link? I\u2019d love to support the creator!",
+                "score": 4,
+                "url": "https://reddit.com/r/Gameboy/comments/1y7dn1s/comment/19tawsbowr29s/"
+              }
+            ]
+          },
+          "published_at": "2026-11-28",
+          "relevance_hint": 0.14,
+          "snippet": "Is there a way to buy a cart like in the picture in the link? I\u2019d love to support the creator!",
+          "source": "reddit",
+          "source_quality": 0.6,
+          "title": "Just finished my first game on gbc \"GameBoy Horror\"",
+          "url": "https://www.reddit.com/r/Gameboy/comments/1y7dn1s/just_finished_my_first_game_on_gbc_gameboy_horror/",
+          "why_relevant": "Reddit global search"
+        }
+      ],
+      "source_quality": 0.6,
+      "sources": [
+        "reddit"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "Just finished my first game on gbc \"GameBoy Horror\"",
+      "url": "https://www.reddit.com/r/Gameboy/comments/1y7dn1s/just_finished_my_first_game_on_gbc_gameboy_horror/"
+    },
+    {
+      "candidate_id": "https://reddit.com/r/crimsondesert/comments/1yc73i7/just_a_thought",
+      "cluster_id": "cluster-2",
+      "engagement": 0,
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 85,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 0.0,
+      "item_id": "R2",
+      "local_relevance": 0.0,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "R2",
+            "native_rank": 2,
+            "source": "reddit",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:reddit": 2
+      },
+      "rerank_score": 0.0,
+      "rrf_score": 0.008064516129032258,
+      "snippet": "I didn\u2019t read the whole thing, but ironically I thought of something similar this morning while playing. I was going through Dewhaven saying \u201cman, they should have part of a future DLC to help rebuild this war-torn area!\u201d",
+      "source": "reddit",
+      "source_items": [
+        {
+          "body": "Just a thought..\nJust a pitch I sent to pearl when i hot stuck using the new route to the house of healing adter making that sweet bridge for them.. and it went so wrong..  hope they bite. Haha.\n\n*Apologies in advance for any spelling or grammar errors.*\n\nExpansion & Feature Pitch: Rebuilding Pywel\n\nOverview\n\nCrimson Desert already gives players an incredible foundation for restoration through Greymane camp dispatches, constructions (like the bridge connecting to St. Halssius's House of Healing), and facility ma\nI didn\u2019t read the whole thing, but ironically I thought of something similar this morning while playing. I was going through Dewhaven saying \u201cman, they should have part of a future DLC to help rebuild this war-torn area!\u201d",
+          "container": "CrimsonDesert",
+          "date_confidence": "high",
+          "engagement": {
+            "num_comments": 1,
+            "score": 1
+          },
+          "engagement_score": 0,
+          "freshness": 85,
+          "item_id": "R2",
+          "local_rank_score": 0.2125,
+          "local_relevance": 0.0,
+          "metadata": {
+            "comment_insights": [
+              "I didn\u2019t read the whole thing, but ironically I thought of something similar this morning while playing."
+            ],
+            "top_comments": [
+              {
+                "author": "mvallas1073",
+                "date": "2026-12-03",
+                "excerpt": "I didn\u2019t read the whole thing, but ironically I thought of something similar this morning while playing. I was going through Dewhaven saying \u201cman, they should have part of a future DLC to help rebuild this war-torn area!\u201d",
+                "score": 2,
+                "url": "https://reddit.com/r/CrimsonDesert/comments/1yc73i7/comment/19tl35jy5i1mp/"
+              }
+            ]
+          },
+          "published_at": "2026-12-03",
+          "relevance_hint": 0.14,
+          "snippet": "I didn\u2019t read the whole thing, but ironically I thought of something similar this morning while playing. I was going through Dewhaven saying \u201cman, they should have part of a future DLC to help rebuild this war-torn area!\u201d",
+          "source": "reddit",
+          "source_quality": 0.6,
+          "title": "Just a thought..",
+          "url": "https://www.reddit.com/r/CrimsonDesert/comments/1yc73i7/just_a_thought/",
+          "why_relevant": "Reddit global search"
+        }
+      ],
+      "source_quality": 0.6,
+      "sources": [
+        "reddit"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "Just a thought..",
+      "url": "https://www.reddit.com/r/CrimsonDesert/comments/1yc73i7/just_a_thought/"
+    }
+  ],
+  "topic": "creators \"I would pay for\"",
+  "warnings": [
+    "Evidence is thin for this topic."
+  ]
+}
