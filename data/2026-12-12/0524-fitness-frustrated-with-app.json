@@ -1,0 +1,699 @@
+{
+  "artifacts": {
+    "grounding": [],
+    "plan_source": "deterministic",
+    "pre_research_flags_present": false,
+    "resolved": {
+      "context": "",
+      "entity": "fitness \"frustrated with\" app",
+      "github_repos": [],
+      "github_user": "",
+      "subreddits": [],
+      "x_handle": ""
+    }
+  },
+  "clusters": [
+    {
+      "candidate_ids": [
+        "https://reddit.com/r/withings/comments/1yglym3/ai_agent_no_longer_on_free_app"
+      ],
+      "cluster_id": "cluster-1",
+      "representative_ids": [
+        "https://reddit.com/r/withings/comments/1yglym3/ai_agent_no_longer_on_free_app"
+      ],
+      "score": 0.0,
+      "sources": [
+        "reddit"
+      ],
+      "title": "Ai agent no longer on free app"
+    },
+    {
+      "candidate_ids": [
+        "https://reddit.com/r/appmarketing/comments/1ycqe71/im_18_built_my_first_fitness_app_spent_275_and"
+      ],
+      "cluster_id": "cluster-2",
+      "representative_ids": [
+        "https://reddit.com/r/appmarketing/comments/1ycqe71/im_18_built_my_first_fitness_app_spent_275_and"
+      ],
+      "score": 0.0,
+      "sources": [
+        "reddit"
+      ],
+      "title": "I'm 18, built my first fitness app, spent \u20ac275, and just made my first \u20ac1.49. Here's what I've learned so far."
+    },
+    {
+      "candidate_ids": [
+        "https://reddit.com/r/fitness_india/comments/1y5wrmh/built_a_fitness_app_that_checks_your_exercise"
+      ],
+      "cluster_id": "cluster-3",
+      "representative_ids": [
+        "https://reddit.com/r/fitness_india/comments/1y5wrmh/built_a_fitness_app_that_checks_your_exercise"
+      ],
+      "score": 0.0,
+      "sources": [
+        "reddit"
+      ],
+      "title": "Built a fitness app that checks your exercise form using your phone camera"
+    },
+    {
+      "candidate_ids": [
+        "https://reddit.com/r/testflight/comments/1xwb5fz/myfit_fitness_tracker_beta"
+      ],
+      "cluster_id": "cluster-4",
+      "representative_ids": [
+        "https://reddit.com/r/testflight/comments/1xwb5fz/myfit_fitness_tracker_beta"
+      ],
+      "score": 0.0,
+      "sources": [
+        "reddit"
+      ],
+      "title": "MyFit: Fitness Tracker beta"
+    },
+    {
+      "candidate_ids": [
+        "https://reddit.com/r/fitnesstrackers/comments/1xutr5d/full_send_on_my_frustrations_with_fitness"
+      ],
+      "cluster_id": "cluster-5",
+      "representative_ids": [
+        "https://reddit.com/r/fitnesstrackers/comments/1xutr5d/full_send_on_my_frustrations_with_fitness"
+      ],
+      "score": 0.0,
+      "sources": [
+        "reddit"
+      ],
+      "title": "Full Send on my Frustrations with Fitness Wearables and Apps"
+    },
+    {
+      "candidate_ids": [
+        "https://reddit.com/r/applewatchfitness/comments/1yiihfc/indie_dev_building_an_app_that_fixes_all_my"
+      ],
+      "cluster_id": "cluster-6",
+      "representative_ids": [
+        "https://reddit.com/r/applewatchfitness/comments/1yiihfc/indie_dev_building_an_app_that_fixes_all_my"
+      ],
+      "score": 0.0,
+      "sources": [
+        "reddit"
+      ],
+      "title": "Indie dev building an app that fixes all my frustrations with the Apple Watch / Health fitness ecosystem \u2013\u00a0looking for feedback!"
+    }
+  ],
+  "errors_by_source": {},
+  "generated_at": "2026-12-12T05:24:08.669782+00:00",
+  "items_by_source": {
+    "hackernews": [],
+    "reddit": [
+      {
+        "body": "Ai agent no longer on free app\nI used the AI chat in the withings app a few times a week. To tell me how my sleep and overall fitness was, and my next steps to improve on them.\n\nWe used to get 40 free messages a week I believe.\n\nI come to use it this morning and it\u2019s gone. Now locked behind the subscription.\n\nIndoor walking no longer tracks steps. I\u2019m getting more frustrated with Withings.\n\nIve had two watches now, back when it was Nokia too! Because I didn\u2019t want a smart watch that looked like a spy kids watch.\n\nI get AI is",
+        "container": "withings",
+        "date_confidence": "high",
+        "engagement": {
+          "num_comments": 12,
+          "score": 4
+        },
+        "engagement_score": 33,
+        "freshness": 94,
+        "item_id": "R12",
+        "local_rank_score": 0.4175,
+        "local_relevance": 0.23,
+        "metadata": {
+          "comment_insights": [],
+          "top_comments": []
+        },
+        "published_at": "2026-12-09",
+        "relevance_hint": 0.4,
+        "snippet": "I used the AI chat in the withings app a few times a week. To tell me how my sleep and overall fitness was, and my next steps to improve on them.\n\nWe used to get 40 free messages a week I believe.\n\nI come to use it this morning and it\u2019s gone. Now locked behind the subscription.\n\nIndoor walking no longer tracks steps. I\u2019m getting more frustrated with Withings.\n\nIve had two watches now, back when it",
+        "source": "reddit",
+        "source_quality": 0.6,
+        "title": "Ai agent no longer on free app",
+        "url": "https://www.reddit.com/r/withings/comments/1yglym3/ai_agent_no_longer_on_free_app/",
+        "why_relevant": "Reddit global search"
+      },
+      {
+        "body": "Indie dev building an app that fixes all my frustrations with the Apple Watch / Health fitness ecosystem \u2013\u00a0looking for feedback!\nHi everyone,\n\nI just released a passion project of mine that I've been working on for the last year, and I would love to get some feedback on how this does at solving what I imagine are points of frustration / friction we've all experienced using our Apple Watches to track workouts.\n\nThe app is called Cooldown. It reads your existing Watch workouts straight from Apple Health, so there's nothing to set up. Everything is maximally private by design \u2013\u00a0no sign-up, no account to manage, and no server",
+        "container": "AppleWatchFitness",
+        "date_confidence": "high",
+        "engagement": {
+          "num_comments": 1,
+          "score": 0
+        },
+        "engagement_score": 0,
+        "freshness": 97,
+        "item_id": "R37",
+        "local_rank_score": 0.392,
+        "local_relevance": 0.23,
+        "metadata": {
+          "comment_insights": [],
+          "top_comments": []
+        },
+        "published_at": "2026-12-11",
+        "relevance_hint": 0.54,
+        "snippet": "Hi everyone,\n\nI just released a passion project of mine that I've been working on for the last year, and I would love to get some feedback on how this does at solving what I imagine are points of frustration / friction we've all experienced using our Apple Watches to track workouts.\n\nThe app is called Cooldown. It reads your existing Watch workouts straight from Apple Health, so there's nothing to",
+        "source": "reddit",
+        "source_quality": 0.6,
+        "title": "Indie dev building an app that fixes all my frustrations with the Apple Watch / Health fitness ecosystem \u2013\u00a0looking for feedback!",
+        "url": "https://www.reddit.com/r/AppleWatchFitness/comments/1yiihfc/indie_dev_building_an_app_that_fixes_all_my/",
+        "why_relevant": "Reddit global search"
+      },
+      {
+        "body": "I'm 18, built my first fitness app, spent \u20ac275, and just made my first \u20ac1.49. Here's what I've learned so far.\nHey everyone!\n\nI'm 18, still in school, and I've always been fascinated by entrepreneurship.\n\nEarlier this year, I tried building and selling websites to small businesses. It didn't really work out, but it eventually led me to mobile app development.\n\nI've been going to the gym for a while, and something always bothered me. I had one app for tracking workouts, another for nutrition, and most of the features I wanted were locked behind subscriptions.\n\nAs a student, I didn't really want to pay for",
+        "container": "appmarketing",
+        "date_confidence": "high",
+        "engagement": {
+          "num_comments": 4,
+          "score": 1
+        },
+        "engagement_score": 15,
+        "freshness": 83,
+        "item_id": "R26",
+        "local_rank_score": 0.372,
+        "local_relevance": 0.23,
+        "metadata": {
+          "comment_insights": [],
+          "top_comments": []
+        },
+        "published_at": "2026-12-04",
+        "relevance_hint": 0.54,
+        "snippet": "Hey everyone!\n\nI'm 18, still in school, and I've always been fascinated by entrepreneurship.\n\nEarlier this year, I tried building and selling websites to small businesses. It didn't really work out, but it eventually led me to mobile app development.\n\nI've been going to the gym for a while, and something always bothered me. I had one app for tracking workouts, another for nutrition, and most of th",
+        "source": "reddit",
+        "source_quality": 0.6,
+        "title": "I'm 18, built my first fitness app, spent \u20ac275, and just made my first \u20ac1.49. Here's what I've learned so far.",
+        "url": "https://www.reddit.com/r/appmarketing/comments/1ycqe71/im_18_built_my_first_fitness_app_spent_275_and/",
+        "why_relevant": "Reddit global search"
+      },
+      {
+        "body": "MyFit: Fitness Tracker beta\nHi everyone, I\u2019m the developer of MyFit: Workout Tracker, a new iOS app for people who want strength training and cardio in one place. I\u2019m looking for a small group of TestFlight testers before launch. Been building this out over the course of a year as a stay-at-home dad who is frustrated by most fitness tracking apps requiring a subscription for features that should come standard.\n\nWhat it does:\n\n\u2022 Strength routines with sets, rep ranges, rest timers, supersets, and a plate calculator\n\n\u2022 Outdo",
+        "container": "TestFlight",
+        "date_confidence": "high",
+        "engagement": {
+          "num_comments": 2,
+          "score": 1
+        },
+        "engagement_score": 11,
+        "freshness": 43,
+        "item_id": "R33",
+        "local_rank_score": 0.3265,
+        "local_relevance": 0.32,
+        "metadata": {
+          "comment_insights": [],
+          "top_comments": []
+        },
+        "published_at": "2026-11-14",
+        "relevance_hint": 0.42,
+        "snippet": "Hi everyone, I\u2019m the developer of MyFit: Workout Tracker, a new iOS app for people who want strength training and cardio in one place. I\u2019m looking for a small group of TestFlight testers before launch. Been building this out over the course of a year as a stay-at-home dad who is frustrated by most fitness tracking apps requiring a subscription for features that should come standard.\n\nWhat it does:",
+        "source": "reddit",
+        "source_quality": 0.6,
+        "title": "MyFit: Fitness Tracker beta",
+        "url": "https://www.reddit.com/r/TestFlight/comments/1xwb5fz/myfit_fitness_tracker_beta/",
+        "why_relevant": "Reddit global search"
+      },
+      {
+        "body": "Full Send on my Frustrations with Fitness Wearables and Apps\nI\u2019ve been obsessively tracking my training and biometrics since the Palm Pilot and Garmin Forerunner 101. Over the last five years alone, I\u2019ve daily driven through everything from Samsung, Fitbit, Whoop,Oura, Garmin, Polar AND the training apps. I still found myself frustrated. I was wearing multiple devices at once, trying to make sense of conflicting data, and realizing no single device/app was completing the puzzle. Realizing that certain wearables fall short in specific areas made me second-",
+        "container": "FitnessTrackers",
+        "date_confidence": "high",
+        "engagement": {
+          "num_comments": 0,
+          "score": 1
+        },
+        "engagement_score": 2,
+        "freshness": 41,
+        "item_id": "R36",
+        "local_rank_score": 0.3125,
+        "local_relevance": 0.32,
+        "metadata": {
+          "comment_insights": [],
+          "top_comments": []
+        },
+        "published_at": "2026-11-13",
+        "relevance_hint": 0.4,
+        "snippet": "I\u2019ve been obsessively tracking my training and biometrics since the Palm Pilot and Garmin Forerunner 101. Over the last five years alone, I\u2019ve daily driven through everything from Samsung, Fitbit, Whoop,Oura, Garmin, Polar AND the training apps. I still found myself frustrated. I was wearing multiple devices at once, trying to make sense of conflicting data, and realizing no single device/app was",
+        "source": "reddit",
+        "source_quality": 0.6,
+        "title": "Full Send on my Frustrations with Fitness Wearables and Apps",
+        "url": "https://www.reddit.com/r/FitnessTrackers/comments/1xutr5d/full_send_on_my_frustrations_with_fitness/",
+        "why_relevant": "Reddit global search"
+      },
+      {
+        "body": "Built a fitness app that checks your exercise form using your phone camera\nNone",
+        "container": "Fitness_India",
+        "date_confidence": "high",
+        "engagement": {
+          "num_comments": 3,
+          "score": 1
+        },
+        "engagement_score": 13,
+        "freshness": 67,
+        "item_id": "R32",
+        "local_rank_score": 0.278,
+        "local_relevance": 0.15,
+        "metadata": {
+          "comment_insights": [],
+          "top_comments": []
+        },
+        "published_at": "2026-11-26",
+        "relevance_hint": 0.54,
+        "snippet": "None",
+        "source": "reddit",
+        "source_quality": 0.6,
+        "title": "Built a fitness app that checks your exercise form using your phone camera",
+        "url": "https://www.reddit.com/r/Fitness_India/comments/1y5wrmh/built_a_fitness_app_that_checks_your_exercise/",
+        "why_relevant": "Reddit r/Fitness_India search"
+      }
+    ]
+  },
+  "provider_runtime": {
+    "planner_model": "google/gemini-flash-2.0",
+    "reasoning_provider": "openrouter",
+    "rerank_model": "google/gemini-flash-2.0",
+    "x_search_backend": "bird"
+  },
+  "query_plan": {
+    "cluster_mode": "none",
+    "freshness_mode": "evergreen_ok",
+    "intent": "concept",
+    "notes": [
+      "fallback-plan (LLM error: HTTPError)"
+    ],
+    "raw_topic": "fitness \"frustrated with\" app",
+    "source_weights": {
+      "hackernews": 0.5,
+      "reddit": 0.5
+    },
+    "subqueries": [
+      {
+        "label": "primary",
+        "ranking_query": "What recent evidence from the last 30 days is most relevant to fitness \"frustrated with\" app?",
+        "search_query": "fitness \"frustrated with\" app",
+        "sources": [
+          "reddit",
+          "hackernews"
+        ],
+        "weight": 1.0
+      }
+    ]
+  },
+  "range_from": "2026-11-12",
+  "range_to": "2026-12-12",
+  "ranked_candidates": [
+    {
+      "candidate_id": "https://reddit.com/r/withings/comments/1yglym3/ai_agent_no_longer_on_free_app",
+      "cluster_id": "cluster-1",
+      "engagement": 33,
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 94,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 40,
+      "item_id": "R12",
+      "local_relevance": 0.23,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "R12",
+            "native_rank": 1,
+            "source": "reddit",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:reddit": 1
+      },
+      "rerank_score": 15.899999999999999,
+      "rrf_score": 0.00819672131147541,
+      "snippet": "I used the AI chat in the withings app a few times a week. To tell me how my sleep and overall fitness was, and my next steps to improve on them.\n\nWe used to get 40 free messages a week I believe.\n\nI come to use it this morning and it\u2019s gone. Now locked behind the subscription.\n\nIndoor walking no longer tracks steps. I\u2019m getting more frustrated with Withings.\n\nIve had two watches now, back when it",
+      "source": "reddit",
+      "source_items": [
+        {
+          "body": "Ai agent no longer on free app\nI used the AI chat in the withings app a few times a week. To tell me how my sleep and overall fitness was, and my next steps to improve on them.\n\nWe used to get 40 free messages a week I believe.\n\nI come to use it this morning and it\u2019s gone. Now locked behind the subscription.\n\nIndoor walking no longer tracks steps. I\u2019m getting more frustrated with Withings.\n\nIve had two watches now, back when it was Nokia too! Because I didn\u2019t want a smart watch that looked like a spy kids watch.\n\nI get AI is",
+          "container": "withings",
+          "date_confidence": "high",
+          "engagement": {
+            "num_comments": 12,
+            "score": 4
+          },
+          "engagement_score": 33,
+          "freshness": 94,
+          "item_id": "R12",
+          "local_rank_score": 0.4175,
+          "local_relevance": 0.23,
+          "metadata": {
+            "comment_insights": [],
+            "top_comments": []
+          },
+          "published_at": "2026-12-09",
+          "relevance_hint": 0.4,
+          "snippet": "I used the AI chat in the withings app a few times a week. To tell me how my sleep and overall fitness was, and my next steps to improve on them.\n\nWe used to get 40 free messages a week I believe.\n\nI come to use it this morning and it\u2019s gone. Now locked behind the subscription.\n\nIndoor walking no longer tracks steps. I\u2019m getting more frustrated with Withings.\n\nIve had two watches now, back when it",
+          "source": "reddit",
+          "source_quality": 0.6,
+          "title": "Ai agent no longer on free app",
+          "url": "https://www.reddit.com/r/withings/comments/1yglym3/ai_agent_no_longer_on_free_app/",
+          "why_relevant": "Reddit global search"
+        }
+      ],
+      "source_quality": 0.6,
+      "sources": [
+        "reddit"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "Ai agent no longer on free app",
+      "url": "https://www.reddit.com/r/withings/comments/1yglym3/ai_agent_no_longer_on_free_app/"
+    },
+    {
+      "candidate_id": "https://reddit.com/r/appmarketing/comments/1ycqe71/im_18_built_my_first_fitness_app_spent_275_and",
+      "cluster_id": "cluster-2",
+      "engagement": 15,
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 83,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 30.0,
+      "item_id": "R26",
+      "local_relevance": 0.23,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "R26",
+            "native_rank": 3,
+            "source": "reddit",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:reddit": 3
+      },
+      "rerank_score": 13.700000000000003,
+      "rrf_score": 0.007936507936507936,
+      "snippet": "Hey everyone!\n\nI'm 18, still in school, and I've always been fascinated by entrepreneurship.\n\nEarlier this year, I tried building and selling websites to small businesses. It didn't really work out, but it eventually led me to mobile app development.\n\nI've been going to the gym for a while, and something always bothered me. I had one app for tracking workouts, another for nutrition, and most of th",
+      "source": "reddit",
+      "source_items": [
+        {
+          "body": "I'm 18, built my first fitness app, spent \u20ac275, and just made my first \u20ac1.49. Here's what I've learned so far.\nHey everyone!\n\nI'm 18, still in school, and I've always been fascinated by entrepreneurship.\n\nEarlier this year, I tried building and selling websites to small businesses. It didn't really work out, but it eventually led me to mobile app development.\n\nI've been going to the gym for a while, and something always bothered me. I had one app for tracking workouts, another for nutrition, and most of the features I wanted were locked behind subscriptions.\n\nAs a student, I didn't really want to pay for",
+          "container": "appmarketing",
+          "date_confidence": "high",
+          "engagement": {
+            "num_comments": 4,
+            "score": 1
+          },
+          "engagement_score": 15,
+          "freshness": 83,
+          "item_id": "R26",
+          "local_rank_score": 0.372,
+          "local_relevance": 0.23,
+          "metadata": {
+            "comment_insights": [],
+            "top_comments": []
+          },
+          "published_at": "2026-12-04",
+          "relevance_hint": 0.54,
+          "snippet": "Hey everyone!\n\nI'm 18, still in school, and I've always been fascinated by entrepreneurship.\n\nEarlier this year, I tried building and selling websites to small businesses. It didn't really work out, but it eventually led me to mobile app development.\n\nI've been going to the gym for a while, and something always bothered me. I had one app for tracking workouts, another for nutrition, and most of th",
+          "source": "reddit",
+          "source_quality": 0.6,
+          "title": "I'm 18, built my first fitness app, spent \u20ac275, and just made my first \u20ac1.49. Here's what I've learned so far.",
+          "url": "https://www.reddit.com/r/appmarketing/comments/1ycqe71/im_18_built_my_first_fitness_app_spent_275_and/",
+          "why_relevant": "Reddit global search"
+        }
+      ],
+      "source_quality": 0.6,
+      "sources": [
+        "reddit"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "I'm 18, built my first fitness app, spent \u20ac275, and just made my first \u20ac1.49. Here's what I've learned so far.",
+      "url": "https://www.reddit.com/r/appmarketing/comments/1ycqe71/im_18_built_my_first_fitness_app_spent_275_and/"
+    },
+    {
+      "candidate_id": "https://reddit.com/r/fitness_india/comments/1y5wrmh/built_a_fitness_app_that_checks_your_exercise",
+      "cluster_id": "cluster-3",
+      "engagement": 13,
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 67,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 44.15,
+      "item_id": "R32",
+      "local_relevance": 0.15,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "R32",
+            "native_rank": 6,
+            "source": "reddit",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:reddit": 6
+      },
+      "rerank_score": 4.899999999999999,
+      "rrf_score": 0.007575757575757576,
+      "snippet": "None",
+      "source": "reddit",
+      "source_items": [
+        {
+          "body": "Built a fitness app that checks your exercise form using your phone camera\nNone",
+          "container": "Fitness_India",
+          "date_confidence": "high",
+          "engagement": {
+            "num_comments": 3,
+            "score": 1
+          },
+          "engagement_score": 13,
+          "freshness": 67,
+          "item_id": "R32",
+          "local_rank_score": 0.278,
+          "local_relevance": 0.15,
+          "metadata": {
+            "comment_insights": [],
+            "top_comments": []
+          },
+          "published_at": "2026-11-26",
+          "relevance_hint": 0.54,
+          "snippet": "None",
+          "source": "reddit",
+          "source_quality": 0.6,
+          "title": "Built a fitness app that checks your exercise form using your phone camera",
+          "url": "https://www.reddit.com/r/Fitness_India/comments/1y5wrmh/built_a_fitness_app_that_checks_your_exercise/",
+          "why_relevant": "Reddit r/Fitness_India search"
+        }
+      ],
+      "source_quality": 0.6,
+      "sources": [
+        "reddit"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "Built a fitness app that checks your exercise form using your phone camera",
+      "url": "https://www.reddit.com/r/Fitness_India/comments/1y5wrmh/built_a_fitness_app_that_checks_your_exercise/"
+    },
+    {
+      "candidate_id": "https://reddit.com/r/testflight/comments/1xwb5fz/myfit_fitness_tracker_beta",
+      "cluster_id": "cluster-4",
+      "engagement": 11,
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 43,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 22.0,
+      "item_id": "R33",
+      "local_relevance": 0.32,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "R33",
+            "native_rank": 4,
+            "source": "reddit",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:reddit": 4
+      },
+      "rerank_score": 12.0,
+      "rrf_score": 0.0078125,
+      "snippet": "Hi everyone, I\u2019m the developer of MyFit: Workout Tracker, a new iOS app for people who want strength training and cardio in one place. I\u2019m looking for a small group of TestFlight testers before launch. Been building this out over the course of a year as a stay-at-home dad who is frustrated by most fitness tracking apps requiring a subscription for features that should come standard.\n\nWhat it does:",
+      "source": "reddit",
+      "source_items": [
+        {
+          "body": "MyFit: Fitness Tracker beta\nHi everyone, I\u2019m the developer of MyFit: Workout Tracker, a new iOS app for people who want strength training and cardio in one place. I\u2019m looking for a small group of TestFlight testers before launch. Been building this out over the course of a year as a stay-at-home dad who is frustrated by most fitness tracking apps requiring a subscription for features that should come standard.\n\nWhat it does:\n\n\u2022 Strength routines with sets, rep ranges, rest timers, supersets, and a plate calculator\n\n\u2022 Outdo",
+          "container": "TestFlight",
+          "date_confidence": "high",
+          "engagement": {
+            "num_comments": 2,
+            "score": 1
+          },
+          "engagement_score": 11,
+          "freshness": 43,
+          "item_id": "R33",
+          "local_rank_score": 0.3265,
+          "local_relevance": 0.32,
+          "metadata": {
+            "comment_insights": [],
+            "top_comments": []
+          },
+          "published_at": "2026-11-14",
+          "relevance_hint": 0.42,
+          "snippet": "Hi everyone, I\u2019m the developer of MyFit: Workout Tracker, a new iOS app for people who want strength training and cardio in one place. I\u2019m looking for a small group of TestFlight testers before launch. Been building this out over the course of a year as a stay-at-home dad who is frustrated by most fitness tracking apps requiring a subscription for features that should come standard.\n\nWhat it does:",
+          "source": "reddit",
+          "source_quality": 0.6,
+          "title": "MyFit: Fitness Tracker beta",
+          "url": "https://www.reddit.com/r/TestFlight/comments/1xwb5fz/myfit_fitness_tracker_beta/",
+          "why_relevant": "Reddit global search"
+        }
+      ],
+      "source_quality": 0.6,
+      "sources": [
+        "reddit"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "MyFit: Fitness Tracker beta",
+      "url": "https://www.reddit.com/r/TestFlight/comments/1xwb5fz/myfit_fitness_tracker_beta/"
+    },
+    {
+      "candidate_id": "https://reddit.com/r/fitnesstrackers/comments/1xutr5d/full_send_on_my_frustrations_with_fitness",
+      "cluster_id": "cluster-5",
+      "engagement": 2,
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 41,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 14.0,
+      "item_id": "R36",
+      "local_relevance": 0.32,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "R36",
+            "native_rank": 5,
+            "source": "reddit",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:reddit": 5
+      },
+      "rerank_score": 11.600000000000001,
+      "rrf_score": 0.007692307692307693,
+      "snippet": "I\u2019ve been obsessively tracking my training and biometrics since the Palm Pilot and Garmin Forerunner 101. Over the last five years alone, I\u2019ve daily driven through everything from Samsung, Fitbit, Whoop,Oura, Garmin, Polar AND the training apps. I still found myself frustrated. I was wearing multiple devices at once, trying to make sense of conflicting data, and realizing no single device/app was",
+      "source": "reddit",
+      "source_items": [
+        {
+          "body": "Full Send on my Frustrations with Fitness Wearables and Apps\nI\u2019ve been obsessively tracking my training and biometrics since the Palm Pilot and Garmin Forerunner 101. Over the last five years alone, I\u2019ve daily driven through everything from Samsung, Fitbit, Whoop,Oura, Garmin, Polar AND the training apps. I still found myself frustrated. I was wearing multiple devices at once, trying to make sense of conflicting data, and realizing no single device/app was completing the puzzle. Realizing that certain wearables fall short in specific areas made me second-",
+          "container": "FitnessTrackers",
+          "date_confidence": "high",
+          "engagement": {
+            "num_comments": 0,
+            "score": 1
+          },
+          "engagement_score": 2,
+          "freshness": 41,
+          "item_id": "R36",
+          "local_rank_score": 0.3125,
+          "local_relevance": 0.32,
+          "metadata": {
+            "comment_insights": [],
+            "top_comments": []
+          },
+          "published_at": "2026-11-13",
+          "relevance_hint": 0.4,
+          "snippet": "I\u2019ve been obsessively tracking my training and biometrics since the Palm Pilot and Garmin Forerunner 101. Over the last five years alone, I\u2019ve daily driven through everything from Samsung, Fitbit, Whoop,Oura, Garmin, Polar AND the training apps. I still found myself frustrated. I was wearing multiple devices at once, trying to make sense of conflicting data, and realizing no single device/app was",
+          "source": "reddit",
+          "source_quality": 0.6,
+          "title": "Full Send on my Frustrations with Fitness Wearables and Apps",
+          "url": "https://www.reddit.com/r/FitnessTrackers/comments/1xutr5d/full_send_on_my_frustrations_with_fitness/",
+          "why_relevant": "Reddit global search"
+        }
+      ],
+      "source_quality": 0.6,
+      "sources": [
+        "reddit"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "Full Send on my Frustrations with Fitness Wearables and Apps",
+      "url": "https://www.reddit.com/r/FitnessTrackers/comments/1xutr5d/full_send_on_my_frustrations_with_fitness/"
+    },
+    {
+      "candidate_id": "https://reddit.com/r/applewatchfitness/comments/1yiihfc/indie_dev_building_an_app_that_fixes_all_my",
+      "cluster_id": "cluster-6",
+      "engagement": 0,
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 97,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 10.0,
+      "item_id": "R37",
+      "local_relevance": 0.23,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "R37",
+            "native_rank": 2,
+            "source": "reddit",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:reddit": 2
+      },
+      "rerank_score": 16.5,
+      "rrf_score": 0.008064516129032258,
+      "snippet": "Hi everyone,\n\nI just released a passion project of mine that I've been working on for the last year, and I would love to get some feedback on how this does at solving what I imagine are points of frustration / friction we've all experienced using our Apple Watches to track workouts.\n\nThe app is called Cooldown. It reads your existing Watch workouts straight from Apple Health, so there's nothing to",
+      "source": "reddit",
+      "source_items": [
+        {
+          "body": "Indie dev building an app that fixes all my frustrations with the Apple Watch / Health fitness ecosystem \u2013\u00a0looking for feedback!\nHi everyone,\n\nI just released a passion project of mine that I've been working on for the last year, and I would love to get some feedback on how this does at solving what I imagine are points of frustration / friction we've all experienced using our Apple Watches to track workouts.\n\nThe app is called Cooldown. It reads your existing Watch workouts straight from Apple Health, so there's nothing to set up. Everything is maximally private by design \u2013\u00a0no sign-up, no account to manage, and no server",
+          "container": "AppleWatchFitness",
+          "date_confidence": "high",
+          "engagement": {
+            "num_comments": 1,
+            "score": 0
+          },
+          "engagement_score": 0,
+          "freshness": 97,
+          "item_id": "R37",
+          "local_rank_score": 0.392,
+          "local_relevance": 0.23,
+          "metadata": {
+            "comment_insights": [],
+            "top_comments": []
+          },
+          "published_at": "2026-12-11",
+          "relevance_hint": 0.54,
+          "snippet": "Hi everyone,\n\nI just released a passion project of mine that I've been working on for the last year, and I would love to get some feedback on how this does at solving what I imagine are points of frustration / friction we've all experienced using our Apple Watches to track workouts.\n\nThe app is called Cooldown. It reads your existing Watch workouts straight from Apple Health, so there's nothing to",
+          "source": "reddit",
+          "source_quality": 0.6,
+          "title": "Indie dev building an app that fixes all my frustrations with the Apple Watch / Health fitness ecosystem \u2013\u00a0looking for feedback!",
+          "url": "https://www.reddit.com/r/AppleWatchFitness/comments/1yiihfc/indie_dev_building_an_app_that_fixes_all_my/",
+          "why_relevant": "Reddit global search"
+        }
+      ],
+      "source_quality": 0.6,
+      "sources": [
+        "reddit"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "Indie dev building an app that fixes all my frustrations with the Apple Watch / Health fitness ecosystem \u2013\u00a0looking for feedback!",
+      "url": "https://www.reddit.com/r/AppleWatchFitness/comments/1yiihfc/indie_dev_building_an_app_that_fixes_all_my/"
+    }
+  ],
+  "topic": "fitness \"frustrated with\" app",
+  "warnings": [
+    "Top evidence is highly concentrated in one source."
+  ]
+}
