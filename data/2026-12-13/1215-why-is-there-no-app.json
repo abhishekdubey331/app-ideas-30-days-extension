@@ -1,0 +1,286 @@
+{
+  "artifacts": {
+    "grounding": [],
+    "plan_source": "deterministic",
+    "pre_research_flags_present": false,
+    "resolved": {
+      "context": "",
+      "entity": "\"why is there no app\"",
+      "github_repos": [],
+      "github_user": "",
+      "subreddits": [],
+      "x_handle": ""
+    }
+  },
+  "clusters": [
+    {
+      "candidate_ids": [
+        "https://instagram.com/reel/dgid8wvrf5q"
+      ],
+      "cluster_id": "cluster-1",
+      "representative_ids": [
+        "https://instagram.com/reel/dgid8wvrf5q"
+      ],
+      "score": 0.0,
+      "sources": [
+        "instagram"
+      ],
+      "title": "As many of u know, Q&A has been one of my favorite things to do since I started making content almost two decades ago \u2026 and the more questio"
+    },
+    {
+      "candidate_ids": [
+        "https://tiktok.com/@ilove_chikiiwa/video/7712793693392096519"
+      ],
+      "cluster_id": "cluster-2",
+      "representative_ids": [
+        "https://tiktok.com/@ilove_chikiiwa/video/7712793693392096519"
+      ],
+      "score": 0.0,
+      "sources": [
+        "tiktok"
+      ],
+      "title": "WHY WHY WHY"
+    }
+  ],
+  "errors_by_source": {},
+  "generated_at": "2026-12-13T12:15:46.116065+00:00",
+  "items_by_source": {
+    "instagram": [
+      {
+        "author": "garyvee",
+        "body": "As many of u know, Q&A has been one of my favorite things to do since I started making content almost two decades ago \u2026 and the more questions that flood in through my DMs, the more I wish I could get back to every single one. That\u2019s why I\u2019m so excited about this post \u2764\ufe0f\n\nI teamed up with @heygen_official to make a personal avatar of me, @hey_garyvee . We\u2019re pulling from years and years and years of my footage to answer one of your questions every day for the next year \u2026 in whatever language you speak \ud83c\udf0e\n\nFollow @hey_garyvee and leave the question you\u2019ve always wanted to ask me in the comments. I\u2019m excited for you to try it out and continue tweaking it to make it bring as much value as possible\n\n#HeyGenPartner\nAre you doubting yourself? Need business advice? Wish you could have me in your pocket? Now you can. Introducing Hey Gary V, my personal channel where my personal avatar answers all of your questions every single day. What if I fail in front of everybody? Who gives a fuck if you fail? That's how you learn. When am I going to be somebody? You're somebody now. But wait, there's more! I'm going global! \u00bfC\u00f3mo hago crecer mi negocio en las redes sociales? Deja de esperar el momento perfecto. Empieza a publicar. Follow Hey Gary V, and leave your questions in the comments, and my personal avatar will give you the answers. In fact, how should I end this video? A question just came in. He wants to know how to end the video. Tell him to queue the graphic! Follow Hey Gary V and comment your questions. I'll select answers daily for 365 days. No shipping, no handling, just an unreasonable amount of Gary.",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 522,
+          "likes": 3197,
+          "views": 45129
+        },
+        "engagement_score": 50,
+        "freshness": 61,
+        "item_id": "IG1",
+        "local_rank_score": 0.33249999999999996,
+        "local_relevance": 0.2,
+        "metadata": {
+          "hashtags": [
+            "HeyGenPartner"
+          ],
+          "top_comments": []
+        },
+        "published_at": "2026-11-24",
+        "relevance_hint": 0.24,
+        "snippet": "Are you doubting yourself? Need business advice? Wish you could have me in your pocket? Now you can. Introducing Hey Gary V, my personal channel where my personal avatar answers all of your questions every single day. What if I fail in front of everybody? Who gives a fuck if you fail? That's how you learn. When am I going to be somebody? You're somebody now. But wait, there's more! I'm going global! \u00bfC\u00f3mo hago crecer mi negocio en las redes sociales? Deja de esperar el momento perfecto. Empieza a publicar. Follow Hey Gary V, and leave your questions in the comments, and my personal avatar will give you the answers. In fact, how should I end this video? A...",
+        "source": "instagram",
+        "source_quality": 0.58,
+        "title": "As many of u know, Q&A has been one of my favorite things to do since I started making content almost two decades ago \u2026 and the more questio",
+        "url": "https://www.instagram.com/reel/DgID8wVRF5q/",
+        "why_relevant": "Instagram: As many of u know, Q&A has been one of my favorite things to"
+      }
+    ],
+    "tiktok": [
+      {
+        "author": "ilove_chikiiwa",
+        "body": "WHY WHY WHY",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 5,
+          "likes": 11,
+          "shares": 0,
+          "views": 1000
+        },
+        "engagement_score": 24,
+        "freshness": 67,
+        "item_id": "TK10",
+        "local_rank_score": 0.34750000000000003,
+        "local_relevance": 0.24,
+        "metadata": {
+          "hashtags": [],
+          "top_comments": []
+        },
+        "published_at": "2026-11-27",
+        "relevance_hint": 0.29,
+        "snippet": "WHY WHY WHY",
+        "source": "tiktok",
+        "source_quality": 0.58,
+        "title": "WHY WHY WHY",
+        "url": "https://www.tiktok.com/@ilove_chikiiwa/video/7712793693392096519",
+        "why_relevant": "TikTok: WHY WHY WHY"
+      }
+    ]
+  },
+  "provider_runtime": {
+    "planner_model": "google/gemini-flash-2.0",
+    "reasoning_provider": "openrouter",
+    "rerank_model": "google/gemini-flash-2.0",
+    "x_search_backend": "bird"
+  },
+  "query_plan": {
+    "cluster_mode": "none",
+    "freshness_mode": "evergreen_ok",
+    "intent": "concept",
+    "notes": [
+      "fallback-plan (LLM error: HTTPError)"
+    ],
+    "raw_topic": "\"why is there no app\"",
+    "source_weights": {
+      "instagram": 0.5,
+      "tiktok": 0.5
+    },
+    "subqueries": [
+      {
+        "label": "primary",
+        "ranking_query": "What recent evidence from the last 30 days is most relevant to \"why is there no app\", especially about \"why there no app\"?",
+        "search_query": "\"why there no app\"",
+        "sources": [
+          "tiktok",
+          "instagram"
+        ],
+        "weight": 1.0
+      }
+    ]
+  },
+  "range_from": "2026-11-13",
+  "range_to": "2026-12-13",
+  "ranked_candidates": [
+    {
+      "candidate_id": "https://instagram.com/reel/dgid8wvrf5q",
+      "cluster_id": "cluster-1",
+      "engagement": 50,
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 61,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 40,
+      "item_id": "IG1",
+      "local_relevance": 0.2,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "IG1",
+            "native_rank": 1,
+            "source": "instagram",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:instagram": 1
+      },
+      "rerank_score": 7.0,
+      "rrf_score": 0.00819672131147541,
+      "snippet": "Are you doubting yourself? Need business advice? Wish you could have me in your pocket? Now you can. Introducing Hey Gary V, my personal channel where my personal avatar answers all of your questions every single day. What if I fail in front of everybody? Who gives a fuck if you fail? That's how you learn. When am I going to be somebody? You're somebody now. But wait, there's more! I'm going global! \u00bfC\u00f3mo hago crecer mi negocio en las redes sociales? Deja de esperar el momento perfecto. Empieza a publicar. Follow Hey Gary V, and leave your questions in the comments, and my personal avatar will give you the answers. In fact, how should I end this video? A...",
+      "source": "instagram",
+      "source_items": [
+        {
+          "author": "garyvee",
+          "body": "As many of u know, Q&A has been one of my favorite things to do since I started making content almost two decades ago \u2026 and the more questions that flood in through my DMs, the more I wish I could get back to every single one. That\u2019s why I\u2019m so excited about this post \u2764\ufe0f\n\nI teamed up with @heygen_official to make a personal avatar of me, @hey_garyvee . We\u2019re pulling from years and years and years of my footage to answer one of your questions every day for the next year \u2026 in whatever language you speak \ud83c\udf0e\n\nFollow @hey_garyvee and leave the question you\u2019ve always wanted to ask me in the comments. I\u2019m excited for you to try it out and continue tweaking it to make it bring as much value as possible\n\n#HeyGenPartner\nAre you doubting yourself? Need business advice? Wish you could have me in your pocket? Now you can. Introducing Hey Gary V, my personal channel where my personal avatar answers all of your questions every single day. What if I fail in front of everybody? Who gives a fuck if you fail? That's how you learn. When am I going to be somebody? You're somebody now. But wait, there's more! I'm going global! \u00bfC\u00f3mo hago crecer mi negocio en las redes sociales? Deja de esperar el momento perfecto. Empieza a publicar. Follow Hey Gary V, and leave your questions in the comments, and my personal avatar will give you the answers. In fact, how should I end this video? A question just came in. He wants to know how to end the video. Tell him to queue the graphic! Follow Hey Gary V and comment your questions. I'll select answers daily for 365 days. No shipping, no handling, just an unreasonable amount of Gary.",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 522,
+            "likes": 3197,
+            "views": 45129
+          },
+          "engagement_score": 50,
+          "freshness": 61,
+          "item_id": "IG1",
+          "local_rank_score": 0.33249999999999996,
+          "local_relevance": 0.2,
+          "metadata": {
+            "hashtags": [
+              "HeyGenPartner"
+            ],
+            "top_comments": []
+          },
+          "published_at": "2026-11-24",
+          "relevance_hint": 0.24,
+          "snippet": "Are you doubting yourself? Need business advice? Wish you could have me in your pocket? Now you can. Introducing Hey Gary V, my personal channel where my personal avatar answers all of your questions every single day. What if I fail in front of everybody? Who gives a fuck if you fail? That's how you learn. When am I going to be somebody? You're somebody now. But wait, there's more! I'm going global! \u00bfC\u00f3mo hago crecer mi negocio en las redes sociales? Deja de esperar el momento perfecto. Empieza a publicar. Follow Hey Gary V, and leave your questions in the comments, and my personal avatar will give you the answers. In fact, how should I end this video? A...",
+          "source": "instagram",
+          "source_quality": 0.58,
+          "title": "As many of u know, Q&A has been one of my favorite things to do since I started making content almost two decades ago \u2026 and the more questio",
+          "url": "https://www.instagram.com/reel/DgID8wVRF5q/",
+          "why_relevant": "Instagram: As many of u know, Q&A has been one of my favorite things to"
+        }
+      ],
+      "source_quality": 0.58,
+      "sources": [
+        "instagram"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "As many of u know, Q&A has been one of my favorite things to do since I started making content almost two decades ago \u2026 and the more questio",
+      "url": "https://www.instagram.com/reel/DgID8wVRF5q/"
+    },
+    {
+      "candidate_id": "https://tiktok.com/@ilove_chikiiwa/video/7712793693392096519",
+      "cluster_id": "cluster-2",
+      "engagement": 24,
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 67,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 66.55,
+      "item_id": "TK10",
+      "local_relevance": 0.24,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "TK10",
+            "native_rank": 1,
+            "source": "tiktok",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:tiktok": 1
+      },
+      "rerank_score": 10.999999999999993,
+      "rrf_score": 0.00819672131147541,
+      "snippet": "WHY WHY WHY",
+      "source": "tiktok",
+      "source_items": [
+        {
+          "author": "ilove_chikiiwa",
+          "body": "WHY WHY WHY",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 5,
+            "likes": 11,
+            "shares": 0,
+            "views": 1000
+          },
+          "engagement_score": 24,
+          "freshness": 67,
+          "item_id": "TK10",
+          "local_rank_score": 0.34750000000000003,
+          "local_relevance": 0.24,
+          "metadata": {
+            "hashtags": [],
+            "top_comments": []
+          },
+          "published_at": "2026-11-27",
+          "relevance_hint": 0.29,
+          "snippet": "WHY WHY WHY",
+          "source": "tiktok",
+          "source_quality": 0.58,
+          "title": "WHY WHY WHY",
+          "url": "https://www.tiktok.com/@ilove_chikiiwa/video/7712793693392096519",
+          "why_relevant": "TikTok: WHY WHY WHY"
+        }
+      ],
+      "source_quality": 0.58,
+      "sources": [
+        "tiktok"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "WHY WHY WHY",
+      "url": "https://www.tiktok.com/@ilove_chikiiwa/video/7712793693392096519"
+    }
+  ],
+  "topic": "\"why is there no app\"",
+  "warnings": [
+    "Evidence is thin for this topic."
+  ]
+}
