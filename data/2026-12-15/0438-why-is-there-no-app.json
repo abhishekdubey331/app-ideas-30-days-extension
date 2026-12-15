@@ -1,0 +1,567 @@
+{
+  "artifacts": {
+    "grounding": [],
+    "plan_source": "deterministic",
+    "pre_research_flags_present": false,
+    "resolved": {
+      "context": "",
+      "entity": "\"why is there no app\"",
+      "github_repos": [],
+      "github_user": "",
+      "subreddits": [],
+      "x_handle": ""
+    }
+  },
+  "clusters": [
+    {
+      "candidate_ids": [
+        "https://x.com/mr_govindsingh/status/2132696388354080869"
+      ],
+      "cluster_id": "cluster-1",
+      "representative_ids": [
+        "https://x.com/mr_govindsingh/status/2132696388354080869"
+      ],
+      "score": 8.67612903225806,
+      "sources": [
+        "x"
+      ],
+      "title": "Hey @Google, Tag Assistant used to show tags on any site, no sign-in needed. Now it says \"No tags found\" unless you sign in with GTM access."
+    },
+    {
+      "candidate_ids": [
+        "https://x.com/leilaghalibu/status/2132695552928387087"
+      ],
+      "cluster_id": "cluster-2",
+      "representative_ids": [
+        "https://x.com/leilaghalibu/status/2132695552928387087"
+      ],
+      "score": 8.644126984126977,
+      "sources": [
+        "x"
+      ],
+      "title": "@IsaacKyeswa01 Evidence first you say; why is a former ULS president hearing a ULS matter, will there be any fairness? No"
+    },
+    {
+      "candidate_ids": [
+        "https://x.com/crypticwombat86/status/2132695686907064521"
+      ],
+      "cluster_id": "cluster-3",
+      "representative_ids": [
+        "https://x.com/crypticwombat86/status/2132695686907064521"
+      ],
+      "score": 0.0,
+      "sources": [
+        "x"
+      ],
+      "title": "Many people seem surprised Bitcoin is back below 45k I don't know why we are still in a bear market. There is no real indication that btc ha"
+    },
+    {
+      "candidate_ids": [
+        "https://x.com/moranitrading/status/2132696711713706117"
+      ],
+      "cluster_id": "cluster-4",
+      "representative_ids": [
+        "https://x.com/moranitrading/status/2132696711713706117"
+      ],
+      "score": 0.0,
+      "sources": [
+        "x"
+      ],
+      "title": "Why do pennant breakouts fail so often?\n\nA pennant is one of the most popular patterns in trading. That's exactly the problem.\n\n1. Everyone"
+    },
+    {
+      "candidate_ids": [
+        "https://x.com/arteph2/status/2132695568279306250"
+      ],
+      "cluster_id": "cluster-5",
+      "representative_ids": [
+        "https://x.com/arteph2/status/2132695568279306250"
+      ],
+      "score": 0.0,
+      "sources": [
+        "x"
+      ],
+      "title": "@thewitcher @ladygaga What is happening to the world goddammit? There is nobody, no men in this project to speak up to the leftists weirdos"
+    }
+  ],
+  "errors_by_source": {},
+  "generated_at": "2026-12-15T04:38:54.128315+00:00",
+  "items_by_source": {
+    "bluesky": [],
+    "x": [
+      {
+        "author": "mr_govindsingh",
+        "body": "Hey @Google, Tag Assistant used to show tags on any site, no sign-in needed. Now it says \"No tags found\" unless you sign in with GTM access. \n\nThe tags are right there in the page source. \n\nWhy hide them? Now every client call needs 30+ min of explaining. #GTM #GA4 https://t.co/23VO8jfHx7",
+        "date_confidence": "high",
+        "engagement": {
+          "likes": 0,
+          "replies": 0,
+          "reposts": 0
+        },
+        "freshness": 100,
+        "item_id": "X7",
+        "local_rank_score": 0.4385,
+        "local_relevance": 0.29,
+        "metadata": {},
+        "published_at": "2026-12-15",
+        "relevance_hint": 0.87,
+        "snippet": "Hey @Google, Tag Assistant used to show tags on any site, no sign-in needed. Now it says \"No tags found\" unless you sign in with GTM access. The tags are right there in the page source. Why hide them? Now every client call needs 30+ min of explaining. #GTM #GA4 https://t.co/23VO8jfHx7",
+        "source": "x",
+        "source_quality": 0.68,
+        "title": "Hey @Google, Tag Assistant used to show tags on any site, no sign-in needed. Now it says \"No tags found\" unless you sign in with GTM access.",
+        "url": "https://x.com/mr_govindsingh/status/2132696388354080869",
+        "why_relevant": ""
+      },
+      {
+        "author": "LeilaGhalibu",
+        "body": "@IsaacKyeswa01 Evidence first you say; why is a former ULS president hearing a ULS matter, will there be any fairness? No",
+        "date_confidence": "high",
+        "engagement": {
+          "likes": 0,
+          "replies": 0,
+          "reposts": 0
+        },
+        "freshness": 100,
+        "item_id": "X27",
+        "local_rank_score": 0.4385,
+        "local_relevance": 0.29,
+        "metadata": {},
+        "published_at": "2026-12-15",
+        "relevance_hint": 0.87,
+        "snippet": "@IsaacKyeswa01 Evidence first you say; why is a former ULS president hearing a ULS matter, will there be any fairness? No",
+        "source": "x",
+        "source_quality": 0.68,
+        "title": "@IsaacKyeswa01 Evidence first you say; why is a former ULS president hearing a ULS matter, will there be any fairness? No",
+        "url": "https://x.com/LeilaGhalibu/status/2132695552928387087",
+        "why_relevant": ""
+      },
+      {
+        "author": "moranitrading",
+        "body": "Why do pennant breakouts fail so often?\n\nA pennant is one of the most popular patterns in trading. That's exactly the problem.\n\n1. Everyone sees the same pennant.\n2. Everyone enters on the same breakout candle.\n3. Everyone places their stop just below the pennant.\n\nThat cluster of stops is liquidity. Larger players need liquidity to fill big orders, so price often moves there first.\n\nThe result: the breakout works for a few candles, reverses, takes out the stops below the pennant, and only then",
+        "date_confidence": "high",
+        "engagement": {
+          "likes": 1,
+          "replies": 0,
+          "reposts": 0
+        },
+        "engagement_score": 50,
+        "freshness": 100,
+        "item_id": "X13",
+        "local_rank_score": 0.43,
+        "local_relevance": 0.2,
+        "metadata": {},
+        "published_at": "2026-12-15",
+        "relevance_hint": 0.54,
+        "snippet": "Why do pennant breakouts fail so often? A pennant is one of the most popular patterns in trading. That's exactly the problem. 1. Everyone sees the same pennant. 2. Everyone enters on the same breakout candle. 3. Everyone places their stop just below the pennant. That cluster of stops is liquidity. Larger players need liquidity to fill big orders, so price often moves there first. The result: the breakout works for a few candles, reverses, takes out the stops below the pennant, and only then",
+        "source": "x",
+        "source_quality": 0.68,
+        "title": "Why do pennant breakouts fail so often?\n\nA pennant is one of the most popular patterns in trading. That's exactly the problem.\n\n1. Everyone",
+        "url": "https://x.com/moranitrading/status/2132696711713706117",
+        "why_relevant": ""
+      },
+      {
+        "author": "crypticwombat86",
+        "body": "Many people seem surprised Bitcoin is back below 45k I don't know why we are still in a bear market. There is no real indication that btc has bottomed. 40k could be the bottom but no one knows. Currently the world is still bearish and the AI/quantum fud hasn't vanished it's increased imo. Hope for the best but be prepared for more pain",
+        "date_confidence": "high",
+        "engagement": {
+          "likes": 2,
+          "replies": 1,
+          "reposts": 0
+        },
+        "engagement_score": 58,
+        "freshness": 100,
+        "item_id": "X24",
+        "local_rank_score": 0.425,
+        "local_relevance": 0.18,
+        "metadata": {},
+        "published_at": "2026-12-15",
+        "relevance_hint": 0.87,
+        "snippet": "Many people seem surprised Bitcoin is back below 45k I don't know why we are still in a bear market. There is no real indication that btc has bottomed. 40k could be the bottom but no one knows. Currently the world is still bearish and the AI/quantum fud hasn't vanished it's increased imo. Hope for the best but be prepared for more pain",
+        "source": "x",
+        "source_quality": 0.68,
+        "title": "Many people seem surprised Bitcoin is back below 45k I don't know why we are still in a bear market. There is no real indication that btc ha",
+        "url": "https://x.com/crypticwombat86/status/2132695686907064521",
+        "why_relevant": ""
+      },
+      {
+        "author": "arteph2",
+        "body": "@thewitcher @ladygaga What is happening to the world goddammit? There is nobody, no men in this project to speak up to the leftists weirdos that this a joke? That is why it is called the woke mind virus. It makes everything retarded. I am gay and even majority of gays dont speak like that.",
+        "date_confidence": "high",
+        "engagement": {
+          "likes": 1,
+          "replies": 0,
+          "reposts": 0
+        },
+        "engagement_score": 26,
+        "freshness": 100,
+        "item_id": "X26",
+        "local_rank_score": 0.393,
+        "local_relevance": 0.18,
+        "metadata": {},
+        "published_at": "2026-12-15",
+        "relevance_hint": 0.87,
+        "snippet": "@thewitcher @ladygaga What is happening to the world goddammit? There is nobody, no men in this project to speak up to the leftists weirdos that this a joke? That is why it is called the woke mind virus. It makes everything retarded. I am gay and even majority of gays dont speak like that.",
+        "source": "x",
+        "source_quality": 0.68,
+        "title": "@thewitcher @ladygaga What is happening to the world goddammit? There is nobody, no men in this project to speak up to the leftists weirdos",
+        "url": "https://x.com/arteph2/status/2132695568279306250",
+        "why_relevant": ""
+      }
+    ]
+  },
+  "provider_runtime": {
+    "planner_model": "google/gemini-flash-2.0",
+    "reasoning_provider": "openrouter",
+    "rerank_model": "google/gemini-flash-2.0",
+    "x_search_backend": "bird"
+  },
+  "query_plan": {
+    "cluster_mode": "none",
+    "freshness_mode": "evergreen_ok",
+    "intent": "concept",
+    "notes": [
+      "fallback-plan (LLM error: HTTPError)"
+    ],
+    "raw_topic": "\"why is there no app\"",
+    "source_weights": {
+      "bluesky": 0.5,
+      "x": 0.5
+    },
+    "subqueries": [
+      {
+        "label": "primary",
+        "ranking_query": "What recent evidence from the last 30 days is most relevant to \"why is there no app\", especially about \"why there no app\"?",
+        "search_query": "\"why there no app\"",
+        "sources": [
+          "x",
+          "bluesky"
+        ],
+        "weight": 1.0
+      }
+    ]
+  },
+  "range_from": "2026-11-15",
+  "range_to": "2026-12-15",
+  "ranked_candidates": [
+    {
+      "candidate_id": "https://x.com/mr_govindsingh/status/2132696388354080869",
+      "cluster_id": "cluster-1",
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 8.67612903225806,
+      "freshness": 100,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 0.0,
+      "item_id": "X7",
+      "local_relevance": 0.29,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "X7",
+            "native_rank": 2,
+            "source": "x",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:x": 2
+      },
+      "rerank_score": 22.099999999999994,
+      "rrf_score": 0.008064516129032258,
+      "snippet": "Hey @Google, Tag Assistant used to show tags on any site, no sign-in needed. Now it says \"No tags found\" unless you sign in with GTM access. The tags are right there in the page source. Why hide them? Now every client call needs 30+ min of explaining. #GTM #GA4 https://t.co/23VO8jfHx7",
+      "source": "x",
+      "source_items": [
+        {
+          "author": "mr_govindsingh",
+          "body": "Hey @Google, Tag Assistant used to show tags on any site, no sign-in needed. Now it says \"No tags found\" unless you sign in with GTM access. \n\nThe tags are right there in the page source. \n\nWhy hide them? Now every client call needs 30+ min of explaining. #GTM #GA4 https://t.co/23VO8jfHx7",
+          "date_confidence": "high",
+          "engagement": {
+            "likes": 0,
+            "replies": 0,
+            "reposts": 0
+          },
+          "freshness": 100,
+          "item_id": "X7",
+          "local_rank_score": 0.4385,
+          "local_relevance": 0.29,
+          "metadata": {},
+          "published_at": "2026-12-15",
+          "relevance_hint": 0.87,
+          "snippet": "Hey @Google, Tag Assistant used to show tags on any site, no sign-in needed. Now it says \"No tags found\" unless you sign in with GTM access. The tags are right there in the page source. Why hide them? Now every client call needs 30+ min of explaining. #GTM #GA4 https://t.co/23VO8jfHx7",
+          "source": "x",
+          "source_quality": 0.68,
+          "title": "Hey @Google, Tag Assistant used to show tags on any site, no sign-in needed. Now it says \"No tags found\" unless you sign in with GTM access.",
+          "url": "https://x.com/mr_govindsingh/status/2132696388354080869",
+          "why_relevant": ""
+        }
+      ],
+      "source_quality": 0.68,
+      "sources": [
+        "x"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "Hey @Google, Tag Assistant used to show tags on any site, no sign-in needed. Now it says \"No tags found\" unless you sign in with GTM access.",
+      "url": "https://x.com/mr_govindsingh/status/2132696388354080869"
+    },
+    {
+      "candidate_id": "https://x.com/leilaghalibu/status/2132695552928387087",
+      "cluster_id": "cluster-2",
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 8.644126984126977,
+      "freshness": 100,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 0.0,
+      "item_id": "X27",
+      "local_relevance": 0.29,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "X27",
+            "native_rank": 3,
+            "source": "x",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:x": 3
+      },
+      "rerank_score": 22.099999999999994,
+      "rrf_score": 0.007936507936507936,
+      "snippet": "@IsaacKyeswa01 Evidence first you say; why is a former ULS president hearing a ULS matter, will there be any fairness? No",
+      "source": "x",
+      "source_items": [
+        {
+          "author": "LeilaGhalibu",
+          "body": "@IsaacKyeswa01 Evidence first you say; why is a former ULS president hearing a ULS matter, will there be any fairness? No",
+          "date_confidence": "high",
+          "engagement": {
+            "likes": 0,
+            "replies": 0,
+            "reposts": 0
+          },
+          "freshness": 100,
+          "item_id": "X27",
+          "local_rank_score": 0.4385,
+          "local_relevance": 0.29,
+          "metadata": {},
+          "published_at": "2026-12-15",
+          "relevance_hint": 0.87,
+          "snippet": "@IsaacKyeswa01 Evidence first you say; why is a former ULS president hearing a ULS matter, will there be any fairness? No",
+          "source": "x",
+          "source_quality": 0.68,
+          "title": "@IsaacKyeswa01 Evidence first you say; why is a former ULS president hearing a ULS matter, will there be any fairness? No",
+          "url": "https://x.com/LeilaGhalibu/status/2132695552928387087",
+          "why_relevant": ""
+        }
+      ],
+      "source_quality": 0.68,
+      "sources": [
+        "x"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "@IsaacKyeswa01 Evidence first you say; why is a former ULS president hearing a ULS matter, will there be any fairness? No",
+      "url": "https://x.com/LeilaGhalibu/status/2132695552928387087"
+    },
+    {
+      "candidate_id": "https://x.com/crypticwombat86/status/2132695686907064521",
+      "cluster_id": "cluster-3",
+      "engagement": 58,
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 100,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 40,
+      "item_id": "X24",
+      "local_relevance": 0.18,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "X24",
+            "native_rank": 4,
+            "source": "x",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:x": 4
+      },
+      "rerank_score": 14.400000000000006,
+      "rrf_score": 0.0078125,
+      "snippet": "Many people seem surprised Bitcoin is back below 45k I don't know why we are still in a bear market. There is no real indication that btc has bottomed. 40k could be the bottom but no one knows. Currently the world is still bearish and the AI/quantum fud hasn't vanished it's increased imo. Hope for the best but be prepared for more pain",
+      "source": "x",
+      "source_items": [
+        {
+          "author": "crypticwombat86",
+          "body": "Many people seem surprised Bitcoin is back below 45k I don't know why we are still in a bear market. There is no real indication that btc has bottomed. 40k could be the bottom but no one knows. Currently the world is still bearish and the AI/quantum fud hasn't vanished it's increased imo. Hope for the best but be prepared for more pain",
+          "date_confidence": "high",
+          "engagement": {
+            "likes": 2,
+            "replies": 1,
+            "reposts": 0
+          },
+          "engagement_score": 58,
+          "freshness": 100,
+          "item_id": "X24",
+          "local_rank_score": 0.425,
+          "local_relevance": 0.18,
+          "metadata": {},
+          "published_at": "2026-12-15",
+          "relevance_hint": 0.87,
+          "snippet": "Many people seem surprised Bitcoin is back below 45k I don't know why we are still in a bear market. There is no real indication that btc has bottomed. 40k could be the bottom but no one knows. Currently the world is still bearish and the AI/quantum fud hasn't vanished it's increased imo. Hope for the best but be prepared for more pain",
+          "source": "x",
+          "source_quality": 0.68,
+          "title": "Many people seem surprised Bitcoin is back below 45k I don't know why we are still in a bear market. There is no real indication that btc ha",
+          "url": "https://x.com/crypticwombat86/status/2132695686907064521",
+          "why_relevant": ""
+        }
+      ],
+      "source_quality": 0.68,
+      "sources": [
+        "x"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "Many people seem surprised Bitcoin is back below 45k I don't know why we are still in a bear market. There is no real indication that btc ha",
+      "url": "https://x.com/crypticwombat86/status/2132695686907064521"
+    },
+    {
+      "candidate_id": "https://x.com/moranitrading/status/2132696711713706117",
+      "cluster_id": "cluster-4",
+      "engagement": 50,
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 100,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 40,
+      "item_id": "X13",
+      "local_relevance": 0.2,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "X13",
+            "native_rank": 1,
+            "source": "x",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:x": 1
+      },
+      "rerank_score": 15.799999999999997,
+      "rrf_score": 0.00819672131147541,
+      "snippet": "Why do pennant breakouts fail so often? A pennant is one of the most popular patterns in trading. That's exactly the problem. 1. Everyone sees the same pennant. 2. Everyone enters on the same breakout candle. 3. Everyone places their stop just below the pennant. That cluster of stops is liquidity. Larger players need liquidity to fill big orders, so price often moves there first. The result: the breakout works for a few candles, reverses, takes out the stops below the pennant, and only then",
+      "source": "x",
+      "source_items": [
+        {
+          "author": "moranitrading",
+          "body": "Why do pennant breakouts fail so often?\n\nA pennant is one of the most popular patterns in trading. That's exactly the problem.\n\n1. Everyone sees the same pennant.\n2. Everyone enters on the same breakout candle.\n3. Everyone places their stop just below the pennant.\n\nThat cluster of stops is liquidity. Larger players need liquidity to fill big orders, so price often moves there first.\n\nThe result: the breakout works for a few candles, reverses, takes out the stops below the pennant, and only then",
+          "date_confidence": "high",
+          "engagement": {
+            "likes": 1,
+            "replies": 0,
+            "reposts": 0
+          },
+          "engagement_score": 50,
+          "freshness": 100,
+          "item_id": "X13",
+          "local_rank_score": 0.43,
+          "local_relevance": 0.2,
+          "metadata": {},
+          "published_at": "2026-12-15",
+          "relevance_hint": 0.54,
+          "snippet": "Why do pennant breakouts fail so often? A pennant is one of the most popular patterns in trading. That's exactly the problem. 1. Everyone sees the same pennant. 2. Everyone enters on the same breakout candle. 3. Everyone places their stop just below the pennant. That cluster of stops is liquidity. Larger players need liquidity to fill big orders, so price often moves there first. The result: the breakout works for a few candles, reverses, takes out the stops below the pennant, and only then",
+          "source": "x",
+          "source_quality": 0.68,
+          "title": "Why do pennant breakouts fail so often?\n\nA pennant is one of the most popular patterns in trading. That's exactly the problem.\n\n1. Everyone",
+          "url": "https://x.com/moranitrading/status/2132696711713706117",
+          "why_relevant": ""
+        }
+      ],
+      "source_quality": 0.68,
+      "sources": [
+        "x"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "Why do pennant breakouts fail so often?\n\nA pennant is one of the most popular patterns in trading. That's exactly the problem.\n\n1. Everyone",
+      "url": "https://x.com/moranitrading/status/2132696711713706117"
+    },
+    {
+      "candidate_id": "https://x.com/arteph2/status/2132695568279306250",
+      "cluster_id": "cluster-5",
+      "engagement": 26,
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 100,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 40,
+      "item_id": "X26",
+      "local_relevance": 0.18,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "X26",
+            "native_rank": 5,
+            "source": "x",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:x": 5
+      },
+      "rerank_score": 14.400000000000006,
+      "rrf_score": 0.007692307692307693,
+      "snippet": "@thewitcher @ladygaga What is happening to the world goddammit? There is nobody, no men in this project to speak up to the leftists weirdos that this a joke? That is why it is called the woke mind virus. It makes everything retarded. I am gay and even majority of gays dont speak like that.",
+      "source": "x",
+      "source_items": [
+        {
+          "author": "arteph2",
+          "body": "@thewitcher @ladygaga What is happening to the world goddammit? There is nobody, no men in this project to speak up to the leftists weirdos that this a joke? That is why it is called the woke mind virus. It makes everything retarded. I am gay and even majority of gays dont speak like that.",
+          "date_confidence": "high",
+          "engagement": {
+            "likes": 1,
+            "replies": 0,
+            "reposts": 0
+          },
+          "engagement_score": 26,
+          "freshness": 100,
+          "item_id": "X26",
+          "local_rank_score": 0.393,
+          "local_relevance": 0.18,
+          "metadata": {},
+          "published_at": "2026-12-15",
+          "relevance_hint": 0.87,
+          "snippet": "@thewitcher @ladygaga What is happening to the world goddammit? There is nobody, no men in this project to speak up to the leftists weirdos that this a joke? That is why it is called the woke mind virus. It makes everything retarded. I am gay and even majority of gays dont speak like that.",
+          "source": "x",
+          "source_quality": 0.68,
+          "title": "@thewitcher @ladygaga What is happening to the world goddammit? There is nobody, no men in this project to speak up to the leftists weirdos",
+          "url": "https://x.com/arteph2/status/2132695568279306250",
+          "why_relevant": ""
+        }
+      ],
+      "source_quality": 0.68,
+      "sources": [
+        "x"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "@thewitcher @ladygaga What is happening to the world goddammit? There is nobody, no men in this project to speak up to the leftists weirdos",
+      "url": "https://x.com/arteph2/status/2132695568279306250"
+    }
+  ],
+  "topic": "\"why is there no app\"",
+  "warnings": [
+    "Top evidence is highly concentrated in one source."
+  ]
+}
