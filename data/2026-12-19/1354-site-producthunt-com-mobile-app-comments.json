@@ -1,0 +1,169 @@
+{
+  "artifacts": {
+    "grounding": [],
+    "plan_source": "deterministic",
+    "pre_research_flags_present": false,
+    "resolved": {
+      "context": "",
+      "entity": "site:producthunt.com mobile app comments",
+      "github_repos": [],
+      "github_user": "",
+      "subreddits": [],
+      "x_handle": ""
+    }
+  },
+  "clusters": [
+    {
+      "candidate_ids": [
+        "https://reddit.com/r/producthunters/comments/1ycjub0/subvora_is_now_live_on_product_hunt"
+      ],
+      "cluster_id": "cluster-1",
+      "representative_ids": [
+        "https://reddit.com/r/producthunters/comments/1ycjub0/subvora_is_now_live_on_product_hunt"
+      ],
+      "score": 0.0,
+      "sources": [
+        "reddit"
+      ],
+      "title": "\ud83d\ude80 SubVora is now live on Product Hunt!"
+    }
+  ],
+  "errors_by_source": {},
+  "generated_at": "2026-12-19T13:54:46.028469+00:00",
+  "items_by_source": {
+    "hackernews": [],
+    "reddit": [
+      {
+        "body": "\ud83d\ude80 SubVora is now live on Product Hunt!\nHey everyone! \ud83d\udc4b\n\nI built SubVora, a simple subscription tracker to help you manage recurring subscriptions, monitor monthly spending, and get reminders before renewals.\n\nNo complicated setup or unnecessary tracking. Just sign in, add your subscriptions and amounts, and you're good to go!\n\nWould love your feedback and support! \u2764\ufe0f\n\n\ud83d\ude80 Product Hunt: https://www.producthunt.com/products/subvora\n\n\ud83d\udcf1 Google Play: https://play.google.com/store/apps/details?id=com.subvora.mobile\n\n\ud83c\udf10 Website: https://splitz",
+        "container": "ProductHunters",
+        "date_confidence": "high",
+        "engagement": {
+          "num_comments": 1,
+          "score": 1
+        },
+        "engagement_score": 100,
+        "freshness": 70,
+        "item_id": "R1",
+        "local_rank_score": 0.38549999999999995,
+        "local_relevance": 0.17,
+        "metadata": {
+          "comment_insights": [],
+          "top_comments": []
+        },
+        "published_at": "2026-12-04",
+        "relevance_hint": 0.1,
+        "snippet": "Hey everyone! \ud83d\udc4b\n\nI built SubVora, a simple subscription tracker to help you manage recurring subscriptions, monitor monthly spending, and get reminders before renewals.\n\nNo complicated setup or unnecessary tracking. Just sign in, add your subscriptions and amounts, and you're good to go!\n\nWould love your feedback and support! \u2764\ufe0f\n\n\ud83d\ude80 Product Hunt: https://www.producthunt.com/products/subvora\n\n\ud83d\udcf1 Goog",
+        "source": "reddit",
+        "source_quality": 0.6,
+        "title": "\ud83d\ude80 SubVora is now live on Product Hunt!",
+        "url": "https://www.reddit.com/r/ProductHunters/comments/1ycjub0/subvora_is_now_live_on_product_hunt/",
+        "why_relevant": "Reddit global search"
+      }
+    ]
+  },
+  "provider_runtime": {
+    "planner_model": "google/gemini-flash-2.0",
+    "reasoning_provider": "openrouter",
+    "rerank_model": "google/gemini-flash-2.0",
+    "x_search_backend": "bird"
+  },
+  "query_plan": {
+    "cluster_mode": "none",
+    "freshness_mode": "evergreen_ok",
+    "intent": "concept",
+    "notes": [
+      "fallback-plan (LLM error: HTTPError)"
+    ],
+    "raw_topic": "site:producthunt.com mobile app comments",
+    "source_weights": {
+      "hackernews": 0.5,
+      "reddit": 0.5
+    },
+    "subqueries": [
+      {
+        "label": "primary",
+        "ranking_query": "What recent evidence from the last 30 days is most relevant to site:producthunt.com mobile app comments?",
+        "search_query": "site:producthunt.com mobile app comments",
+        "sources": [
+          "reddit",
+          "hackernews"
+        ],
+        "weight": 1.0
+      }
+    ]
+  },
+  "range_from": "2026-11-19",
+  "range_to": "2026-12-19",
+  "ranked_candidates": [
+    {
+      "candidate_id": "https://reddit.com/r/producthunters/comments/1ycjub0/subvora_is_now_live_on_product_hunt",
+      "cluster_id": "cluster-1",
+      "engagement": 100,
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 70,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 40,
+      "item_id": "R1",
+      "local_relevance": 0.17,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "R1",
+            "native_rank": 1,
+            "source": "reddit",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:reddit": 1
+      },
+      "rerank_score": 6.899999999999999,
+      "rrf_score": 0.00819672131147541,
+      "snippet": "Hey everyone! \ud83d\udc4b\n\nI built SubVora, a simple subscription tracker to help you manage recurring subscriptions, monitor monthly spending, and get reminders before renewals.\n\nNo complicated setup or unnecessary tracking. Just sign in, add your subscriptions and amounts, and you're good to go!\n\nWould love your feedback and support! \u2764\ufe0f\n\n\ud83d\ude80 Product Hunt: https://www.producthunt.com/products/subvora\n\n\ud83d\udcf1 Goog",
+      "source": "reddit",
+      "source_items": [
+        {
+          "body": "\ud83d\ude80 SubVora is now live on Product Hunt!\nHey everyone! \ud83d\udc4b\n\nI built SubVora, a simple subscription tracker to help you manage recurring subscriptions, monitor monthly spending, and get reminders before renewals.\n\nNo complicated setup or unnecessary tracking. Just sign in, add your subscriptions and amounts, and you're good to go!\n\nWould love your feedback and support! \u2764\ufe0f\n\n\ud83d\ude80 Product Hunt: https://www.producthunt.com/products/subvora\n\n\ud83d\udcf1 Google Play: https://play.google.com/store/apps/details?id=com.subvora.mobile\n\n\ud83c\udf10 Website: https://splitz",
+          "container": "ProductHunters",
+          "date_confidence": "high",
+          "engagement": {
+            "num_comments": 1,
+            "score": 1
+          },
+          "engagement_score": 100,
+          "freshness": 70,
+          "item_id": "R1",
+          "local_rank_score": 0.38549999999999995,
+          "local_relevance": 0.17,
+          "metadata": {
+            "comment_insights": [],
+            "top_comments": []
+          },
+          "published_at": "2026-12-04",
+          "relevance_hint": 0.1,
+          "snippet": "Hey everyone! \ud83d\udc4b\n\nI built SubVora, a simple subscription tracker to help you manage recurring subscriptions, monitor monthly spending, and get reminders before renewals.\n\nNo complicated setup or unnecessary tracking. Just sign in, add your subscriptions and amounts, and you're good to go!\n\nWould love your feedback and support! \u2764\ufe0f\n\n\ud83d\ude80 Product Hunt: https://www.producthunt.com/products/subvora\n\n\ud83d\udcf1 Goog",
+          "source": "reddit",
+          "source_quality": 0.6,
+          "title": "\ud83d\ude80 SubVora is now live on Product Hunt!",
+          "url": "https://www.reddit.com/r/ProductHunters/comments/1ycjub0/subvora_is_now_live_on_product_hunt/",
+          "why_relevant": "Reddit global search"
+        }
+      ],
+      "source_quality": 0.6,
+      "sources": [
+        "reddit"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "\ud83d\ude80 SubVora is now live on Product Hunt!",
+      "url": "https://www.reddit.com/r/ProductHunters/comments/1ycjub0/subvora_is_now_live_on_product_hunt/"
+    }
+  ],
+  "topic": "site:producthunt.com mobile app comments",
+  "warnings": [
+    "Evidence is thin for this topic."
+  ]
+}
