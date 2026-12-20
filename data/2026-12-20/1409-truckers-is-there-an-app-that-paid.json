@@ -1,0 +1,814 @@
+{
+  "artifacts": {
+    "grounding": [],
+    "plan_source": "deterministic",
+    "pre_research_flags_present": false,
+    "resolved": {
+      "context": "",
+      "entity": "truckers \"is there an app that\" paid",
+      "github_repos": [],
+      "github_user": "",
+      "subreddits": [],
+      "x_handle": ""
+    }
+  },
+  "clusters": [
+    {
+      "candidate_ids": [
+        "https://reddit.com/r/truckers/comments/1yj3loj/these_4_wheelers_be_knowing_what_they_be_doing"
+      ],
+      "cluster_id": "cluster-1",
+      "representative_ids": [
+        "https://reddit.com/r/truckers/comments/1yj3loj/these_4_wheelers_be_knowing_what_they_be_doing"
+      ],
+      "score": 0.0,
+      "sources": [
+        "reddit"
+      ],
+      "title": "These 4 wheelers be knowing what they be doing"
+    },
+    {
+      "candidate_ids": [
+        "https://reddit.com/r/truckers/comments/1yhlljm/so_honestly_how_much_did_you_make_this_year"
+      ],
+      "cluster_id": "cluster-2",
+      "representative_ids": [
+        "https://reddit.com/r/truckers/comments/1yhlljm/so_honestly_how_much_did_you_make_this_year"
+      ],
+      "score": 0.0,
+      "sources": [
+        "reddit"
+      ],
+      "title": "So honestly how much did you make this year?"
+    },
+    {
+      "candidate_ids": [
+        "https://reddit.com/r/truckers/comments/1y33l69/man_yall_fuckin_lied"
+      ],
+      "cluster_id": "cluster-3",
+      "representative_ids": [
+        "https://reddit.com/r/truckers/comments/1y33l69/man_yall_fuckin_lied"
+      ],
+      "score": 0.0,
+      "sources": [
+        "reddit"
+      ],
+      "title": "Man, y'all fuckin lied\ud83d\ude2d"
+    },
+    {
+      "candidate_ids": [
+        "https://reddit.com/r/truckers/comments/1yb19pg/trucker_christmas_present"
+      ],
+      "cluster_id": "cluster-4",
+      "representative_ids": [
+        "https://reddit.com/r/truckers/comments/1yb19pg/trucker_christmas_present"
+      ],
+      "score": 0.0,
+      "sources": [
+        "reddit"
+      ],
+      "title": "Trucker Christmas present?"
+    }
+  ],
+  "errors_by_source": {},
+  "generated_at": "2026-12-20T14:09:04.043778+00:00",
+  "items_by_source": {
+    "hackernews": [],
+    "reddit": [
+      {
+        "body": "These 4 wheelers be knowing what they be doing\nThe professional should've kept his cool tho, u get paid by the hour.\nThe \"driver\" (trucker) should get a lifetime ban on operating just about anything including a wheelbarrow. Ain\u2019t no way in hell I\u2019m letting someone trick me out of my trucking job especially in this economy. I see how hard they say it is to get a decent job these days. Ego is something you have leave behind in this industry I still believe we should be able to pit one 4 wheeler a year.",
+        "container": "Truckers",
+        "date_confidence": "high",
+        "engagement": {
+          "num_comments": 174,
+          "score": 353
+        },
+        "engagement_score": 61,
+        "freshness": 83,
+        "item_id": "R3",
+        "local_rank_score": 0.3855,
+        "local_relevance": 0.18,
+        "metadata": {
+          "comment_insights": [
+            "The \"driver\" (trucker) should get a lifetime ban on operating just about anything including a wheelbarrow.",
+            "That professional doesnt not get paid by the hour, but is still an idiot.",
+            "\u201cBe knowing what they be doing\u201d - good lord",
+            "Ain\u2019t no way in hell I\u2019m letting someone trick me out of my trucking job especially in this economy.",
+            "Best thing to do is just fall back and call in for suspected drunk driving,with erratic speeds and swerving all over the road",
+            "I\u2019d be curious to see how many people in this subreddit are 4 wheelers vs truck drivers",
+            "I was confused on what the trucker did wrong here until I realized that's the shoulder he's driving on.",
+            "I still believe we should be able to pit one 4 wheeler a year.",
+            "Many of us don't get paid by the hour, but I'm glad you think we do."
+          ],
+          "top_comments": [
+            {
+              "author": "FatCrusher9000",
+              "date": "2026-12-12",
+              "excerpt": "The \"driver\" (trucker) should get a lifetime ban on operating just about anything including a wheelbarrow.",
+              "score": 422,
+              "url": "https://reddit.com/r/Truckers/comments/1yj3loj/comment/19u0h7xnxfixw/"
+            },
+            {
+              "author": "East_History1325",
+              "date": "2026-12-12",
+              "excerpt": "Ain\u2019t no way in hell I\u2019m letting someone trick me out of my trucking job especially in this economy. I see how hard they say it is to get a decent job these days. Ego is something you have leave behind in this industry",
+              "score": 277,
+              "url": "https://reddit.com/r/Truckers/comments/1yj3loj/comment/19u0hhmei3fdu/"
+            },
+            {
+              "author": "ogbundleofsticks",
+              "date": "2026-12-12",
+              "excerpt": "I still believe we should be able to pit one 4 wheeler a year.",
+              "score": 154,
+              "url": "https://reddit.com/r/Truckers/comments/1yj3loj/comment/19u0k4v6ehxnm/"
+            },
+            {
+              "author": "TheBrahmanBull",
+              "date": "2026-12-12",
+              "excerpt": "Best thing to do is just fall back and call in for suspected drunk driving,with erratic speeds and swerving all over the road",
+              "score": 140,
+              "url": "https://reddit.com/r/Truckers/comments/1yj3loj/comment/19u0jv7kw5xur/"
+            },
+            {
+              "author": "TroubledCitizen-",
+              "date": "2026-12-12",
+              "excerpt": "I\u2019d be curious to see how many people in this subreddit are 4 wheelers vs truck drivers",
+              "score": 30,
+              "url": "https://reddit.com/r/Truckers/comments/1yj3loj/comment/19u0x58w7f15s/"
+            },
+            {
+              "author": "Successful-Worth-390",
+              "date": "2026-12-12",
+              "excerpt": "That professional doesnt not get paid by the hour, but is still an idiot.",
+              "score": 29,
+              "url": "https://reddit.com/r/Truckers/comments/1yj3loj/comment/19u0ij5oyn82o/"
+            },
+            {
+              "author": "TeaDrinkingTrucker",
+              "date": "2026-12-12",
+              "excerpt": "Many of us don't get paid by the hour, but I'm glad you think we do. Nonetheless, this driver shouldn't be pulling shit like this, no matter how irritating these passenger vehicle can be.",
+              "score": 26,
+              "url": "https://reddit.com/r/Truckers/comments/1yj3loj/comment/19u0rxfbcx40y/"
+            },
+            {
+              "author": "DepressedDragonBorn",
+              "date": "2026-12-12",
+              "excerpt": "I was confused on what the trucker did wrong here until I realized that's the shoulder he's driving on. Definitely shouldn't have gone on the shoulder.\n\n Although I come across NFI trucks on my route a lot, their trucks seem to be converted at 65.2, since I keep getting caught behind a bitch ass NFI",
+              "score": 15,
+              "url": "https://reddit.com/r/Truckers/comments/1yj3loj/comment/19u0spx9qb4pt/"
+            },
+            {
+              "author": "ConcentrateNo6127",
+              "date": "2026-12-12",
+              "excerpt": "You get paid by the hour?",
+              "score": 13,
+              "url": "https://reddit.com/r/Truckers/comments/1yj3loj/comment/19u0saeu90529/"
+            },
+            {
+              "author": "EnlightenedBuddah",
+              "date": "2026-12-12",
+              "excerpt": "\u201cBe knowing what they be doing\u201d - good lord",
+              "score": 12,
+              "url": "https://reddit.com/r/Truckers/comments/1yj3loj/comment/19u0y8xkm7xcz/"
+            }
+          ]
+        },
+        "published_at": "2026-12-12",
+        "relevance_hint": 0.04,
+        "snippet": "The \"driver\" (trucker) should get a lifetime ban on operating just about anything including a wheelbarrow. Ain\u2019t no way in hell I\u2019m letting someone trick me out of my trucking job especially in this economy. I see how hard they say it is to get a decent job these days. Ego is something you have leave behind in this industry I still believe we should be able to pit one 4 wheeler a year.",
+        "source": "reddit",
+        "source_quality": 0.6,
+        "title": "These 4 wheelers be knowing what they be doing",
+        "url": "https://www.reddit.com/r/Truckers/comments/1yj3loj/these_4_wheelers_be_knowing_what_they_be_doing/",
+        "why_relevant": "Reddit global search"
+      },
+      {
+        "body": "So honestly how much did you make this year?\nNone\nSome of yall are impressive\u2026\n\n I\u2019ll be right around $75K. Mon-Fri, home every day. Nice equipment. Start around 630-7 and done before 5 most days. Hardly ever have to work a Saturday. (2 in last 6 months) OT over 40. Average about 5 hrs or overtime every week. Biggest week was 53 hrs. No touch freight.\n\n I\u2019m 60 years old. I\u2019m happy with what I am getting. Don\u2019t blame you young guys running hard an Gonna end with about 130k as a Walmart driver. I should be around 192k. UPS team driver.",
+        "container": "Truckers",
+        "date_confidence": "high",
+        "engagement": {
+          "num_comments": 311,
+          "score": 102
+        },
+        "engagement_score": 53,
+        "freshness": 79,
+        "item_id": "R4",
+        "local_rank_score": 0.3675,
+        "local_relevance": 0.18,
+        "metadata": {
+          "comment_insights": [
+            "Some of yall are impressive\u2026\n\n I\u2019ll be right around $75K.",
+            "YTD 55k dedicated reefer lol. Shit compared to the other replies here but it\u2019s an easy route and I don\u2019t feel I\u2019m in a position to change jobs right n...",
+            "Gonna end with about 130k as a Walmart driver.",
+            "$170k with one check left heavy wrecker operator",
+            "I should be around 192k. UPS team driver.",
+            "I'm at 119k TMC flatbed as a trainer. Go out for one weekend then go home the next.",
+            "By years end, I\u2019ll be around 138,000. Dayton Freight home daily and weekends.",
+            "I'll wrap up the year around 125-130k. That's with taking about 12-14 weeks in total unpaid time off, because I work to live, not live to work.",
+            "$81,000 making between $29 than raise to $33 and now finally top pay scale in October at $39 with a 4% raise next year to $41.",
+            "Looking at 65k. Hourly. 8 a day, no weekends most of the year. Killer benefits."
+          ],
+          "top_comments": [
+            {
+              "author": "-Mikey2Toes",
+              "date": "2026-12-10",
+              "excerpt": "Some of yall are impressive\u2026\n\n I\u2019ll be right around $75K. Mon-Fri, home every day. Nice equipment. Start around 630-7 and done before 5 most days. Hardly ever have to work a Saturday. (2 in last 6 months) OT over 40. Average about 5 hrs or overtime every week. Biggest week was 53 hrs. No touch freight.\n\n I\u2019m 60 years old. I\u2019m happy with what I am getting. Don\u2019t blame you young guys running hard an",
+              "score": 75,
+              "url": "https://reddit.com/r/Truckers/comments/1yhlljm/comment/19tx50r6cmyo1/"
+            },
+            {
+              "author": "GhostlyCannibal94",
+              "date": "2026-12-10",
+              "excerpt": "Gonna end with about 130k as a Walmart driver.",
+              "score": 48,
+              "url": "https://reddit.com/r/Truckers/comments/1yhlljm/comment/19tx425vfzke8/"
+            },
+            {
+              "author": "supertrucker",
+              "date": "2026-12-10",
+              "excerpt": "I should be around 192k. UPS team driver.",
+              "score": 43,
+              "url": "https://reddit.com/r/Truckers/comments/1yhlljm/comment/19tx94mfd7e9v/"
+            },
+            {
+              "author": "threeglude",
+              "date": "2026-12-10",
+              "excerpt": "I'll wrap up the year around 125-130k. That's with taking about 12-14 weeks in total unpaid time off, because I work to live, not live to work. I haul cars for a living for a small carrier.\n\n Edit: That 12-14 weeks isn't counting long weekends for holidays either. I'll see a bump of 10-15/yr once I ",
+              "score": 33,
+              "url": "https://reddit.com/r/Truckers/comments/1yhlljm/comment/19tx87w55hber/"
+            },
+            {
+              "author": "skeeverbite",
+              "date": "2026-12-10",
+              "excerpt": "YTD 55k dedicated reefer lol. Shit compared to the other replies here but it\u2019s an easy route and I don\u2019t feel I\u2019m in a position to change jobs right now. It\u2019s enough to keep me and the wife fed and build a little savings so we\u2019re staying put for now.",
+              "score": 31,
+              "url": "https://reddit.com/r/Truckers/comments/1yhlljm/comment/19tx4gps7251c/"
+            },
+            {
+              "author": "Hemp-Hill",
+              "date": "2026-12-10",
+              "excerpt": "$170k with one check left heavy wrecker operator",
+              "score": 23,
+              "url": "https://reddit.com/r/Truckers/comments/1yhlljm/comment/19tx60vwtf3lx/"
+            },
+            {
+              "author": "HistoryTeacherNick",
+              "date": "2026-12-10",
+              "excerpt": "I'm at 119k TMC flatbed as a trainer. Go out for one weekend then go home the next.",
+              "score": 21,
+              "url": "https://reddit.com/r/Truckers/comments/1yhlljm/comment/19tx3h33hd62p/"
+            },
+            {
+              "author": "Feisty-Tomato8812",
+              "date": "2026-12-10",
+              "excerpt": "By years end, I\u2019ll be around 138,000. Dayton Freight home daily and weekends.",
+              "score": 17,
+              "url": "https://reddit.com/r/Truckers/comments/1yhlljm/comment/19tx6cisk6pz4/"
+            },
+            {
+              "author": "GroundbreakingSir386",
+              "date": "2026-12-10",
+              "excerpt": "$81,000 making between $29 than raise to $33 and now finally top pay scale in October at $39 with a 4% raise next year to $41. We get OT after 8 hours on the job so that definitely helps a lot it\u2019s so relieving not having stress on this job and just driving a truck. When there\u2019s traffic or something",
+              "score": 16,
+              "url": "https://reddit.com/r/Truckers/comments/1yhlljm/comment/19tx47h21yp6r/"
+            },
+            {
+              "author": "Choice_Manufacturer7",
+              "date": "2026-12-10",
+              "excerpt": "Looking at 65k. Hourly. 8 a day, no weekends most of the year. Killer benefits.",
+              "score": 16,
+              "url": "https://reddit.com/r/Truckers/comments/1yhlljm/comment/19tx4j7xrmn0k/"
+            }
+          ]
+        },
+        "published_at": "2026-12-10",
+        "relevance_hint": 0.0,
+        "snippet": "Some of yall are impressive\u2026\n\n I\u2019ll be right around $75K. Mon-Fri, home every day. Nice equipment. Start around 630-7 and done before 5 most days. Hardly ever have to work a Saturday. (2 in last 6 months) OT over 40. Average about 5 hrs or overtime every week. Biggest week was 53 hrs. No touch freight.\n\n I\u2019m 60 years old. I\u2019m happy with what I am getting. Don\u2019t blame you young guys running hard an Gonna end with about 130k as a Walmart driver. I should be around 192k. UPS team driver.",
+        "source": "reddit",
+        "source_quality": 0.6,
+        "title": "So honestly how much did you make this year?",
+        "url": "https://www.reddit.com/r/Truckers/comments/1yhlljm/so_honestly_how_much_did_you_make_this_year/",
+        "why_relevant": "Reddit r/Truckers search"
+      },
+      {
+        "body": "Trucker Christmas present?\nMy father-in-law is an OTR trucker. He\u2019s pretty much gone for 12 days and comes home for the weekend. Usually every year for Christmas we do something like cigars or bourbon for Christmas presents, but I haven\u2019t seen him much this year because of our work schedules. I wanted to do something nice for him, especially since this is the first year that he\u2019s been my father-in-law. I don\u2019t know anything about trucking, but I\u2019m wondering if there\u2019s something I could get him that would make his life eas",
+        "container": "Truckers",
+        "date_confidence": "high",
+        "engagement": {
+          "num_comments": 13,
+          "score": 11
+        },
+        "engagement_score": 22,
+        "freshness": 64,
+        "item_id": "R44",
+        "local_rank_score": 0.29900000000000004,
+        "local_relevance": 0.18,
+        "metadata": {
+          "comment_insights": [],
+          "top_comments": []
+        },
+        "published_at": "2026-12-02",
+        "relevance_hint": 0.04,
+        "snippet": "My father-in-law is an OTR trucker. He\u2019s pretty much gone for 12 days and comes home for the weekend. Usually every year for Christmas we do something like cigars or bourbon for Christmas presents, but I haven\u2019t seen him much this year because of our work schedules. I wanted to do something nice for him, especially since this is the first year that he\u2019s been my father-in-law. I don\u2019t know anything",
+        "source": "reddit",
+        "source_quality": 0.6,
+        "title": "Trucker Christmas present?",
+        "url": "https://www.reddit.com/r/Truckers/comments/1yb19pg/trucker_christmas_present/",
+        "why_relevant": "Reddit global search"
+      },
+      {
+        "body": "Man, y'all fuckin lied\ud83d\ude2d\nEverything is NOT automatic! The amount of jobs I've seen in this city that require no automatic restriction is insane. Not even any of the shitty food service jobs wanna hire but there are plenty of dump truck jobs that I can't even apply for. Scratch that! There's ONE food service position open that pays 32/hr with 8-10 hour days and...it's in a manual truck. What the fuck?? Those more cushy local or LTL positions? Don't even ask, they don't want me.\n\nTo be fair though, the company that paid f",
+        "container": "Truckers",
+        "date_confidence": "high",
+        "engagement": {
+          "num_comments": 110,
+          "score": 102
+        },
+        "engagement_score": 44,
+        "freshness": 43,
+        "item_id": "R9",
+        "local_rank_score": 0.26849999999999996,
+        "local_relevance": 0.18,
+        "metadata": {
+          "comment_insights": [],
+          "top_comments": []
+        },
+        "published_at": "2026-11-22",
+        "relevance_hint": 0.1,
+        "snippet": "Everything is NOT automatic! The amount of jobs I've seen in this city that require no automatic restriction is insane. Not even any of the shitty food service jobs wanna hire but there are plenty of dump truck jobs that I can't even apply for. Scratch that! There's ONE food service position open that pays 32/hr with 8-10 hour days and...it's in a manual truck. What the fuck?? Those more cushy loc",
+        "source": "reddit",
+        "source_quality": 0.6,
+        "title": "Man, y'all fuckin lied\ud83d\ude2d",
+        "url": "https://www.reddit.com/r/Truckers/comments/1y33l69/man_yall_fuckin_lied/",
+        "why_relevant": "Reddit global search"
+      }
+    ]
+  },
+  "provider_runtime": {
+    "planner_model": "google/gemini-flash-2.0",
+    "reasoning_provider": "openrouter",
+    "rerank_model": "google/gemini-flash-2.0",
+    "x_search_backend": "bird"
+  },
+  "query_plan": {
+    "cluster_mode": "none",
+    "freshness_mode": "evergreen_ok",
+    "intent": "concept",
+    "notes": [
+      "fallback-plan (LLM error: HTTPError)"
+    ],
+    "raw_topic": "truckers \"is there an app that\" paid",
+    "source_weights": {
+      "hackernews": 0.5,
+      "reddit": 0.5
+    },
+    "subqueries": [
+      {
+        "label": "primary",
+        "ranking_query": "What recent evidence from the last 30 days is most relevant to truckers \"is there an app that\" paid, especially about truckers \"is there app that\" paid?",
+        "search_query": "truckers \"is there app that\" paid",
+        "sources": [
+          "reddit",
+          "hackernews"
+        ],
+        "weight": 1.0
+      }
+    ]
+  },
+  "range_from": "2026-11-20",
+  "range_to": "2026-12-20",
+  "ranked_candidates": [
+    {
+      "candidate_id": "https://reddit.com/r/truckers/comments/1yj3loj/these_4_wheelers_be_knowing_what_they_be_doing",
+      "cluster_id": "cluster-1",
+      "engagement": 61,
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 83,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 40,
+      "item_id": "R3",
+      "local_relevance": 0.18,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "R3",
+            "native_rank": 1,
+            "source": "reddit",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:reddit": 1
+      },
+      "rerank_score": 10.200000000000003,
+      "rrf_score": 0.00819672131147541,
+      "snippet": "The \"driver\" (trucker) should get a lifetime ban on operating just about anything including a wheelbarrow. Ain\u2019t no way in hell I\u2019m letting someone trick me out of my trucking job especially in this economy. I see how hard they say it is to get a decent job these days. Ego is something you have leave behind in this industry I still believe we should be able to pit one 4 wheeler a year.",
+      "source": "reddit",
+      "source_items": [
+        {
+          "body": "These 4 wheelers be knowing what they be doing\nThe professional should've kept his cool tho, u get paid by the hour.\nThe \"driver\" (trucker) should get a lifetime ban on operating just about anything including a wheelbarrow. Ain\u2019t no way in hell I\u2019m letting someone trick me out of my trucking job especially in this economy. I see how hard they say it is to get a decent job these days. Ego is something you have leave behind in this industry I still believe we should be able to pit one 4 wheeler a year.",
+          "container": "Truckers",
+          "date_confidence": "high",
+          "engagement": {
+            "num_comments": 174,
+            "score": 353
+          },
+          "engagement_score": 61,
+          "freshness": 83,
+          "item_id": "R3",
+          "local_rank_score": 0.3855,
+          "local_relevance": 0.18,
+          "metadata": {
+            "comment_insights": [
+              "The \"driver\" (trucker) should get a lifetime ban on operating just about anything including a wheelbarrow.",
+              "That professional doesnt not get paid by the hour, but is still an idiot.",
+              "\u201cBe knowing what they be doing\u201d - good lord",
+              "Ain\u2019t no way in hell I\u2019m letting someone trick me out of my trucking job especially in this economy.",
+              "Best thing to do is just fall back and call in for suspected drunk driving,with erratic speeds and swerving all over the road",
+              "I\u2019d be curious to see how many people in this subreddit are 4 wheelers vs truck drivers",
+              "I was confused on what the trucker did wrong here until I realized that's the shoulder he's driving on.",
+              "I still believe we should be able to pit one 4 wheeler a year.",
+              "Many of us don't get paid by the hour, but I'm glad you think we do."
+            ],
+            "top_comments": [
+              {
+                "author": "FatCrusher9000",
+                "date": "2026-12-12",
+                "excerpt": "The \"driver\" (trucker) should get a lifetime ban on operating just about anything including a wheelbarrow.",
+                "score": 422,
+                "url": "https://reddit.com/r/Truckers/comments/1yj3loj/comment/19u0h7xnxfixw/"
+              },
+              {
+                "author": "East_History1325",
+                "date": "2026-12-12",
+                "excerpt": "Ain\u2019t no way in hell I\u2019m letting someone trick me out of my trucking job especially in this economy. I see how hard they say it is to get a decent job these days. Ego is something you have leave behind in this industry",
+                "score": 277,
+                "url": "https://reddit.com/r/Truckers/comments/1yj3loj/comment/19u0hhmei3fdu/"
+              },
+              {
+                "author": "ogbundleofsticks",
+                "date": "2026-12-12",
+                "excerpt": "I still believe we should be able to pit one 4 wheeler a year.",
+                "score": 154,
+                "url": "https://reddit.com/r/Truckers/comments/1yj3loj/comment/19u0k4v6ehxnm/"
+              },
+              {
+                "author": "TheBrahmanBull",
+                "date": "2026-12-12",
+                "excerpt": "Best thing to do is just fall back and call in for suspected drunk driving,with erratic speeds and swerving all over the road",
+                "score": 140,
+                "url": "https://reddit.com/r/Truckers/comments/1yj3loj/comment/19u0jv7kw5xur/"
+              },
+              {
+                "author": "TroubledCitizen-",
+                "date": "2026-12-12",
+                "excerpt": "I\u2019d be curious to see how many people in this subreddit are 4 wheelers vs truck drivers",
+                "score": 30,
+                "url": "https://reddit.com/r/Truckers/comments/1yj3loj/comment/19u0x58w7f15s/"
+              },
+              {
+                "author": "Successful-Worth-390",
+                "date": "2026-12-12",
+                "excerpt": "That professional doesnt not get paid by the hour, but is still an idiot.",
+                "score": 29,
+                "url": "https://reddit.com/r/Truckers/comments/1yj3loj/comment/19u0ij5oyn82o/"
+              },
+              {
+                "author": "TeaDrinkingTrucker",
+                "date": "2026-12-12",
+                "excerpt": "Many of us don't get paid by the hour, but I'm glad you think we do. Nonetheless, this driver shouldn't be pulling shit like this, no matter how irritating these passenger vehicle can be.",
+                "score": 26,
+                "url": "https://reddit.com/r/Truckers/comments/1yj3loj/comment/19u0rxfbcx40y/"
+              },
+              {
+                "author": "DepressedDragonBorn",
+                "date": "2026-12-12",
+                "excerpt": "I was confused on what the trucker did wrong here until I realized that's the shoulder he's driving on. Definitely shouldn't have gone on the shoulder.\n\n Although I come across NFI trucks on my route a lot, their trucks seem to be converted at 65.2, since I keep getting caught behind a bitch ass NFI",
+                "score": 15,
+                "url": "https://reddit.com/r/Truckers/comments/1yj3loj/comment/19u0spx9qb4pt/"
+              },
+              {
+                "author": "ConcentrateNo6127",
+                "date": "2026-12-12",
+                "excerpt": "You get paid by the hour?",
+                "score": 13,
+                "url": "https://reddit.com/r/Truckers/comments/1yj3loj/comment/19u0saeu90529/"
+              },
+              {
+                "author": "EnlightenedBuddah",
+                "date": "2026-12-12",
+                "excerpt": "\u201cBe knowing what they be doing\u201d - good lord",
+                "score": 12,
+                "url": "https://reddit.com/r/Truckers/comments/1yj3loj/comment/19u0y8xkm7xcz/"
+              }
+            ]
+          },
+          "published_at": "2026-12-12",
+          "relevance_hint": 0.04,
+          "snippet": "The \"driver\" (trucker) should get a lifetime ban on operating just about anything including a wheelbarrow. Ain\u2019t no way in hell I\u2019m letting someone trick me out of my trucking job especially in this economy. I see how hard they say it is to get a decent job these days. Ego is something you have leave behind in this industry I still believe we should be able to pit one 4 wheeler a year.",
+          "source": "reddit",
+          "source_quality": 0.6,
+          "title": "These 4 wheelers be knowing what they be doing",
+          "url": "https://www.reddit.com/r/Truckers/comments/1yj3loj/these_4_wheelers_be_knowing_what_they_be_doing/",
+          "why_relevant": "Reddit global search"
+        }
+      ],
+      "source_quality": 0.6,
+      "sources": [
+        "reddit"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "These 4 wheelers be knowing what they be doing",
+      "url": "https://www.reddit.com/r/Truckers/comments/1yj3loj/these_4_wheelers_be_knowing_what_they_be_doing/"
+    },
+    {
+      "candidate_id": "https://reddit.com/r/truckers/comments/1yhlljm/so_honestly_how_much_did_you_make_this_year",
+      "cluster_id": "cluster-2",
+      "engagement": 53,
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 79,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 50,
+      "item_id": "R4",
+      "local_relevance": 0.18,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "R4",
+            "native_rank": 2,
+            "source": "reddit",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:reddit": 2
+      },
+      "rerank_score": 9.399999999999999,
+      "rrf_score": 0.008064516129032258,
+      "snippet": "Some of yall are impressive\u2026\n\n I\u2019ll be right around $75K. Mon-Fri, home every day. Nice equipment. Start around 630-7 and done before 5 most days. Hardly ever have to work a Saturday. (2 in last 6 months) OT over 40. Average about 5 hrs or overtime every week. Biggest week was 53 hrs. No touch freight.\n\n I\u2019m 60 years old. I\u2019m happy with what I am getting. Don\u2019t blame you young guys running hard an Gonna end with about 130k as a Walmart driver. I should be around 192k. UPS team driver.",
+      "source": "reddit",
+      "source_items": [
+        {
+          "body": "So honestly how much did you make this year?\nNone\nSome of yall are impressive\u2026\n\n I\u2019ll be right around $75K. Mon-Fri, home every day. Nice equipment. Start around 630-7 and done before 5 most days. Hardly ever have to work a Saturday. (2 in last 6 months) OT over 40. Average about 5 hrs or overtime every week. Biggest week was 53 hrs. No touch freight.\n\n I\u2019m 60 years old. I\u2019m happy with what I am getting. Don\u2019t blame you young guys running hard an Gonna end with about 130k as a Walmart driver. I should be around 192k. UPS team driver.",
+          "container": "Truckers",
+          "date_confidence": "high",
+          "engagement": {
+            "num_comments": 311,
+            "score": 102
+          },
+          "engagement_score": 53,
+          "freshness": 79,
+          "item_id": "R4",
+          "local_rank_score": 0.3675,
+          "local_relevance": 0.18,
+          "metadata": {
+            "comment_insights": [
+              "Some of yall are impressive\u2026\n\n I\u2019ll be right around $75K.",
+              "YTD 55k dedicated reefer lol. Shit compared to the other replies here but it\u2019s an easy route and I don\u2019t feel I\u2019m in a position to change jobs right n...",
+              "Gonna end with about 130k as a Walmart driver.",
+              "$170k with one check left heavy wrecker operator",
+              "I should be around 192k. UPS team driver.",
+              "I'm at 119k TMC flatbed as a trainer. Go out for one weekend then go home the next.",
+              "By years end, I\u2019ll be around 138,000. Dayton Freight home daily and weekends.",
+              "I'll wrap up the year around 125-130k. That's with taking about 12-14 weeks in total unpaid time off, because I work to live, not live to work.",
+              "$81,000 making between $29 than raise to $33 and now finally top pay scale in October at $39 with a 4% raise next year to $41.",
+              "Looking at 65k. Hourly. 8 a day, no weekends most of the year. Killer benefits."
+            ],
+            "top_comments": [
+              {
+                "author": "-Mikey2Toes",
+                "date": "2026-12-10",
+                "excerpt": "Some of yall are impressive\u2026\n\n I\u2019ll be right around $75K. Mon-Fri, home every day. Nice equipment. Start around 630-7 and done before 5 most days. Hardly ever have to work a Saturday. (2 in last 6 months) OT over 40. Average about 5 hrs or overtime every week. Biggest week was 53 hrs. No touch freight.\n\n I\u2019m 60 years old. I\u2019m happy with what I am getting. Don\u2019t blame you young guys running hard an",
+                "score": 75,
+                "url": "https://reddit.com/r/Truckers/comments/1yhlljm/comment/19tx50r6cmyo1/"
+              },
+              {
+                "author": "GhostlyCannibal94",
+                "date": "2026-12-10",
+                "excerpt": "Gonna end with about 130k as a Walmart driver.",
+                "score": 48,
+                "url": "https://reddit.com/r/Truckers/comments/1yhlljm/comment/19tx425vfzke8/"
+              },
+              {
+                "author": "supertrucker",
+                "date": "2026-12-10",
+                "excerpt": "I should be around 192k. UPS team driver.",
+                "score": 43,
+                "url": "https://reddit.com/r/Truckers/comments/1yhlljm/comment/19tx94mfd7e9v/"
+              },
+              {
+                "author": "threeglude",
+                "date": "2026-12-10",
+                "excerpt": "I'll wrap up the year around 125-130k. That's with taking about 12-14 weeks in total unpaid time off, because I work to live, not live to work. I haul cars for a living for a small carrier.\n\n Edit: That 12-14 weeks isn't counting long weekends for holidays either. I'll see a bump of 10-15/yr once I ",
+                "score": 33,
+                "url": "https://reddit.com/r/Truckers/comments/1yhlljm/comment/19tx87w55hber/"
+              },
+              {
+                "author": "skeeverbite",
+                "date": "2026-12-10",
+                "excerpt": "YTD 55k dedicated reefer lol. Shit compared to the other replies here but it\u2019s an easy route and I don\u2019t feel I\u2019m in a position to change jobs right now. It\u2019s enough to keep me and the wife fed and build a little savings so we\u2019re staying put for now.",
+                "score": 31,
+                "url": "https://reddit.com/r/Truckers/comments/1yhlljm/comment/19tx4gps7251c/"
+              },
+              {
+                "author": "Hemp-Hill",
+                "date": "2026-12-10",
+                "excerpt": "$170k with one check left heavy wrecker operator",
+                "score": 23,
+                "url": "https://reddit.com/r/Truckers/comments/1yhlljm/comment/19tx60vwtf3lx/"
+              },
+              {
+                "author": "HistoryTeacherNick",
+                "date": "2026-12-10",
+                "excerpt": "I'm at 119k TMC flatbed as a trainer. Go out for one weekend then go home the next.",
+                "score": 21,
+                "url": "https://reddit.com/r/Truckers/comments/1yhlljm/comment/19tx3h33hd62p/"
+              },
+              {
+                "author": "Feisty-Tomato8812",
+                "date": "2026-12-10",
+                "excerpt": "By years end, I\u2019ll be around 138,000. Dayton Freight home daily and weekends.",
+                "score": 17,
+                "url": "https://reddit.com/r/Truckers/comments/1yhlljm/comment/19tx6cisk6pz4/"
+              },
+              {
+                "author": "GroundbreakingSir386",
+                "date": "2026-12-10",
+                "excerpt": "$81,000 making between $29 than raise to $33 and now finally top pay scale in October at $39 with a 4% raise next year to $41. We get OT after 8 hours on the job so that definitely helps a lot it\u2019s so relieving not having stress on this job and just driving a truck. When there\u2019s traffic or something",
+                "score": 16,
+                "url": "https://reddit.com/r/Truckers/comments/1yhlljm/comment/19tx47h21yp6r/"
+              },
+              {
+                "author": "Choice_Manufacturer7",
+                "date": "2026-12-10",
+                "excerpt": "Looking at 65k. Hourly. 8 a day, no weekends most of the year. Killer benefits.",
+                "score": 16,
+                "url": "https://reddit.com/r/Truckers/comments/1yhlljm/comment/19tx4j7xrmn0k/"
+              }
+            ]
+          },
+          "published_at": "2026-12-10",
+          "relevance_hint": 0.0,
+          "snippet": "Some of yall are impressive\u2026\n\n I\u2019ll be right around $75K. Mon-Fri, home every day. Nice equipment. Start around 630-7 and done before 5 most days. Hardly ever have to work a Saturday. (2 in last 6 months) OT over 40. Average about 5 hrs or overtime every week. Biggest week was 53 hrs. No touch freight.\n\n I\u2019m 60 years old. I\u2019m happy with what I am getting. Don\u2019t blame you young guys running hard an Gonna end with about 130k as a Walmart driver. I should be around 192k. UPS team driver.",
+          "source": "reddit",
+          "source_quality": 0.6,
+          "title": "So honestly how much did you make this year?",
+          "url": "https://www.reddit.com/r/Truckers/comments/1yhlljm/so_honestly_how_much_did_you_make_this_year/",
+          "why_relevant": "Reddit r/Truckers search"
+        }
+      ],
+      "source_quality": 0.6,
+      "sources": [
+        "reddit"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "So honestly how much did you make this year?",
+      "url": "https://www.reddit.com/r/Truckers/comments/1yhlljm/so_honestly_how_much_did_you_make_this_year/"
+    },
+    {
+      "candidate_id": "https://reddit.com/r/truckers/comments/1y33l69/man_yall_fuckin_lied",
+      "cluster_id": "cluster-3",
+      "engagement": 44,
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 43,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 40,
+      "item_id": "R9",
+      "local_relevance": 0.18,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "R9",
+            "native_rank": 4,
+            "source": "reddit",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:reddit": 4
+      },
+      "rerank_score": 2.1999999999999993,
+      "rrf_score": 0.0078125,
+      "snippet": "Everything is NOT automatic! The amount of jobs I've seen in this city that require no automatic restriction is insane. Not even any of the shitty food service jobs wanna hire but there are plenty of dump truck jobs that I can't even apply for. Scratch that! There's ONE food service position open that pays 32/hr with 8-10 hour days and...it's in a manual truck. What the fuck?? Those more cushy loc",
+      "source": "reddit",
+      "source_items": [
+        {
+          "body": "Man, y'all fuckin lied\ud83d\ude2d\nEverything is NOT automatic! The amount of jobs I've seen in this city that require no automatic restriction is insane. Not even any of the shitty food service jobs wanna hire but there are plenty of dump truck jobs that I can't even apply for. Scratch that! There's ONE food service position open that pays 32/hr with 8-10 hour days and...it's in a manual truck. What the fuck?? Those more cushy local or LTL positions? Don't even ask, they don't want me.\n\nTo be fair though, the company that paid f",
+          "container": "Truckers",
+          "date_confidence": "high",
+          "engagement": {
+            "num_comments": 110,
+            "score": 102
+          },
+          "engagement_score": 44,
+          "freshness": 43,
+          "item_id": "R9",
+          "local_rank_score": 0.26849999999999996,
+          "local_relevance": 0.18,
+          "metadata": {
+            "comment_insights": [],
+            "top_comments": []
+          },
+          "published_at": "2026-11-22",
+          "relevance_hint": 0.1,
+          "snippet": "Everything is NOT automatic! The amount of jobs I've seen in this city that require no automatic restriction is insane. Not even any of the shitty food service jobs wanna hire but there are plenty of dump truck jobs that I can't even apply for. Scratch that! There's ONE food service position open that pays 32/hr with 8-10 hour days and...it's in a manual truck. What the fuck?? Those more cushy loc",
+          "source": "reddit",
+          "source_quality": 0.6,
+          "title": "Man, y'all fuckin lied\ud83d\ude2d",
+          "url": "https://www.reddit.com/r/Truckers/comments/1y33l69/man_yall_fuckin_lied/",
+          "why_relevant": "Reddit global search"
+        }
+      ],
+      "source_quality": 0.6,
+      "sources": [
+        "reddit"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "Man, y'all fuckin lied\ud83d\ude2d",
+      "url": "https://www.reddit.com/r/Truckers/comments/1y33l69/man_yall_fuckin_lied/"
+    },
+    {
+      "candidate_id": "https://reddit.com/r/truckers/comments/1yb19pg/trucker_christmas_present",
+      "cluster_id": "cluster-4",
+      "engagement": 22,
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 64,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 40,
+      "item_id": "R44",
+      "local_relevance": 0.18,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "R44",
+            "native_rank": 3,
+            "source": "reddit",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:reddit": 3
+      },
+      "rerank_score": 6.399999999999999,
+      "rrf_score": 0.007936507936507936,
+      "snippet": "My father-in-law is an OTR trucker. He\u2019s pretty much gone for 12 days and comes home for the weekend. Usually every year for Christmas we do something like cigars or bourbon for Christmas presents, but I haven\u2019t seen him much this year because of our work schedules. I wanted to do something nice for him, especially since this is the first year that he\u2019s been my father-in-law. I don\u2019t know anything",
+      "source": "reddit",
+      "source_items": [
+        {
+          "body": "Trucker Christmas present?\nMy father-in-law is an OTR trucker. He\u2019s pretty much gone for 12 days and comes home for the weekend. Usually every year for Christmas we do something like cigars or bourbon for Christmas presents, but I haven\u2019t seen him much this year because of our work schedules. I wanted to do something nice for him, especially since this is the first year that he\u2019s been my father-in-law. I don\u2019t know anything about trucking, but I\u2019m wondering if there\u2019s something I could get him that would make his life eas",
+          "container": "Truckers",
+          "date_confidence": "high",
+          "engagement": {
+            "num_comments": 13,
+            "score": 11
+          },
+          "engagement_score": 22,
+          "freshness": 64,
+          "item_id": "R44",
+          "local_rank_score": 0.29900000000000004,
+          "local_relevance": 0.18,
+          "metadata": {
+            "comment_insights": [],
+            "top_comments": []
+          },
+          "published_at": "2026-12-02",
+          "relevance_hint": 0.04,
+          "snippet": "My father-in-law is an OTR trucker. He\u2019s pretty much gone for 12 days and comes home for the weekend. Usually every year for Christmas we do something like cigars or bourbon for Christmas presents, but I haven\u2019t seen him much this year because of our work schedules. I wanted to do something nice for him, especially since this is the first year that he\u2019s been my father-in-law. I don\u2019t know anything",
+          "source": "reddit",
+          "source_quality": 0.6,
+          "title": "Trucker Christmas present?",
+          "url": "https://www.reddit.com/r/Truckers/comments/1yb19pg/trucker_christmas_present/",
+          "why_relevant": "Reddit global search"
+        }
+      ],
+      "source_quality": 0.6,
+      "sources": [
+        "reddit"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "Trucker Christmas present?",
+      "url": "https://www.reddit.com/r/Truckers/comments/1yb19pg/trucker_christmas_present/"
+    }
+  ],
+  "topic": "truckers \"is there an app that\" paid",
+  "warnings": [
+    "Evidence is thin for this topic.",
+    "Top evidence is highly concentrated in one source."
+  ]
+}
