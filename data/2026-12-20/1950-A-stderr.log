@@ -1,0 +1,360 @@
+Batch A sources=reddit,hackernews
+Started at 2026-12-20T19:50:27Z
+Run URL: https://github.com/abhishekdubey331/app-ideas-30-days-extension/actions/runs/50671910052
+----
+
+===== Seed: site:reddit.com/r/Android =====
+/last30days · researching: site:reddit.com/r/Android
+⏳ [95mProcessing[0m Removing duplicates...
+[Competitors] vs-mode: routing to N-pass fanout: site:reddit.com vs r vs Android
+[Competitors] Comparing: site:reddit.com vs r vs Android
+[Competitors] r: x=@- subs=0 gh=- (auto)
+[Competitors] Android: x=@- subs=0 gh=- (auto)
+[Planner] LLM planning failed, using deterministic fallback: HTTPError: HTTP 401: Unauthorized
+[Planner] Plan: intent=concept, freshness=evergreen_ok, cluster_mode=none, subqueries=1, source=deterministic
+[Planner]   sq1 label=primary search="site:reddit.com" sources=[reddit,hackernews]
+[Planner] LLM planning failed, using deterministic fallback: HTTPError: HTTP 401: Unauthorized
+[Planner] Plan: intent=concept, freshness=evergreen_ok, cluster_mode=none, subqueries=1, source=deterministic
+[Planner]   sq1 label=primary search="android" sources=[reddit,hackernews]
+[RedditPublic] 403 forbidden: https://www.reddit.com/search.json?q=Android&sort=relevance&t=month&limit=25&raw_json=1
+[Reddit] Expanded 'Android' into 1 queries: ['android']
+[Reddit] Global search 1/2: 'android' (sort=relevance)
+[RedditPublic] 403 forbidden: https://www.reddit.com/search.json?q=site%3Areddit.com&sort=relevance&t=month&limit=25&raw_json=1
+[Reddit] Expanded 'site:reddit.com' into 1 queries: ['site:reddit.com']
+[Reddit] Global search 1/2: 'site:reddit.com' (sort=relevance)
+[Planner] LLM planning failed, using deterministic fallback: HTTPError: HTTP 401: Unauthorized
+[Planner] Plan: intent=concept, freshness=evergreen_ok, cluster_mode=none, subqueries=1, source=deterministic
+[Planner]   sq1 label=primary search="r" sources=[reddit,hackernews]
+[RedditPublic] 403 forbidden: https://www.reddit.com/search.json?q=r&sort=relevance&t=month&limit=25&raw_json=1
+[Reddit] Expanded 'r' into 1 queries: ['r']
+[Reddit] Global search 1/2: 'r' (sort=relevance)
+[Reddit]   -> 25 results for 'r'
+[Reddit] Discovered subreddits: ['confusedbythissmug', 'hatethissmug', 'TrueAnon']
+[Reddit] Subreddit search: r/confusedbythissmug for 'r'
+[Reddit] Subreddit search: r/hatethissmug for 'r'
+[Reddit] Subreddit search: r/TrueAnon for 'r'
+[Reddit]   -> 25 results for 'android'
+[Reddit] Discovered subreddits: ['androidapps', 'AndroidGaming', 'AndroidTVApps']
+[Reddit] Subreddit search: r/androidapps for 'android'
+[Reddit] Subreddit search: r/AndroidGaming for 'android'
+[Reddit] Subreddit search: r/AndroidTVApps for 'android'
+[Reddit]   -> 25 results for 'site:reddit.com'
+[Reddit] Discovered subreddits: ['conspiracy', 'DressForYourBody', 'malelivingspace']
+[Reddit] Subreddit search: r/conspiracy for 'site:reddit.com'
+[Reddit] Subreddit search: r/DressForYourBody for 'site:reddit.com'
+[Reddit] Subreddit search: r/malelivingspace for 'site:reddit.com'
+[Reddit]   -> 7 results from r/confusedbythissmug
+[Reddit]   -> 7 results from r/androidapps
+[Reddit]   -> 7 results from r/malelivingspace
+[Reddit]   -> 7 results from r/DressForYourBody
+[Reddit]   -> 7 results from r/AndroidGaming
+[Reddit]   -> 7 results from r/hatethissmug
+[Reddit]   -> 7 results from r/AndroidTVApps
+[Reddit] After dedup: 41 unique posts
+[Reddit] Filtered 2 posts outside date range
+[Reddit] Final: 39 Reddit posts
+[Reddit] Enriching comments for 5 posts (by total engagement)
+[Reddit]   -> 7 results from r/conspiracy
+[Reddit] After dedup: 46 unique posts
+[Reddit] Filtered 25 posts outside date range
+[Reddit] Final: 21 Reddit posts
+[Reddit] Enriching comments for 5 posts (by total engagement)
+[Reddit]   -> 7 results from r/TrueAnon
+[Reddit] After dedup: 43 unique posts
+[Reddit] Filtered 1 posts outside date range
+[Reddit] Final: 42 Reddit posts
+[Reddit] Enriching comments for 5 posts (by total engagement)
+[Reddit] Enriched 4/5 posts in 5.8s
+[Rerank] LLM reranking failed, using local fallback: HTTPError: HTTP 401: Unauthorized
+[FunJudge] LLM scoring failed: HTTPError: HTTP 401: Unauthorized
+[Reddit] Enriched 4/5 posts in 8.4s
+[Rerank] LLM reranking failed, using local fallback: HTTPError: HTTP 401: Unauthorized
+[FunJudge] LLM scoring failed: HTTPError: HTTP 401: Unauthorized
+[Reddit] Enriched 4/5 posts in 7.8s
+[Rerank] LLM reranking failed, using local fallback: HTTPError: HTTP 401: Unauthorized
+[FunJudge] LLM scoring failed: HTTPError: HTTP 401: Unauthorized
+✓ Research complete (13.0s) - Reddit: 12 threads, HN: 0 stories
+
+💡 You can unlock native grounded web search with BRAVE_API_KEY or SERPER_API_KEY.
+
+Research quality: 4/5 core sources.
+Missing: YouTube.
+
+Free fixes:
+  - YouTube: video transcripts with key moments - often the deepest explanations on any topic. Install yt-dlp: brew install yt-dlp (free)
+  - Your SC key also powers Threads, Pinterest and YouTube comments. Add them to INCLUDE_SOURCES in your .env to enable.
+
+last30days has no affiliation with any API provider.
+[last30days] Saved batch JSON to data/2026-12-20/1950-site-reddit-com.json
+[OK] seed succeeded
+
+===== Seed: site:reddit.com/r/iOSApps =====
+/last30days · researching: site:reddit.com/r/iOSApps
+⏳ [95mProcessing[0m Crunching the data...
+[Competitors] vs-mode: routing to N-pass fanout: site:reddit.com vs r vs iOSApps
+[Competitors] Comparing: site:reddit.com vs r vs iOSApps
+[Competitors] r: x=@- subs=0 gh=- (auto)
+[Competitors] iOSApps: x=@- subs=0 gh=- (auto)
+[Planner] LLM planning failed, using deterministic fallback: HTTPError: HTTP 401: Unauthorized
+[Planner] Plan: intent=concept, freshness=evergreen_ok, cluster_mode=none, subqueries=1, source=deterministic
+[Planner]   sq1 label=primary search="site:reddit.com" sources=[reddit,hackernews]
+[Planner] LLM planning failed, using deterministic fallback: HTTPError: HTTP 401: Unauthorized
+[Planner] Plan: intent=concept, freshness=evergreen_ok, cluster_mode=none, subqueries=1, source=deterministic
+[Planner]   sq1 label=primary search="r" sources=[reddit,hackernews]
+[Planner] LLM planning failed, using deterministic fallback: HTTPError: HTTP 401: Unauthorized
+[Planner] Plan: intent=concept, freshness=evergreen_ok, cluster_mode=none, subqueries=1, source=deterministic
+[Planner]   sq1 label=primary search="iosapps" sources=[reddit,hackernews]
+[RedditPublic] 403 forbidden: https://www.reddit.com/search.json?q=iOSApps&sort=relevance&t=month&limit=25&raw_json=1
+[Reddit] Expanded 'iOSApps' into 1 queries: ['iosapps']
+[Reddit] Global search 1/2: 'iosapps' (sort=relevance)
+[RedditPublic] 403 forbidden: https://www.reddit.com/search.json?q=r&sort=relevance&t=month&limit=25&raw_json=1
+[Reddit] Expanded 'r' into 1 queries: ['r']
+[Reddit] Global search 1/2: 'r' (sort=relevance)
+[Reddit]   -> 25 results for 'r'
+[Reddit] Discovered subreddits: ['confusedbythissmug', 'hatethissmug', 'TrueAnon']
+[Reddit] Subreddit search: r/confusedbythissmug for 'r'
+[Reddit] Subreddit search: r/hatethissmug for 'r'
+[Reddit] Subreddit search: r/TrueAnon for 'r'
+[Reddit]   -> 7 results from r/confusedbythissmug
+[Reddit]   -> 7 results from r/hatethissmug
+[Reddit]   -> 7 results from r/TrueAnon
+[Reddit] After dedup: 43 unique posts
+[Reddit] Filtered 1 posts outside date range
+[Reddit] Final: 42 Reddit posts
+[Reddit] Enriching comments for 5 posts (by total engagement)
+[Reddit] Enriched 4/5 posts in 0.0s
+[RedditPublic] 403 forbidden: https://www.reddit.com/search.json?q=site%3Areddit.com&sort=relevance&t=month&limit=25&raw_json=1
+[Reddit] Expanded 'site:reddit.com' into 1 queries: ['site:reddit.com']
+[Reddit] Global search 1/2: 'site:reddit.com' (sort=relevance)
+[Reddit]   -> 25 results for 'site:reddit.com'
+[Reddit] Discovered subreddits: ['conspiracy', 'DressForYourBody', 'malelivingspace']
+[Reddit] Subreddit search: r/conspiracy for 'site:reddit.com'
+[Reddit] Subreddit search: r/DressForYourBody for 'site:reddit.com'
+[Reddit] Subreddit search: r/malelivingspace for 'site:reddit.com'
+[Reddit]   -> 7 results from r/DressForYourBody
+[Reddit]   -> 7 results from r/malelivingspace
+[Reddit]   -> 7 results from r/conspiracy
+[Reddit] After dedup: 46 unique posts
+[Reddit] Filtered 25 posts outside date range
+[Reddit] Final: 21 Reddit posts
+[Reddit] Enriching comments for 5 posts (by total engagement)
+[Reddit] Enriched 4/5 posts in 0.0s
+[Rerank] LLM reranking failed, using local fallback: HTTPError: HTTP 401: Unauthorized
+[FunJudge] LLM scoring failed: HTTPError: HTTP 401: Unauthorized
+[Rerank] LLM reranking failed, using local fallback: HTTPError: HTTP 401: Unauthorized
+[FunJudge] LLM scoring failed: HTTPError: HTTP 401: Unauthorized
+[Reddit]   -> 25 results for 'iosapps'
+[Reddit] Discovered subreddits: ['iosapps', 'ooapps', 'IPhoneApps']
+[Reddit] Subreddit search: r/iosapps for 'iosapps'
+[Reddit] Subreddit search: r/ooapps for 'iosapps'
+[Reddit] Subreddit search: r/IPhoneApps for 'iosapps'
+[Reddit]   -> 7 results from r/IPhoneApps
+[Reddit]   -> 7 results from r/ooapps
+[Reddit]   -> 7 results from r/iosapps
+[Reddit] After dedup: 34 unique posts
+[Reddit] Final: 34 Reddit posts
+[Reddit] Enriching comments for 5 posts (by total engagement)
+[Reddit] Enriched 5/5 posts in 7.1s
+[RedditPublic] 403 forbidden: https://www.reddit.com/search.json?q=iOSApps&sort=relevance&t=month&limit=25&raw_json=1
+[Reddit] Expanded 'iOSApps' into 1 queries: ['iosapps']
+[Reddit] Global search 1/2: 'iosapps' (sort=relevance)
+[Reddit]   -> 25 results for 'iosapps'
+[Reddit] Discovered subreddits: ['iosapps', 'ooapps', 'IPhoneApps']
+[Reddit] Subreddit search: r/iosapps for 'iosapps'
+[Reddit] Subreddit search: r/ooapps for 'iosapps'
+[Reddit] Subreddit search: r/IPhoneApps for 'iosapps'
+[Reddit]   -> 7 results from r/ooapps
+[Reddit]   -> 7 results from r/iosapps
+[Reddit]   -> 7 results from r/IPhoneApps
+[Reddit] After dedup: 34 unique posts
+[Reddit] Final: 34 Reddit posts
+[Reddit] Enriching comments for 5 posts (by total engagement)
+[Reddit] Enriched 5/5 posts in 0.0s
+[Rerank] LLM reranking failed, using local fallback: HTTPError: HTTP 401: Unauthorized
+[FunJudge] LLM scoring failed: HTTPError: HTTP 401: Unauthorized
+✓ Research complete (10.2s) - Reddit: 12 threads, HN: 0 stories
+
+💡 You can unlock native grounded web search with BRAVE_API_KEY or SERPER_API_KEY.
+
+Research quality: 4/5 core sources.
+Missing: YouTube.
+
+Free fixes:
+  - YouTube: video transcripts with key moments - often the deepest explanations on any topic. Install yt-dlp: brew install yt-dlp (free)
+  - Your SC key also powers Threads, Pinterest and YouTube comments. Add them to INCLUDE_SOURCES in your .env to enable.
+
+last30days has no affiliation with any API provider.
+[last30days] Saved batch JSON to data/2026-12-20/1950-site-reddit-com.json
+[OK] seed succeeded
+
+===== Seed: site:reddit.com/r/iphone =====
+/last30days · researching: site:reddit.com/r/iphone
+⏳ [95mProcessing[0m Scoring and ranking...
+[Competitors] vs-mode: routing to N-pass fanout: site:reddit.com vs r vs iphone
+[Competitors] Comparing: site:reddit.com vs r vs iphone
+[Competitors] r: x=@- subs=0 gh=- (auto)
+[Competitors] iphone: x=@- subs=0 gh=- (auto)
+[Planner] LLM planning failed, using deterministic fallback: HTTPError: HTTP 401: Unauthorized
+[Planner] Plan: intent=concept, freshness=evergreen_ok, cluster_mode=none, subqueries=1, source=deterministic
+[Planner]   sq1 label=primary search="site:reddit.com" sources=[reddit,hackernews]
+[Planner] LLM planning failed, using deterministic fallback: HTTPError: HTTP 401: Unauthorized
+[Planner] Plan: intent=concept, freshness=evergreen_ok, cluster_mode=none, subqueries=1, source=deterministic
+[Planner]   sq1 label=primary search="iphone" sources=[reddit,hackernews]
+[Planner] LLM planning failed, using deterministic fallback: HTTPError: HTTP 401: Unauthorized
+[Planner] Plan: intent=concept, freshness=evergreen_ok, cluster_mode=none, subqueries=1, source=deterministic
+[Planner]   sq1 label=primary search="r" sources=[reddit,hackernews]
+[RedditPublic] 403 forbidden: https://www.reddit.com/search.json?q=site%3Areddit.com&sort=relevance&t=month&limit=25&raw_json=1
+[Reddit] Expanded 'site:reddit.com' into 1 queries: ['site:reddit.com']
+[Reddit] Global search 1/2: 'site:reddit.com' (sort=relevance)
+[Reddit]   -> 25 results for 'site:reddit.com'
+[RedditPublic] 403 forbidden: https://www.reddit.com/search.json?q=iphone&sort=relevance&t=month&limit=25&raw_json=1
+[Reddit] Discovered subreddits: ['conspiracy', 'DressForYourBody', 'malelivingspace']
+[Reddit] Subreddit search: r/conspiracy for 'site:reddit.com'
+[Reddit] Expanded 'iphone' into 1 queries: ['iphone']
+[Reddit] Global search 1/2: 'iphone' (sort=relevance)
+[Reddit] Subreddit search: r/DressForYourBody for 'site:reddit.com'
+[Reddit] Subreddit search: r/malelivingspace for 'site:reddit.com'
+[Reddit]   -> 7 results from r/conspiracy
+[Reddit]   -> 7 results from r/DressForYourBody
+[Reddit]   -> 7 results from r/malelivingspace
+[Reddit] After dedup: 46 unique posts
+[Reddit] Filtered 25 posts outside date range
+[Reddit] Final: 21 Reddit posts
+[Reddit] Enriching comments for 5 posts (by total engagement)
+[Reddit] Enriched 4/5 posts in 0.0s
+[RedditPublic] 403 forbidden: https://www.reddit.com/search.json?q=r&sort=relevance&t=month&limit=25&raw_json=1
+[Reddit] Expanded 'r' into 1 queries: ['r']
+[Reddit] Global search 1/2: 'r' (sort=relevance)
+[Reddit]   -> 25 results for 'r'
+[Reddit] Discovered subreddits: ['confusedbythissmug', 'hatethissmug', 'TrueAnon']
+[Reddit] Subreddit search: r/confusedbythissmug for 'r'
+[Reddit] Subreddit search: r/hatethissmug for 'r'
+[Reddit] Subreddit search: r/TrueAnon for 'r'
+[Reddit]   -> 7 results from r/hatethissmug
+[Reddit]   -> 7 results from r/confusedbythissmug
+[Reddit]   -> 7 results from r/TrueAnon
+[Reddit] After dedup: 43 unique posts
+[Reddit] Filtered 1 posts outside date range
+[Reddit] Final: 42 Reddit posts
+[Reddit] Enriching comments for 5 posts (by total engagement)
+[Reddit] Enriched 4/5 posts in 0.0s
+[Rerank] LLM reranking failed, using local fallback: HTTPError: HTTP 401: Unauthorized
+[FunJudge] LLM scoring failed: HTTPError: HTTP 401: Unauthorized
+[Rerank] LLM reranking failed, using local fallback: HTTPError: HTTP 401: Unauthorized
+[FunJudge] LLM scoring failed: HTTPError: HTTP 401: Unauthorized
+[Reddit]   -> 25 results for 'iphone'
+[Reddit] Discovered subreddits: ['iPhoneDuo', 'iphone', 'AppleiPhone18ProMax']
+[Reddit] Subreddit search: r/iPhoneDuo for 'iphone'
+[Reddit] Subreddit search: r/iphone for 'iphone'
+[Reddit] Subreddit search: r/AppleiPhone18ProMax for 'iphone'
+[Reddit]   -> 7 results from r/iPhoneDuo
+[Reddit]   -> 7 results from r/AppleiPhone18ProMax
+[Reddit]   -> 7 results from r/iphone
+[Reddit] After dedup: 42 unique posts
+[Reddit] Final: 42 Reddit posts
+[Reddit] Enriching comments for 5 posts (by total engagement)
+[Reddit] Enriched 5/5 posts in 6.7s
+[Rerank] LLM reranking failed, using local fallback: HTTPError: HTTP 401: Unauthorized
+[FunJudge] LLM scoring failed: HTTPError: HTTP 401: Unauthorized
+✓ Research complete (12.1s) - Reddit: 12 threads, HN: 0 stories
+
+💡 You can unlock native grounded web search with BRAVE_API_KEY or SERPER_API_KEY.
+
+Research quality: 4/5 core sources.
+Missing: YouTube.
+
+Free fixes:
+  - YouTube: video transcripts with key moments - often the deepest explanations on any topic. Install yt-dlp: brew install yt-dlp (free)
+  - Your SC key also powers Threads, Pinterest and YouTube comments. Add them to INCLUDE_SOURCES in your .env to enable.
+
+last30days has no affiliation with any API provider.
+[last30days] Saved batch JSON to data/2026-12-20/1951-site-reddit-com.json
+[OK] seed succeeded
+
+===== Seed: site:reddit.com/r/apple =====
+/last30days · researching: site:reddit.com/r/apple
+⏳ [95mProcessing[0m Finding patterns...
+[Competitors] vs-mode: routing to N-pass fanout: site:reddit.com vs r vs apple
+[Competitors] Comparing: site:reddit.com vs r vs apple
+[Competitors] r: x=@- subs=0 gh=- (auto)
+[Competitors] apple: x=@- subs=0 gh=- (auto)
+[Planner] LLM planning failed, using deterministic fallback: HTTPError: HTTP 401: Unauthorized
+[Planner] Plan: intent=concept, freshness=evergreen_ok, cluster_mode=none, subqueries=1, source=deterministic
+[Planner]   sq1 label=primary search="site:reddit.com" sources=[reddit,hackernews]
+[Planner] LLM planning failed, using deterministic fallback: HTTPError: HTTP 401: Unauthorized
+[Planner] Plan: intent=concept, freshness=evergreen_ok, cluster_mode=none, subqueries=1, source=deterministic
+[Planner]   sq1 label=primary search="r" sources=[reddit,hackernews]
+[Planner] LLM planning failed, using deterministic fallback: HTTPError: HTTP 401: Unauthorized
+[Planner] Plan: intent=concept, freshness=evergreen_ok, cluster_mode=none, subqueries=1, source=deterministic
+[Planner]   sq1 label=primary search="apple" sources=[reddit,hackernews]
+[RedditPublic] 403 forbidden: https://www.reddit.com/search.json?q=r&sort=relevance&t=month&limit=25&raw_json=1
+[Reddit] Expanded 'r' into 1 queries: ['r']
+[Reddit] Global search 1/2: 'r' (sort=relevance)
+[Reddit]   -> 25 results for 'r'
+[Reddit] Discovered subreddits: ['confusedbythissmug', 'hatethissmug', 'TrueAnon']
+[Reddit] Subreddit search: r/confusedbythissmug for 'r'
+[Reddit] Subreddit search: r/hatethissmug for 'r'
+[Reddit] Subreddit search: r/TrueAnon for 'r'
+[Reddit]   -> 7 results from r/confusedbythissmug
+[Reddit]   -> 7 results from r/hatethissmug
+[Reddit]   -> 7 results from r/TrueAnon
+[Reddit] After dedup: 43 unique posts
+[Reddit] Filtered 1 posts outside date range
+[Reddit] Final: 42 Reddit posts
+[Reddit] Enriching comments for 5 posts (by total engagement)
+[RedditPublic] 403 forbidden: https://www.reddit.com/search.json?q=apple&sort=relevance&t=month&limit=25&raw_json=1
+[Reddit] Expanded 'apple' into 1 queries: ['apple']
+[Reddit] Global search 1/2: 'apple' (sort=relevance)
+[Reddit] Enriched 4/5 posts in 0.0s
+[RedditPublic] 403 forbidden: https://www.reddit.com/search.json?q=site%3Areddit.com&sort=relevance&t=month&limit=25&raw_json=1
+[Reddit] Expanded 'site:reddit.com' into 1 queries: ['site:reddit.com']
+[Reddit] Global search 1/2: 'site:reddit.com' (sort=relevance)
+[Reddit]   -> 25 results for 'site:reddit.com'
+[Reddit] Discovered subreddits: ['conspiracy', 'DressForYourBody', 'malelivingspace']
+[Reddit] Subreddit search: r/conspiracy for 'site:reddit.com'
+[Reddit] Subreddit search: r/DressForYourBody for 'site:reddit.com'
+[Reddit] Subreddit search: r/malelivingspace for 'site:reddit.com'
+[Reddit]   -> 7 results from r/conspiracy
+[Reddit]   -> 7 results from r/malelivingspace
+[Reddit]   -> 7 results from r/DressForYourBody
+[Reddit] After dedup: 46 unique posts
+[Reddit] Filtered 25 posts outside date range
+[Reddit] Final: 21 Reddit posts
+[Reddit] Enriching comments for 5 posts (by total engagement)
+[Reddit] Enriched 4/5 posts in 0.0s
+[Rerank] LLM reranking failed, using local fallback: HTTPError: HTTP 401: Unauthorized
+[Rerank] LLM reranking failed, using local fallback: HTTPError: HTTP 401: Unauthorized
+[FunJudge] LLM scoring failed: HTTPError: HTTP 401: Unauthorized
+[FunJudge] LLM scoring failed: HTTPError: HTTP 401: Unauthorized
+[Reddit]   -> 25 results for 'apple'
+[Reddit] Discovered subreddits: ['apple', 'ApplePhotos', 'applesucks']
+[Reddit] Subreddit search: r/apple for 'apple'
+[Reddit] Subreddit search: r/ApplePhotos for 'apple'
+[Reddit] Subreddit search: r/applesucks for 'apple'
+[Reddit]   -> 7 results from r/applesucks
+[Reddit]   -> 7 results from r/ApplePhotos
+[Reddit]   -> 7 results from r/apple
+[Reddit] After dedup: 39 unique posts
+[Reddit] Filtered 1 posts outside date range
+[Reddit] Final: 38 Reddit posts
+[Reddit] Enriching comments for 5 posts (by total engagement)
+[Reddit] Enriched 5/5 posts in 8.0s
+[Rerank] LLM reranking failed, using local fallback: HTTPError: HTTP 401: Unauthorized
+[FunJudge] LLM scoring failed: HTTPError: HTTP 401: Unauthorized
+✓ Research complete (16.2s) - Reddit: 12 threads, HN: 0 stories
+
+💡 You can unlock native grounded web search with BRAVE_API_KEY or SERPER_API_KEY.
+
+Research quality: 4/5 core sources.
+Missing: YouTube.
+
+Free fixes:
+  - YouTube: video transcripts with key moments - often the deepest explanations on any topic. Install yt-dlp: brew install yt-dlp (free)
+  - Your SC key also powers Threads, Pinterest and YouTube comments. Add them to INCLUDE_SOURCES in your .env to enable.
+
+last30days has no affiliation with any API provider.
+[last30days] Saved batch JSON to data/2026-12-20/1951-site-reddit-com.json
+[OK] seed succeeded
+
+----
+Batch summary: 4 succeeded, 0 failed
