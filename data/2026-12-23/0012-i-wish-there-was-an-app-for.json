@@ -1,0 +1,269 @@
+{
+  "artifacts": {
+    "grounding": [],
+    "plan_source": "deterministic",
+    "pre_research_flags_present": false,
+    "resolved": {
+      "context": "",
+      "entity": "\"I wish there was an app for\"",
+      "github_repos": [],
+      "github_user": "",
+      "subreddits": [],
+      "x_handle": ""
+    }
+  },
+  "clusters": [
+    {
+      "candidate_ids": [
+        "https://reddit.com/r/sideproject/comments/1y3mql5/15_places_to_look_for_a_side_project_idea_where"
+      ],
+      "cluster_id": "cluster-1",
+      "representative_ids": [
+        "https://reddit.com/r/sideproject/comments/1y3mql5/15_places_to_look_for_a_side_project_idea_where"
+      ],
+      "score": 0.0,
+      "sources": [
+        "reddit"
+      ],
+      "title": "15 places to look for a side project idea. Where did your last one come from?"
+    }
+  ],
+  "errors_by_source": {},
+  "generated_at": "2026-12-23T00:12:50.326855+00:00",
+  "items_by_source": {
+    "hackernews": [],
+    "reddit": [
+      {
+        "body": "15 places to look for a side project idea. Where did your last one come from?\nI've been collecting places to look for an idea for the next project. Most of them have one thing in common: people there either describe a problem or already pay for something that solves it.\n\nApify Store. A marketplace for scrapers and automations that takes payments for you. Read the reviews of paid tools in a niche you know and look for requests that keep coming back.\n\nThe Chrome extension graveyard. Some extensions stopped working after Manifest V2 was switched off. Check which ones people\nMy last idea came from seeing how many folks manually download and rename files from multiple client portals every week.\n\n Automating that file download and routing via a script that checks a shared inbox or FTP for new files and sorts them into client-specific folders would save a ton of time. One of my favorite ways to find real problems people have is to monitor niche threads for recurring frustrations or unmet needs. Jumping into live discussions where pain points come up naturally can spark awesome side project ideas. If you want to keep an eye on those conversations across multiple c Almost all of mine started from something I was already doing by hand and getting annoyed at, not from a list. The paid spreadsheet point is underrated: if you have been maintaining one for months, you already know the edge cases a landing page will never tell you. The ones I started from Reddit com",
+        "container": "SideProject",
+        "date_confidence": "high",
+        "engagement": {
+          "num_comments": 34,
+          "score": 20
+        },
+        "engagement_score": 100,
+        "freshness": 40,
+        "item_id": "R1",
+        "local_rank_score": 0.33,
+        "local_relevance": 0.2,
+        "metadata": {
+          "comment_insights": [
+            "My last idea came from seeing how many folks manually download and rename files from multiple client portals every week.",
+            "One of my favorite ways to find real problems people have is to monitor niche threads for recurring frustrations or unmet needs.",
+            "Almost all of mine started from something I was already doing by hand and getting annoyed at, not from a list.",
+            "Look at the tedious, repetitive tasks in your own professional workflow that nobody else has automated yet.",
+            "Use your brain. I'm not kidding. Go for a walk without a device and let your mind wander. Most people don't do that.",
+            "Mine came from a small annoyance: I kept needing a throwaway email just to receive a verification code, and most temp mail sites I tried were slow or..."
+          ],
+          "top_comments": [
+            {
+              "author": "mystique0712",
+              "date": "2026-11-23",
+              "excerpt": "My last idea came from seeing how many folks manually download and rename files from multiple client portals every week.\n\n Automating that file download and routing via a script that checks a shared inbox or FTP for new files and sorts them into client-specific folders would save a ton of time.",
+              "score": 3,
+              "url": "https://reddit.com/r/SideProject/comments/1y3mql5/comment/19t3a32d1mplw/"
+            },
+            {
+              "author": "mentiondesk",
+              "date": "2026-11-23",
+              "excerpt": "One of my favorite ways to find real problems people have is to monitor niche threads for recurring frustrations or unmet needs. Jumping into live discussions where pain points come up naturally can spark awesome side project ideas. If you want to keep an eye on those conversations across multiple c",
+              "score": 1,
+              "url": "https://reddit.com/r/SideProject/comments/1y3mql5/comment/19t2trpg95b1c/"
+            },
+            {
+              "author": "ivangrisa",
+              "date": "2026-11-23",
+              "excerpt": "Almost all of mine started from something I was already doing by hand and getting annoyed at, not from a list. The paid spreadsheet point is underrated: if you have been maintaining one for months, you already know the edge cases a landing page will never tell you. The ones I started from Reddit com",
+              "score": 1,
+              "url": "https://reddit.com/r/SideProject/comments/1y3mql5/comment/19t2v5hqs3ehu/"
+            },
+            {
+              "author": "Saver411",
+              "date": "2026-11-23",
+              "excerpt": "Look at the tedious, repetitive tasks in your own professional workflow that nobody else has automated yet. Most people ignore the mundane friction in their day job, but that\u2019s exactly where the real business potential hides. If you\u2019re manually moving data between two platforms every morning, someon",
+              "score": 1,
+              "url": "https://reddit.com/r/SideProject/comments/1y3mql5/comment/19t2xkpoveuch/"
+            },
+            {
+              "author": "CappuccinoCodes",
+              "date": "2026-11-23",
+              "excerpt": "Use your brain. I'm not kidding. Go for a walk without a device and let your mind wander. Most people don't do that.",
+              "score": 1,
+              "url": "https://reddit.com/r/SideProject/comments/1y3mql5/comment/19t2y935icp42/"
+            },
+            {
+              "author": "Ahmed_Tarek_22",
+              "date": "2026-12-12",
+              "excerpt": "Mine came from a small annoyance: I kept needing a throwaway email just to receive a verification code, and most temp mail sites I tried were slow or expired too fast. So I built my own. Solving your own problem is underrated as an idea source.",
+              "score": 1,
+              "url": "https://reddit.com/r/SideProject/comments/1y3mql5/comment/19u0z0puxep7m/"
+            }
+          ]
+        },
+        "published_at": "2026-11-23",
+        "relevance_hint": 0.22,
+        "snippet": "My last idea came from seeing how many folks manually download and rename files from multiple client portals every week. Automating that file download and routing via a script that checks a shared inbox or FTP for new files and sorts them into client-specific folders would save a ton of time. One of my favorite ways to find real problems people have is to monitor niche threads for recurring frustrations or unmet needs. Jumping into live discussions where pain points come up naturally can spark awesome side project ideas. If you want to keep an eye on those conversations across multiple c Almost all of mine started from something I was already doing by hand and getting annoyed at, not...",
+        "source": "reddit",
+        "source_quality": 0.6,
+        "title": "15 places to look for a side project idea. Where did your last one come from?",
+        "url": "https://www.reddit.com/r/SideProject/comments/1y3mql5/15_places_to_look_for_a_side_project_idea_where/",
+        "why_relevant": "Reddit global search"
+      }
+    ]
+  },
+  "provider_runtime": {
+    "planner_model": "google/gemini-flash-2.0",
+    "reasoning_provider": "openrouter",
+    "rerank_model": "google/gemini-flash-2.0",
+    "x_search_backend": "bird"
+  },
+  "query_plan": {
+    "cluster_mode": "none",
+    "freshness_mode": "evergreen_ok",
+    "intent": "concept",
+    "notes": [
+      "fallback-plan (LLM error: HTTPError)"
+    ],
+    "raw_topic": "\"I wish there was an app for\"",
+    "source_weights": {
+      "hackernews": 0.5,
+      "reddit": 0.5
+    },
+    "subqueries": [
+      {
+        "label": "primary",
+        "ranking_query": "What recent evidence from the last 30 days is most relevant to \"I wish there was an app for\", especially about \"i wish there app for\"?",
+        "search_query": "\"i wish there app for\"",
+        "sources": [
+          "reddit",
+          "hackernews"
+        ],
+        "weight": 1.0
+      }
+    ]
+  },
+  "range_from": "2026-11-23",
+  "range_to": "2026-12-23",
+  "ranked_candidates": [
+    {
+      "candidate_id": "https://reddit.com/r/sideproject/comments/1y3mql5/15_places_to_look_for_a_side_project_idea_where",
+      "cluster_id": "cluster-1",
+      "engagement": 100,
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 40,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 50,
+      "item_id": "R1",
+      "local_relevance": 0.2,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "R1",
+            "native_rank": 1,
+            "source": "reddit",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:reddit": 1
+      },
+      "rerank_score": 3.0,
+      "rrf_score": 0.00819672131147541,
+      "snippet": "My last idea came from seeing how many folks manually download and rename files from multiple client portals every week. Automating that file download and routing via a script that checks a shared inbox or FTP for new files and sorts them into client-specific folders would save a ton of time. One of my favorite ways to find real problems people have is to monitor niche threads for recurring frustrations or unmet needs. Jumping into live discussions where pain points come up naturally can spark awesome side project ideas. If you want to keep an eye on those conversations across multiple c Almost all of mine started from something I was already doing by hand and getting annoyed at, not...",
+      "source": "reddit",
+      "source_items": [
+        {
+          "body": "15 places to look for a side project idea. Where did your last one come from?\nI've been collecting places to look for an idea for the next project. Most of them have one thing in common: people there either describe a problem or already pay for something that solves it.\n\nApify Store. A marketplace for scrapers and automations that takes payments for you. Read the reviews of paid tools in a niche you know and look for requests that keep coming back.\n\nThe Chrome extension graveyard. Some extensions stopped working after Manifest V2 was switched off. Check which ones people\nMy last idea came from seeing how many folks manually download and rename files from multiple client portals every week.\n\n Automating that file download and routing via a script that checks a shared inbox or FTP for new files and sorts them into client-specific folders would save a ton of time. One of my favorite ways to find real problems people have is to monitor niche threads for recurring frustrations or unmet needs. Jumping into live discussions where pain points come up naturally can spark awesome side project ideas. If you want to keep an eye on those conversations across multiple c Almost all of mine started from something I was already doing by hand and getting annoyed at, not from a list. The paid spreadsheet point is underrated: if you have been maintaining one for months, you already know the edge cases a landing page will never tell you. The ones I started from Reddit com",
+          "container": "SideProject",
+          "date_confidence": "high",
+          "engagement": {
+            "num_comments": 34,
+            "score": 20
+          },
+          "engagement_score": 100,
+          "freshness": 40,
+          "item_id": "R1",
+          "local_rank_score": 0.33,
+          "local_relevance": 0.2,
+          "metadata": {
+            "comment_insights": [
+              "My last idea came from seeing how many folks manually download and rename files from multiple client portals every week.",
+              "One of my favorite ways to find real problems people have is to monitor niche threads for recurring frustrations or unmet needs.",
+              "Almost all of mine started from something I was already doing by hand and getting annoyed at, not from a list.",
+              "Look at the tedious, repetitive tasks in your own professional workflow that nobody else has automated yet.",
+              "Use your brain. I'm not kidding. Go for a walk without a device and let your mind wander. Most people don't do that.",
+              "Mine came from a small annoyance: I kept needing a throwaway email just to receive a verification code, and most temp mail sites I tried were slow or..."
+            ],
+            "top_comments": [
+              {
+                "author": "mystique0712",
+                "date": "2026-11-23",
+                "excerpt": "My last idea came from seeing how many folks manually download and rename files from multiple client portals every week.\n\n Automating that file download and routing via a script that checks a shared inbox or FTP for new files and sorts them into client-specific folders would save a ton of time.",
+                "score": 3,
+                "url": "https://reddit.com/r/SideProject/comments/1y3mql5/comment/19t3a32d1mplw/"
+              },
+              {
+                "author": "mentiondesk",
+                "date": "2026-11-23",
+                "excerpt": "One of my favorite ways to find real problems people have is to monitor niche threads for recurring frustrations or unmet needs. Jumping into live discussions where pain points come up naturally can spark awesome side project ideas. If you want to keep an eye on those conversations across multiple c",
+                "score": 1,
+                "url": "https://reddit.com/r/SideProject/comments/1y3mql5/comment/19t2trpg95b1c/"
+              },
+              {
+                "author": "ivangrisa",
+                "date": "2026-11-23",
+                "excerpt": "Almost all of mine started from something I was already doing by hand and getting annoyed at, not from a list. The paid spreadsheet point is underrated: if you have been maintaining one for months, you already know the edge cases a landing page will never tell you. The ones I started from Reddit com",
+                "score": 1,
+                "url": "https://reddit.com/r/SideProject/comments/1y3mql5/comment/19t2v5hqs3ehu/"
+              },
+              {
+                "author": "Saver411",
+                "date": "2026-11-23",
+                "excerpt": "Look at the tedious, repetitive tasks in your own professional workflow that nobody else has automated yet. Most people ignore the mundane friction in their day job, but that\u2019s exactly where the real business potential hides. If you\u2019re manually moving data between two platforms every morning, someon",
+                "score": 1,
+                "url": "https://reddit.com/r/SideProject/comments/1y3mql5/comment/19t2xkpoveuch/"
+              },
+              {
+                "author": "CappuccinoCodes",
+                "date": "2026-11-23",
+                "excerpt": "Use your brain. I'm not kidding. Go for a walk without a device and let your mind wander. Most people don't do that.",
+                "score": 1,
+                "url": "https://reddit.com/r/SideProject/comments/1y3mql5/comment/19t2y935icp42/"
+              },
+              {
+                "author": "Ahmed_Tarek_22",
+                "date": "2026-12-12",
+                "excerpt": "Mine came from a small annoyance: I kept needing a throwaway email just to receive a verification code, and most temp mail sites I tried were slow or expired too fast. So I built my own. Solving your own problem is underrated as an idea source.",
+                "score": 1,
+                "url": "https://reddit.com/r/SideProject/comments/1y3mql5/comment/19u0z0puxep7m/"
+              }
+            ]
+          },
+          "published_at": "2026-11-23",
+          "relevance_hint": 0.22,
+          "snippet": "My last idea came from seeing how many folks manually download and rename files from multiple client portals every week. Automating that file download and routing via a script that checks a shared inbox or FTP for new files and sorts them into client-specific folders would save a ton of time. One of my favorite ways to find real problems people have is to monitor niche threads for recurring frustrations or unmet needs. Jumping into live discussions where pain points come up naturally can spark awesome side project ideas. If you want to keep an eye on those conversations across multiple c Almost all of mine started from something I was already doing by hand and getting annoyed at, not...",
+          "source": "reddit",
+          "source_quality": 0.6,
+          "title": "15 places to look for a side project idea. Where did your last one come from?",
+          "url": "https://www.reddit.com/r/SideProject/comments/1y3mql5/15_places_to_look_for_a_side_project_idea_where/",
+          "why_relevant": "Reddit global search"
+        }
+      ],
+      "source_quality": 0.6,
+      "sources": [
+        "reddit"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "15 places to look for a side project idea. Where did your last one come from?",
+      "url": "https://www.reddit.com/r/SideProject/comments/1y3mql5/15_places_to_look_for_a_side_project_idea_where/"
+    }
+  ],
+  "topic": "\"I wish there was an app for\"",
+  "warnings": [
+    "Evidence is thin for this topic."
+  ]
+}
