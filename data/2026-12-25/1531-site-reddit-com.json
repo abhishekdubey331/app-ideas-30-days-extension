@@ -1,0 +1,169 @@
+{
+  "artifacts": {
+    "grounding": [],
+    "plan_source": "deterministic",
+    "pre_research_flags_present": false,
+    "resolved": {
+      "context": "",
+      "entity": "site:reddit.com",
+      "github_repos": [],
+      "github_user": "",
+      "subreddits": [],
+      "x_handle": ""
+    }
+  },
+  "clusters": [
+    {
+      "candidate_ids": [
+        "https://reddit.com/r/bumble/comments/1yielhm/advice"
+      ],
+      "cluster_id": "cluster-1",
+      "representative_ids": [
+        "https://reddit.com/r/bumble/comments/1yielhm/advice"
+      ],
+      "score": 0.0,
+      "sources": [
+        "reddit"
+      ],
+      "title": "Advice?"
+    }
+  ],
+  "errors_by_source": {},
+  "generated_at": "2026-12-25T15:31:45.051829+00:00",
+  "items_by_source": {
+    "hackernews": [],
+    "reddit": [
+      {
+        "body": "Advice?\nMy friend says I\u2019m doing too much and that\u2019s why so few matches? Also aware of the stats for blk wmn matching on dating apps but idk there must be something I can do\u2026confused the group photo just became the most popular when I was abt to take it down since people here say no one cares abt friends? Still take it down?\n\nEdit - I\u2019ve found some clearer face photos! Which ones should I add? And which group photo to replace the other? Thanks! https://www.reddit.com/r/Bumble/s/Y4hijBh7tv\n\nEdit 2 - I\u2019ve",
+        "container": "Bumble",
+        "date_confidence": "high",
+        "engagement": {
+          "num_comments": 1723,
+          "score": 3461
+        },
+        "engagement_score": 67,
+        "freshness": 71,
+        "item_id": "R10",
+        "local_rank_score": 0.394,
+        "local_relevance": 0.23,
+        "metadata": {
+          "comment_insights": [],
+          "top_comments": []
+        },
+        "published_at": "2026-12-11",
+        "relevance_hint": 0.14,
+        "snippet": "My friend says I\u2019m doing too much and that\u2019s why so few matches? Also aware of the stats for blk wmn matching on dating apps but idk there must be something I can do\u2026confused the group photo just became the most popular when I was abt to take it down since people here say no one cares abt friends? Still take it down?\n\nEdit - I\u2019ve found some clearer face photos! Which ones should I add? And which g",
+        "source": "reddit",
+        "source_quality": 0.6,
+        "title": "Advice?",
+        "url": "https://www.reddit.com/r/Bumble/comments/1yielhm/advice/",
+        "why_relevant": "Reddit global search"
+      }
+    ]
+  },
+  "provider_runtime": {
+    "planner_model": "google/gemini-flash-2.0",
+    "reasoning_provider": "openrouter",
+    "rerank_model": "google/gemini-flash-2.0",
+    "x_search_backend": "bird"
+  },
+  "query_plan": {
+    "cluster_mode": "none",
+    "freshness_mode": "evergreen_ok",
+    "intent": "concept",
+    "notes": [
+      "fallback-plan (LLM error: HTTPError)"
+    ],
+    "raw_topic": "site:reddit.com",
+    "source_weights": {
+      "hackernews": 0.5,
+      "reddit": 0.5
+    },
+    "subqueries": [
+      {
+        "label": "primary",
+        "ranking_query": "What recent evidence from the last 30 days is most relevant to site:reddit.com?",
+        "search_query": "site:reddit.com",
+        "sources": [
+          "reddit",
+          "hackernews"
+        ],
+        "weight": 1.0
+      }
+    ]
+  },
+  "range_from": "2026-11-25",
+  "range_to": "2026-12-25",
+  "ranked_candidates": [
+    {
+      "candidate_id": "https://reddit.com/r/bumble/comments/1yielhm/advice",
+      "cluster_id": "cluster-1",
+      "engagement": 67,
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 71,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 40,
+      "item_id": "R10",
+      "local_relevance": 0.23,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "R10",
+            "native_rank": 1,
+            "source": "reddit",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:reddit": 1
+      },
+      "rerank_score": 11.299999999999997,
+      "rrf_score": 0.00819672131147541,
+      "snippet": "My friend says I\u2019m doing too much and that\u2019s why so few matches? Also aware of the stats for blk wmn matching on dating apps but idk there must be something I can do\u2026confused the group photo just became the most popular when I was abt to take it down since people here say no one cares abt friends? Still take it down?\n\nEdit - I\u2019ve found some clearer face photos! Which ones should I add? And which g",
+      "source": "reddit",
+      "source_items": [
+        {
+          "body": "Advice?\nMy friend says I\u2019m doing too much and that\u2019s why so few matches? Also aware of the stats for blk wmn matching on dating apps but idk there must be something I can do\u2026confused the group photo just became the most popular when I was abt to take it down since people here say no one cares abt friends? Still take it down?\n\nEdit - I\u2019ve found some clearer face photos! Which ones should I add? And which group photo to replace the other? Thanks! https://www.reddit.com/r/Bumble/s/Y4hijBh7tv\n\nEdit 2 - I\u2019ve",
+          "container": "Bumble",
+          "date_confidence": "high",
+          "engagement": {
+            "num_comments": 1723,
+            "score": 3461
+          },
+          "engagement_score": 67,
+          "freshness": 71,
+          "item_id": "R10",
+          "local_rank_score": 0.394,
+          "local_relevance": 0.23,
+          "metadata": {
+            "comment_insights": [],
+            "top_comments": []
+          },
+          "published_at": "2026-12-11",
+          "relevance_hint": 0.14,
+          "snippet": "My friend says I\u2019m doing too much and that\u2019s why so few matches? Also aware of the stats for blk wmn matching on dating apps but idk there must be something I can do\u2026confused the group photo just became the most popular when I was abt to take it down since people here say no one cares abt friends? Still take it down?\n\nEdit - I\u2019ve found some clearer face photos! Which ones should I add? And which g",
+          "source": "reddit",
+          "source_quality": 0.6,
+          "title": "Advice?",
+          "url": "https://www.reddit.com/r/Bumble/comments/1yielhm/advice/",
+          "why_relevant": "Reddit global search"
+        }
+      ],
+      "source_quality": 0.6,
+      "sources": [
+        "reddit"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "Advice?",
+      "url": "https://www.reddit.com/r/Bumble/comments/1yielhm/advice/"
+    }
+  ],
+  "topic": "site:reddit.com",
+  "warnings": [
+    "Evidence is thin for this topic."
+  ]
+}
