@@ -1,0 +1,382 @@
+{
+  "artifacts": {
+    "grounding": [],
+    "plan_source": "deterministic",
+    "pre_research_flags_present": false,
+    "resolved": {
+      "context": "",
+      "entity": "fitness \"frustrated with\" app",
+      "github_repos": [],
+      "github_user": "",
+      "subreddits": [],
+      "x_handle": ""
+    }
+  },
+  "clusters": [
+    {
+      "candidate_ids": [
+        "https://reddit.com/r/withings/comments/1yglym3/ai_agent_no_longer_on_free_app"
+      ],
+      "cluster_id": "cluster-1",
+      "representative_ids": [
+        "https://reddit.com/r/withings/comments/1yglym3/ai_agent_no_longer_on_free_app"
+      ],
+      "score": 0.0,
+      "sources": [
+        "reddit"
+      ],
+      "title": "Ai agent no longer on free app"
+    },
+    {
+      "candidate_ids": [
+        "https://reddit.com/r/quantifiedself/comments/1ysxs83/indie_dev_building_an_app_that_fixes_all_my"
+      ],
+      "cluster_id": "cluster-2",
+      "representative_ids": [
+        "https://reddit.com/r/quantifiedself/comments/1ysxs83/indie_dev_building_an_app_that_fixes_all_my"
+      ],
+      "score": 0.0,
+      "sources": [
+        "reddit"
+      ],
+      "title": "Indie dev building an app that fixes all my frustrations with Apple / Health fitness data management \u2013 looking for feedback!"
+    },
+    {
+      "candidate_ids": [
+        "https://reddit.com/r/alphaandbetausers/comments/1yr4j9v/workout_app_for_women_struggling_to_start_working"
+      ],
+      "cluster_id": "cluster-3",
+      "representative_ids": [
+        "https://reddit.com/r/alphaandbetausers/comments/1yr4j9v/workout_app_for_women_struggling_to_start_working"
+      ],
+      "score": 0.0,
+      "sources": [
+        "reddit"
+      ],
+      "title": "Workout app for women struggling to start working out and adhere to it"
+    }
+  ],
+  "errors_by_source": {},
+  "generated_at": "2026-12-26T19:58:44.536398+00:00",
+  "items_by_source": {
+    "hackernews": [],
+    "reddit": [
+      {
+        "body": "Indie dev building an app that fixes all my frustrations with Apple / Health fitness data management \u2013 looking for feedback!\nHi everyone,\n\nI just released a passion project of mine that I've been working on for the last year, and I would love to get some feedback on how this does at solving what I imagine are points of frustration / friction we've experienced using an Apple Watches to track workouts.\n\nThe app is on the app store and is called\u00a0Cooldown. It reads your existing Watch workouts straight from Apple Health, so there's nothing to set up. Everything is maximally private by design \u2013\u00a0no sign-up, no account to ma",
+        "container": "QuantifiedSelf",
+        "date_confidence": "high",
+        "engagement": {
+          "num_comments": 15,
+          "score": 0
+        },
+        "engagement_score": 16,
+        "freshness": 95,
+        "item_id": "R20",
+        "local_rank_score": 0.403,
+        "local_relevance": 0.23,
+        "metadata": {
+          "comment_insights": [],
+          "top_comments": []
+        },
+        "published_at": "2026-12-24",
+        "relevance_hint": 0.54,
+        "snippet": "Hi everyone,\n\nI just released a passion project of mine that I've been working on for the last year, and I would love to get some feedback on how this does at solving what I imagine are points of frustration / friction we've experienced using an Apple Watches to track workouts.\n\nThe app is on the app store and is called\u00a0Cooldown. It reads your existing Watch workouts straight from Apple Health, so",
+        "source": "reddit",
+        "source_quality": 0.6,
+        "title": "Indie dev building an app that fixes all my frustrations with Apple / Health fitness data management \u2013 looking for feedback!",
+        "url": "https://www.reddit.com/r/QuantifiedSelf/comments/1ysxs83/indie_dev_building_an_app_that_fixes_all_my/",
+        "why_relevant": "Reddit global search"
+      },
+      {
+        "body": "Workout app for women struggling to start working out and adhere to it\nI\u2019m looking for women to help me build something.\n\nOver the past few months, I've been building Olea, a wellness app designed to make movement feel more approachable, flexible and sustainable for women with PMOS/PCOS.\n\nBut I don't want to build another fitness app that tells women what they should be doing without actually listening to them.\n\nI want to understand the days when working out feels impossible, the frustration of starting over, what makes movement enjoyable, and what existing fitness",
+        "container": "alphaandbetausers",
+        "date_confidence": "high",
+        "engagement": {
+          "num_comments": 2,
+          "score": 0
+        },
+        "engagement_score": 1,
+        "freshness": 91,
+        "item_id": "R35",
+        "local_rank_score": 0.378,
+        "local_relevance": 0.23,
+        "metadata": {
+          "comment_insights": [],
+          "top_comments": []
+        },
+        "published_at": "2026-12-22",
+        "relevance_hint": 0.32,
+        "snippet": "I\u2019m looking for women to help me build something.\n\nOver the past few months, I've been building Olea, a wellness app designed to make movement feel more approachable, flexible and sustainable for women with PMOS/PCOS.\n\nBut I don't want to build another fitness app that tells women what they should be doing without actually listening to them.\n\nI want to understand the days when working out feels im",
+        "source": "reddit",
+        "source_quality": 0.6,
+        "title": "Workout app for women struggling to start working out and adhere to it",
+        "url": "https://www.reddit.com/r/alphaandbetausers/comments/1yr4j9v/workout_app_for_women_struggling_to_start_working/",
+        "why_relevant": "Reddit global search"
+      },
+      {
+        "body": "Ai agent no longer on free app\nI used the AI chat in the withings app a few times a week. To tell me how my sleep and overall fitness was, and my next steps to improve on them.\n\nWe used to get 40 free messages a week I believe.\n\nI come to use it this morning and it\u2019s gone. Now locked behind the subscription.\n\nIndoor walking no longer tracks steps. I\u2019m getting more frustrated with Withings.\n\nIve had two watches now, back when it was Nokia too! Because I didn\u2019t want a smart watch that looked like a spy kids watch.\n\nI get AI is",
+        "container": "withings",
+        "date_confidence": "high",
+        "engagement": {
+          "num_comments": 12,
+          "score": 7
+        },
+        "engagement_score": 41,
+        "freshness": 65,
+        "item_id": "R17",
+        "local_rank_score": 0.35300000000000004,
+        "local_relevance": 0.23,
+        "metadata": {
+          "comment_insights": [],
+          "top_comments": []
+        },
+        "published_at": "2026-12-09",
+        "relevance_hint": 0.4,
+        "snippet": "I used the AI chat in the withings app a few times a week. To tell me how my sleep and overall fitness was, and my next steps to improve on them.\n\nWe used to get 40 free messages a week I believe.\n\nI come to use it this morning and it\u2019s gone. Now locked behind the subscription.\n\nIndoor walking no longer tracks steps. I\u2019m getting more frustrated with Withings.\n\nIve had two watches now, back when it",
+        "source": "reddit",
+        "source_quality": 0.6,
+        "title": "Ai agent no longer on free app",
+        "url": "https://www.reddit.com/r/withings/comments/1yglym3/ai_agent_no_longer_on_free_app/",
+        "why_relevant": "Reddit global search"
+      }
+    ]
+  },
+  "provider_runtime": {
+    "planner_model": "google/gemini-flash-2.0",
+    "reasoning_provider": "openrouter",
+    "rerank_model": "google/gemini-flash-2.0",
+    "x_search_backend": "bird"
+  },
+  "query_plan": {
+    "cluster_mode": "none",
+    "freshness_mode": "evergreen_ok",
+    "intent": "concept",
+    "notes": [
+      "fallback-plan (LLM error: HTTPError)"
+    ],
+    "raw_topic": "fitness \"frustrated with\" app",
+    "source_weights": {
+      "hackernews": 0.5,
+      "reddit": 0.5
+    },
+    "subqueries": [
+      {
+        "label": "primary",
+        "ranking_query": "What recent evidence from the last 30 days is most relevant to fitness \"frustrated with\" app?",
+        "search_query": "fitness \"frustrated with\" app",
+        "sources": [
+          "reddit",
+          "hackernews"
+        ],
+        "weight": 1.0
+      }
+    ]
+  },
+  "range_from": "2026-11-26",
+  "range_to": "2026-12-26",
+  "ranked_candidates": [
+    {
+      "candidate_id": "https://reddit.com/r/withings/comments/1yglym3/ai_agent_no_longer_on_free_app",
+      "cluster_id": "cluster-1",
+      "engagement": 41,
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 65,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 40,
+      "item_id": "R17",
+      "local_relevance": 0.23,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "R17",
+            "native_rank": 3,
+            "source": "reddit",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:reddit": 3
+      },
+      "rerank_score": 10.099999999999994,
+      "rrf_score": 0.007936507936507936,
+      "snippet": "I used the AI chat in the withings app a few times a week. To tell me how my sleep and overall fitness was, and my next steps to improve on them.\n\nWe used to get 40 free messages a week I believe.\n\nI come to use it this morning and it\u2019s gone. Now locked behind the subscription.\n\nIndoor walking no longer tracks steps. I\u2019m getting more frustrated with Withings.\n\nIve had two watches now, back when it",
+      "source": "reddit",
+      "source_items": [
+        {
+          "body": "Ai agent no longer on free app\nI used the AI chat in the withings app a few times a week. To tell me how my sleep and overall fitness was, and my next steps to improve on them.\n\nWe used to get 40 free messages a week I believe.\n\nI come to use it this morning and it\u2019s gone. Now locked behind the subscription.\n\nIndoor walking no longer tracks steps. I\u2019m getting more frustrated with Withings.\n\nIve had two watches now, back when it was Nokia too! Because I didn\u2019t want a smart watch that looked like a spy kids watch.\n\nI get AI is",
+          "container": "withings",
+          "date_confidence": "high",
+          "engagement": {
+            "num_comments": 12,
+            "score": 7
+          },
+          "engagement_score": 41,
+          "freshness": 65,
+          "item_id": "R17",
+          "local_rank_score": 0.35300000000000004,
+          "local_relevance": 0.23,
+          "metadata": {
+            "comment_insights": [],
+            "top_comments": []
+          },
+          "published_at": "2026-12-09",
+          "relevance_hint": 0.4,
+          "snippet": "I used the AI chat in the withings app a few times a week. To tell me how my sleep and overall fitness was, and my next steps to improve on them.\n\nWe used to get 40 free messages a week I believe.\n\nI come to use it this morning and it\u2019s gone. Now locked behind the subscription.\n\nIndoor walking no longer tracks steps. I\u2019m getting more frustrated with Withings.\n\nIve had two watches now, back when it",
+          "source": "reddit",
+          "source_quality": 0.6,
+          "title": "Ai agent no longer on free app",
+          "url": "https://www.reddit.com/r/withings/comments/1yglym3/ai_agent_no_longer_on_free_app/",
+          "why_relevant": "Reddit global search"
+        }
+      ],
+      "source_quality": 0.6,
+      "sources": [
+        "reddit"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "Ai agent no longer on free app",
+      "url": "https://www.reddit.com/r/withings/comments/1yglym3/ai_agent_no_longer_on_free_app/"
+    },
+    {
+      "candidate_id": "https://reddit.com/r/quantifiedself/comments/1ysxs83/indie_dev_building_an_app_that_fixes_all_my",
+      "cluster_id": "cluster-2",
+      "engagement": 16,
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 95,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 42.0,
+      "item_id": "R20",
+      "local_relevance": 0.23,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "R20",
+            "native_rank": 1,
+            "source": "reddit",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:reddit": 1
+      },
+      "rerank_score": 16.099999999999994,
+      "rrf_score": 0.00819672131147541,
+      "snippet": "Hi everyone,\n\nI just released a passion project of mine that I've been working on for the last year, and I would love to get some feedback on how this does at solving what I imagine are points of frustration / friction we've experienced using an Apple Watches to track workouts.\n\nThe app is on the app store and is called\u00a0Cooldown. It reads your existing Watch workouts straight from Apple Health, so",
+      "source": "reddit",
+      "source_items": [
+        {
+          "body": "Indie dev building an app that fixes all my frustrations with Apple / Health fitness data management \u2013 looking for feedback!\nHi everyone,\n\nI just released a passion project of mine that I've been working on for the last year, and I would love to get some feedback on how this does at solving what I imagine are points of frustration / friction we've experienced using an Apple Watches to track workouts.\n\nThe app is on the app store and is called\u00a0Cooldown. It reads your existing Watch workouts straight from Apple Health, so there's nothing to set up. Everything is maximally private by design \u2013\u00a0no sign-up, no account to ma",
+          "container": "QuantifiedSelf",
+          "date_confidence": "high",
+          "engagement": {
+            "num_comments": 15,
+            "score": 0
+          },
+          "engagement_score": 16,
+          "freshness": 95,
+          "item_id": "R20",
+          "local_rank_score": 0.403,
+          "local_relevance": 0.23,
+          "metadata": {
+            "comment_insights": [],
+            "top_comments": []
+          },
+          "published_at": "2026-12-24",
+          "relevance_hint": 0.54,
+          "snippet": "Hi everyone,\n\nI just released a passion project of mine that I've been working on for the last year, and I would love to get some feedback on how this does at solving what I imagine are points of frustration / friction we've experienced using an Apple Watches to track workouts.\n\nThe app is on the app store and is called\u00a0Cooldown. It reads your existing Watch workouts straight from Apple Health, so",
+          "source": "reddit",
+          "source_quality": 0.6,
+          "title": "Indie dev building an app that fixes all my frustrations with Apple / Health fitness data management \u2013 looking for feedback!",
+          "url": "https://www.reddit.com/r/QuantifiedSelf/comments/1ysxs83/indie_dev_building_an_app_that_fixes_all_my/",
+          "why_relevant": "Reddit global search"
+        }
+      ],
+      "source_quality": 0.6,
+      "sources": [
+        "reddit"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "Indie dev building an app that fixes all my frustrations with Apple / Health fitness data management \u2013 looking for feedback!",
+      "url": "https://www.reddit.com/r/QuantifiedSelf/comments/1ysxs83/indie_dev_building_an_app_that_fixes_all_my/"
+    },
+    {
+      "candidate_id": "https://reddit.com/r/alphaandbetausers/comments/1yr4j9v/workout_app_for_women_struggling_to_start_working",
+      "cluster_id": "cluster-3",
+      "engagement": 1,
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 91,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 2.0,
+      "item_id": "R35",
+      "local_relevance": 0.23,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "R35",
+            "native_rank": 2,
+            "source": "reddit",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:reddit": 2
+      },
+      "rerank_score": 15.299999999999997,
+      "rrf_score": 0.008064516129032258,
+      "snippet": "I\u2019m looking for women to help me build something.\n\nOver the past few months, I've been building Olea, a wellness app designed to make movement feel more approachable, flexible and sustainable for women with PMOS/PCOS.\n\nBut I don't want to build another fitness app that tells women what they should be doing without actually listening to them.\n\nI want to understand the days when working out feels im",
+      "source": "reddit",
+      "source_items": [
+        {
+          "body": "Workout app for women struggling to start working out and adhere to it\nI\u2019m looking for women to help me build something.\n\nOver the past few months, I've been building Olea, a wellness app designed to make movement feel more approachable, flexible and sustainable for women with PMOS/PCOS.\n\nBut I don't want to build another fitness app that tells women what they should be doing without actually listening to them.\n\nI want to understand the days when working out feels impossible, the frustration of starting over, what makes movement enjoyable, and what existing fitness",
+          "container": "alphaandbetausers",
+          "date_confidence": "high",
+          "engagement": {
+            "num_comments": 2,
+            "score": 0
+          },
+          "engagement_score": 1,
+          "freshness": 91,
+          "item_id": "R35",
+          "local_rank_score": 0.378,
+          "local_relevance": 0.23,
+          "metadata": {
+            "comment_insights": [],
+            "top_comments": []
+          },
+          "published_at": "2026-12-22",
+          "relevance_hint": 0.32,
+          "snippet": "I\u2019m looking for women to help me build something.\n\nOver the past few months, I've been building Olea, a wellness app designed to make movement feel more approachable, flexible and sustainable for women with PMOS/PCOS.\n\nBut I don't want to build another fitness app that tells women what they should be doing without actually listening to them.\n\nI want to understand the days when working out feels im",
+          "source": "reddit",
+          "source_quality": 0.6,
+          "title": "Workout app for women struggling to start working out and adhere to it",
+          "url": "https://www.reddit.com/r/alphaandbetausers/comments/1yr4j9v/workout_app_for_women_struggling_to_start_working/",
+          "why_relevant": "Reddit global search"
+        }
+      ],
+      "source_quality": 0.6,
+      "sources": [
+        "reddit"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "Workout app for women struggling to start working out and adhere to it",
+      "url": "https://www.reddit.com/r/alphaandbetausers/comments/1yr4j9v/workout_app_for_women_struggling_to_start_working/"
+    }
+  ],
+  "topic": "fitness \"frustrated with\" app",
+  "warnings": [
+    "Evidence is thin for this topic.",
+    "Top evidence is highly concentrated in one source."
+  ]
+}
