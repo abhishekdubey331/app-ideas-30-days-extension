@@ -1,0 +1,265 @@
+{
+  "artifacts": {
+    "grounding": [],
+    "plan_source": "deterministic",
+    "pre_research_flags_present": false,
+    "resolved": {
+      "context": "",
+      "entity": "\"I wish there was an app for\"",
+      "github_repos": [],
+      "github_user": "",
+      "subreddits": [],
+      "x_handle": ""
+    }
+  },
+  "clusters": [
+    {
+      "candidate_ids": [
+        "https://reddit.com/r/haldwani/comments/1ydayx5/haldwani_people_what_everyday_problems_do_you"
+      ],
+      "cluster_id": "cluster-1",
+      "representative_ids": [
+        "https://reddit.com/r/haldwani/comments/1ydayx5/haldwani_people_what_everyday_problems_do_you"
+      ],
+      "score": 0.0,
+      "sources": [
+        "reddit"
+      ],
+      "title": "Haldwani people, what everyday problems do you wish someone would solve with an app or website?"
+    }
+  ],
+  "errors_by_source": {},
+  "generated_at": "2026-12-26T05:00:57.287279+00:00",
+  "items_by_source": {
+    "hackernews": [],
+    "reddit": [
+      {
+        "body": "Haldwani people, what everyday problems do you wish someone would solve with an app or website?\nHey everyone! \ud83d\udc4b\n\nI'm a software developer and I want to build something genuinely useful\n\nInstead of creating another random project just for my portfolio, I want to identify real problems that people in Haldwani face in their everyday lives and try to solve them through technology.\n\nI'd love to hear from you!\n\nMy questions:\n\nWhat's one problem you face regularly in Haldwani?\n\nIs there any service or website you wish Haldwani had?\n\nWhat currently takes too much time, money or effort?\n\nHave you e\nto find a date My problem is there is no place to find problems of other people.\n\n Yes. A website to list the problems of people in Haldwani.\n\n Finding problems of people in Haldwani.\n\n Yes. An app for listing the problems of people in Haldwani. The biggest problem is to find whats the most practical problem xd.",
+        "container": "Haldwani",
+        "date_confidence": "high",
+        "engagement": {
+          "num_comments": 13,
+          "score": 8
+        },
+        "engagement_score": 50,
+        "freshness": 58,
+        "item_id": "R1",
+        "local_rank_score": 0.377,
+        "local_relevance": 0.28,
+        "metadata": {
+          "comment_insights": [
+            "My problem is there is no place to find problems of other people.",
+            "The biggest problem is to find whats the most practical problem xd.",
+            "Community groups , something like Playace but haldwani version , I miss some good house parties here and connecting with new like minded peeps \ud83d\ude07",
+            "Make something that makes politicians accountable, tracks how long roads have been broken/under construction, how long the traffic light in mukhani ha..."
+          ],
+          "top_comments": [
+            {
+              "author": "Dry-Revolution2156",
+              "date": "2026-12-05",
+              "excerpt": "to find a date",
+              "score": 5,
+              "url": "https://reddit.com/r/Haldwani/comments/1ydayx5/comment/19tno8ng3gf43/"
+            },
+            {
+              "author": "lazylaunda",
+              "date": "2026-12-05",
+              "excerpt": "My problem is there is no place to find problems of other people.\n\n Yes. A website to list the problems of people in Haldwani.\n\n Finding problems of people in Haldwani.\n\n Yes. An app for listing the problems of people in Haldwani.",
+              "score": 2,
+              "url": "https://reddit.com/r/Haldwani/comments/1ydayx5/comment/19tnhvbk1y934/"
+            },
+            {
+              "author": "Little-Pangolin3114",
+              "date": "2026-12-05",
+              "excerpt": "The biggest problem is to find whats the most practical problem xd.",
+              "score": 2,
+              "url": "https://reddit.com/r/Haldwani/comments/1ydayx5/comment/19tnhlek7md8j/"
+            },
+            {
+              "author": "AvailableNectarine73",
+              "date": "2026-12-05",
+              "excerpt": "Haldwani's Traffic",
+              "score": 2,
+              "url": "https://reddit.com/r/Haldwani/comments/1ydayx5/comment/19tok8locjpfk/"
+            },
+            {
+              "author": "mandy_26_",
+              "date": "2026-12-06",
+              "excerpt": "Community groups , something like Playace but haldwani version , I miss some good house parties here and connecting with new like minded peeps \ud83d\ude07",
+              "score": 1,
+              "url": "https://reddit.com/r/Haldwani/comments/1ydayx5/comment/19tq16ucumxz4/"
+            },
+            {
+              "author": "look_like_deez",
+              "date": "2026-12-11",
+              "excerpt": "Make something that makes politicians accountable, tracks how long roads have been broken/under construction, how long the traffic light in mukhani has not been working(forever) etc. Not sure if this will help to fix things, but at least there'll be a tracker. Let me know if I can help.",
+              "score": 1,
+              "url": "https://reddit.com/r/Haldwani/comments/1ydayx5/comment/19tyqmk7i3szo/"
+            }
+          ]
+        },
+        "published_at": "2026-12-05",
+        "relevance_hint": 0.63,
+        "snippet": "to find a date My problem is there is no place to find problems of other people.\n\n Yes. A website to list the problems of people in Haldwani.\n\n Finding problems of people in Haldwani.\n\n Yes. An app for listing the problems of people in Haldwani. The biggest problem is to find whats the most practical problem xd.",
+        "source": "reddit",
+        "source_quality": 0.6,
+        "title": "Haldwani people, what everyday problems do you wish someone would solve with an app or website?",
+        "url": "https://www.reddit.com/r/Haldwani/comments/1ydayx5/haldwani_people_what_everyday_problems_do_you/",
+        "why_relevant": "Reddit global search"
+      }
+    ]
+  },
+  "provider_runtime": {
+    "planner_model": "google/gemini-flash-2.0",
+    "reasoning_provider": "openrouter",
+    "rerank_model": "google/gemini-flash-2.0",
+    "x_search_backend": "bird"
+  },
+  "query_plan": {
+    "cluster_mode": "none",
+    "freshness_mode": "evergreen_ok",
+    "intent": "concept",
+    "notes": [
+      "fallback-plan (LLM error: HTTPError)"
+    ],
+    "raw_topic": "\"I wish there was an app for\"",
+    "source_weights": {
+      "hackernews": 0.5,
+      "reddit": 0.5
+    },
+    "subqueries": [
+      {
+        "label": "primary",
+        "ranking_query": "What recent evidence from the last 30 days is most relevant to \"I wish there was an app for\", especially about \"i wish there app for\"?",
+        "search_query": "\"i wish there app for\"",
+        "sources": [
+          "reddit",
+          "hackernews"
+        ],
+        "weight": 1.0
+      }
+    ]
+  },
+  "range_from": "2026-11-26",
+  "range_to": "2026-12-26",
+  "ranked_candidates": [
+    {
+      "candidate_id": "https://reddit.com/r/haldwani/comments/1ydayx5/haldwani_people_what_everyday_problems_do_you",
+      "cluster_id": "cluster-1",
+      "engagement": 50,
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 58,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 40,
+      "item_id": "R1",
+      "local_relevance": 0.28,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "R1",
+            "native_rank": 1,
+            "source": "reddit",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:reddit": 1
+      },
+      "rerank_score": 12.200000000000003,
+      "rrf_score": 0.00819672131147541,
+      "snippet": "to find a date My problem is there is no place to find problems of other people.\n\n Yes. A website to list the problems of people in Haldwani.\n\n Finding problems of people in Haldwani.\n\n Yes. An app for listing the problems of people in Haldwani. The biggest problem is to find whats the most practical problem xd.",
+      "source": "reddit",
+      "source_items": [
+        {
+          "body": "Haldwani people, what everyday problems do you wish someone would solve with an app or website?\nHey everyone! \ud83d\udc4b\n\nI'm a software developer and I want to build something genuinely useful\n\nInstead of creating another random project just for my portfolio, I want to identify real problems that people in Haldwani face in their everyday lives and try to solve them through technology.\n\nI'd love to hear from you!\n\nMy questions:\n\nWhat's one problem you face regularly in Haldwani?\n\nIs there any service or website you wish Haldwani had?\n\nWhat currently takes too much time, money or effort?\n\nHave you e\nto find a date My problem is there is no place to find problems of other people.\n\n Yes. A website to list the problems of people in Haldwani.\n\n Finding problems of people in Haldwani.\n\n Yes. An app for listing the problems of people in Haldwani. The biggest problem is to find whats the most practical problem xd.",
+          "container": "Haldwani",
+          "date_confidence": "high",
+          "engagement": {
+            "num_comments": 13,
+            "score": 8
+          },
+          "engagement_score": 50,
+          "freshness": 58,
+          "item_id": "R1",
+          "local_rank_score": 0.377,
+          "local_relevance": 0.28,
+          "metadata": {
+            "comment_insights": [
+              "My problem is there is no place to find problems of other people.",
+              "The biggest problem is to find whats the most practical problem xd.",
+              "Community groups , something like Playace but haldwani version , I miss some good house parties here and connecting with new like minded peeps \ud83d\ude07",
+              "Make something that makes politicians accountable, tracks how long roads have been broken/under construction, how long the traffic light in mukhani ha..."
+            ],
+            "top_comments": [
+              {
+                "author": "Dry-Revolution2156",
+                "date": "2026-12-05",
+                "excerpt": "to find a date",
+                "score": 5,
+                "url": "https://reddit.com/r/Haldwani/comments/1ydayx5/comment/19tno8ng3gf43/"
+              },
+              {
+                "author": "lazylaunda",
+                "date": "2026-12-05",
+                "excerpt": "My problem is there is no place to find problems of other people.\n\n Yes. A website to list the problems of people in Haldwani.\n\n Finding problems of people in Haldwani.\n\n Yes. An app for listing the problems of people in Haldwani.",
+                "score": 2,
+                "url": "https://reddit.com/r/Haldwani/comments/1ydayx5/comment/19tnhvbk1y934/"
+              },
+              {
+                "author": "Little-Pangolin3114",
+                "date": "2026-12-05",
+                "excerpt": "The biggest problem is to find whats the most practical problem xd.",
+                "score": 2,
+                "url": "https://reddit.com/r/Haldwani/comments/1ydayx5/comment/19tnhlek7md8j/"
+              },
+              {
+                "author": "AvailableNectarine73",
+                "date": "2026-12-05",
+                "excerpt": "Haldwani's Traffic",
+                "score": 2,
+                "url": "https://reddit.com/r/Haldwani/comments/1ydayx5/comment/19tok8locjpfk/"
+              },
+              {
+                "author": "mandy_26_",
+                "date": "2026-12-06",
+                "excerpt": "Community groups , something like Playace but haldwani version , I miss some good house parties here and connecting with new like minded peeps \ud83d\ude07",
+                "score": 1,
+                "url": "https://reddit.com/r/Haldwani/comments/1ydayx5/comment/19tq16ucumxz4/"
+              },
+              {
+                "author": "look_like_deez",
+                "date": "2026-12-11",
+                "excerpt": "Make something that makes politicians accountable, tracks how long roads have been broken/under construction, how long the traffic light in mukhani has not been working(forever) etc. Not sure if this will help to fix things, but at least there'll be a tracker. Let me know if I can help.",
+                "score": 1,
+                "url": "https://reddit.com/r/Haldwani/comments/1ydayx5/comment/19tyqmk7i3szo/"
+              }
+            ]
+          },
+          "published_at": "2026-12-05",
+          "relevance_hint": 0.63,
+          "snippet": "to find a date My problem is there is no place to find problems of other people.\n\n Yes. A website to list the problems of people in Haldwani.\n\n Finding problems of people in Haldwani.\n\n Yes. An app for listing the problems of people in Haldwani. The biggest problem is to find whats the most practical problem xd.",
+          "source": "reddit",
+          "source_quality": 0.6,
+          "title": "Haldwani people, what everyday problems do you wish someone would solve with an app or website?",
+          "url": "https://www.reddit.com/r/Haldwani/comments/1ydayx5/haldwani_people_what_everyday_problems_do_you/",
+          "why_relevant": "Reddit global search"
+        }
+      ],
+      "source_quality": 0.6,
+      "sources": [
+        "reddit"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "Haldwani people, what everyday problems do you wish someone would solve with an app or website?",
+      "url": "https://www.reddit.com/r/Haldwani/comments/1ydayx5/haldwani_people_what_everyday_problems_do_you/"
+    }
+  ],
+  "topic": "\"I wish there was an app for\"",
+  "warnings": [
+    "Evidence is thin for this topic."
+  ]
+}
