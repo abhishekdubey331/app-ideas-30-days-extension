@@ -1,0 +1,382 @@
+{
+  "artifacts": {
+    "grounding": [],
+    "plan_source": "deterministic",
+    "pre_research_flags_present": false,
+    "resolved": {
+      "context": "",
+      "entity": "truckers \"is there an app that\" paid",
+      "github_repos": [],
+      "github_user": "",
+      "subreddits": [],
+      "x_handle": ""
+    }
+  },
+  "clusters": [
+    {
+      "candidate_ids": [
+        "https://reddit.com/r/truckers/comments/1yo19cq/starting_with_werner_at_41_cents_per_mile_then"
+      ],
+      "cluster_id": "cluster-1",
+      "representative_ids": [
+        "https://reddit.com/r/truckers/comments/1yo19cq/starting_with_werner_at_41_cents_per_mile_then"
+      ],
+      "score": 0.0,
+      "sources": [
+        "reddit"
+      ],
+      "title": "Starting with Werner at .41 cents per mile then will switch to .61 cents per mile after 3 months \u2014 decent pay for first year?"
+    },
+    {
+      "candidate_ids": [
+        "https://reddit.com/r/truckers/comments/1yb19pg/trucker_christmas_present"
+      ],
+      "cluster_id": "cluster-2",
+      "representative_ids": [
+        "https://reddit.com/r/truckers/comments/1yb19pg/trucker_christmas_present"
+      ],
+      "score": 0.0,
+      "sources": [
+        "reddit"
+      ],
+      "title": "Trucker Christmas present?"
+    },
+    {
+      "candidate_ids": [
+        "https://reddit.com/r/truckers/comments/1yuwwwf/weather_app_i_made_for_truckers"
+      ],
+      "cluster_id": "cluster-3",
+      "representative_ids": [
+        "https://reddit.com/r/truckers/comments/1yuwwwf/weather_app_i_made_for_truckers"
+      ],
+      "score": 0.0,
+      "sources": [
+        "reddit"
+      ],
+      "title": "Weather app i made for truckers"
+    }
+  ],
+  "errors_by_source": {},
+  "generated_at": "2026-12-28T18:43:14.762973+00:00",
+  "items_by_source": {
+    "hackernews": [],
+    "reddit": [
+      {
+        "body": "Weather app i made for truckers\nNone",
+        "container": "Truckers",
+        "date_confidence": "high",
+        "engagement": {
+          "num_comments": 14,
+          "score": 0
+        },
+        "engagement_score": 4,
+        "freshness": 97,
+        "item_id": "R54",
+        "local_rank_score": 0.357,
+        "local_relevance": 0.17,
+        "metadata": {
+          "comment_insights": [],
+          "top_comments": []
+        },
+        "published_at": "2026-12-27",
+        "relevance_hint": 0.44,
+        "snippet": "None",
+        "source": "reddit",
+        "source_quality": 0.6,
+        "title": "Weather app i made for truckers",
+        "url": "https://www.reddit.com/r/Truckers/comments/1yuwwwf/weather_app_i_made_for_truckers/",
+        "why_relevant": "Reddit r/Truckers search"
+      },
+      {
+        "body": "Starting with Werner at .41 cents per mile then will switch to .61 cents per mile after 3 months \u2014 decent pay for first year?\nI\u2019m in CDL school right now and should be done by mid-late january. I paid most of my schooling out of pocket, then werner covered the rest ($1,970) with a grant\n\nThe contract regarding the grant with werner says to show up for orientation, then 30 says after that. Its not a 12-15 month contract like others.\n\nIs this pay that im getting for my first year too low? Luckily .41 cents per mile is only the first 3 months",
+        "container": "Truckers",
+        "date_confidence": "high",
+        "engagement": {
+          "num_comments": 25,
+          "score": 10
+        },
+        "engagement_score": 22,
+        "freshness": 79,
+        "item_id": "R41",
+        "local_rank_score": 0.3365,
+        "local_relevance": 0.18,
+        "metadata": {
+          "comment_insights": [],
+          "top_comments": []
+        },
+        "published_at": "2026-12-18",
+        "relevance_hint": 0.04,
+        "snippet": "I\u2019m in CDL school right now and should be done by mid-late january. I paid most of my schooling out of pocket, then werner covered the rest ($1,970) with a grant\n\nThe contract regarding the grant with werner says to show up for orientation, then 30 says after that. Its not a 12-15 month contract like others.\n\nIs this pay that im getting for my first year too low? Luckily .41 cents per mile is only",
+        "source": "reddit",
+        "source_quality": 0.6,
+        "title": "Starting with Werner at .41 cents per mile then will switch to .61 cents per mile after 3 months \u2014 decent pay for first year?",
+        "url": "https://www.reddit.com/r/Truckers/comments/1yo19cq/starting_with_werner_at_41_cents_per_mile_then/",
+        "why_relevant": "Reddit global search"
+      },
+      {
+        "body": "Trucker Christmas present?\nMy father-in-law is an OTR trucker. He\u2019s pretty much gone for 12 days and comes home for the weekend. Usually every year for Christmas we do something like cigars or bourbon for Christmas presents, but I haven\u2019t seen him much this year because of our work schedules. I wanted to do something nice for him, especially since this is the first year that he\u2019s been my father-in-law. I don\u2019t know anything about trucking, but I\u2019m wondering if there\u2019s something I could get him that would make his life eas",
+        "container": "Truckers",
+        "date_confidence": "high",
+        "engagement": {
+          "num_comments": 13,
+          "score": 11
+        },
+        "engagement_score": 20,
+        "freshness": 47,
+        "item_id": "R45",
+        "local_rank_score": 0.2545,
+        "local_relevance": 0.18,
+        "metadata": {
+          "comment_insights": [],
+          "top_comments": []
+        },
+        "published_at": "2026-12-02",
+        "relevance_hint": 0.04,
+        "snippet": "My father-in-law is an OTR trucker. He\u2019s pretty much gone for 12 days and comes home for the weekend. Usually every year for Christmas we do something like cigars or bourbon for Christmas presents, but I haven\u2019t seen him much this year because of our work schedules. I wanted to do something nice for him, especially since this is the first year that he\u2019s been my father-in-law. I don\u2019t know anything",
+        "source": "reddit",
+        "source_quality": 0.6,
+        "title": "Trucker Christmas present?",
+        "url": "https://www.reddit.com/r/Truckers/comments/1yb19pg/trucker_christmas_present/",
+        "why_relevant": "Reddit global search"
+      }
+    ]
+  },
+  "provider_runtime": {
+    "planner_model": "google/gemini-flash-2.0",
+    "reasoning_provider": "openrouter",
+    "rerank_model": "google/gemini-flash-2.0",
+    "x_search_backend": "bird"
+  },
+  "query_plan": {
+    "cluster_mode": "none",
+    "freshness_mode": "evergreen_ok",
+    "intent": "concept",
+    "notes": [
+      "fallback-plan (LLM error: HTTPError)"
+    ],
+    "raw_topic": "truckers \"is there an app that\" paid",
+    "source_weights": {
+      "hackernews": 0.5,
+      "reddit": 0.5
+    },
+    "subqueries": [
+      {
+        "label": "primary",
+        "ranking_query": "What recent evidence from the last 30 days is most relevant to truckers \"is there an app that\" paid, especially about truckers \"is there app that\" paid?",
+        "search_query": "truckers \"is there app that\" paid",
+        "sources": [
+          "reddit",
+          "hackernews"
+        ],
+        "weight": 1.0
+      }
+    ]
+  },
+  "range_from": "2026-11-28",
+  "range_to": "2026-12-28",
+  "ranked_candidates": [
+    {
+      "candidate_id": "https://reddit.com/r/truckers/comments/1yo19cq/starting_with_werner_at_41_cents_per_mile_then",
+      "cluster_id": "cluster-1",
+      "engagement": 22,
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 79,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 40,
+      "item_id": "R41",
+      "local_relevance": 0.18,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "R41",
+            "native_rank": 2,
+            "source": "reddit",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:reddit": 2
+      },
+      "rerank_score": 9.399999999999999,
+      "rrf_score": 0.008064516129032258,
+      "snippet": "I\u2019m in CDL school right now and should be done by mid-late january. I paid most of my schooling out of pocket, then werner covered the rest ($1,970) with a grant\n\nThe contract regarding the grant with werner says to show up for orientation, then 30 says after that. Its not a 12-15 month contract like others.\n\nIs this pay that im getting for my first year too low? Luckily .41 cents per mile is only",
+      "source": "reddit",
+      "source_items": [
+        {
+          "body": "Starting with Werner at .41 cents per mile then will switch to .61 cents per mile after 3 months \u2014 decent pay for first year?\nI\u2019m in CDL school right now and should be done by mid-late january. I paid most of my schooling out of pocket, then werner covered the rest ($1,970) with a grant\n\nThe contract regarding the grant with werner says to show up for orientation, then 30 says after that. Its not a 12-15 month contract like others.\n\nIs this pay that im getting for my first year too low? Luckily .41 cents per mile is only the first 3 months",
+          "container": "Truckers",
+          "date_confidence": "high",
+          "engagement": {
+            "num_comments": 25,
+            "score": 10
+          },
+          "engagement_score": 22,
+          "freshness": 79,
+          "item_id": "R41",
+          "local_rank_score": 0.3365,
+          "local_relevance": 0.18,
+          "metadata": {
+            "comment_insights": [],
+            "top_comments": []
+          },
+          "published_at": "2026-12-18",
+          "relevance_hint": 0.04,
+          "snippet": "I\u2019m in CDL school right now and should be done by mid-late january. I paid most of my schooling out of pocket, then werner covered the rest ($1,970) with a grant\n\nThe contract regarding the grant with werner says to show up for orientation, then 30 says after that. Its not a 12-15 month contract like others.\n\nIs this pay that im getting for my first year too low? Luckily .41 cents per mile is only",
+          "source": "reddit",
+          "source_quality": 0.6,
+          "title": "Starting with Werner at .41 cents per mile then will switch to .61 cents per mile after 3 months \u2014 decent pay for first year?",
+          "url": "https://www.reddit.com/r/Truckers/comments/1yo19cq/starting_with_werner_at_41_cents_per_mile_then/",
+          "why_relevant": "Reddit global search"
+        }
+      ],
+      "source_quality": 0.6,
+      "sources": [
+        "reddit"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "Starting with Werner at .41 cents per mile then will switch to .61 cents per mile after 3 months \u2014 decent pay for first year?",
+      "url": "https://www.reddit.com/r/Truckers/comments/1yo19cq/starting_with_werner_at_41_cents_per_mile_then/"
+    },
+    {
+      "candidate_id": "https://reddit.com/r/truckers/comments/1yb19pg/trucker_christmas_present",
+      "cluster_id": "cluster-2",
+      "engagement": 20,
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 47,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 40.0,
+      "item_id": "R45",
+      "local_relevance": 0.18,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "R45",
+            "native_rank": 3,
+            "source": "reddit",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:reddit": 3
+      },
+      "rerank_score": 3.0,
+      "rrf_score": 0.007936507936507936,
+      "snippet": "My father-in-law is an OTR trucker. He\u2019s pretty much gone for 12 days and comes home for the weekend. Usually every year for Christmas we do something like cigars or bourbon for Christmas presents, but I haven\u2019t seen him much this year because of our work schedules. I wanted to do something nice for him, especially since this is the first year that he\u2019s been my father-in-law. I don\u2019t know anything",
+      "source": "reddit",
+      "source_items": [
+        {
+          "body": "Trucker Christmas present?\nMy father-in-law is an OTR trucker. He\u2019s pretty much gone for 12 days and comes home for the weekend. Usually every year for Christmas we do something like cigars or bourbon for Christmas presents, but I haven\u2019t seen him much this year because of our work schedules. I wanted to do something nice for him, especially since this is the first year that he\u2019s been my father-in-law. I don\u2019t know anything about trucking, but I\u2019m wondering if there\u2019s something I could get him that would make his life eas",
+          "container": "Truckers",
+          "date_confidence": "high",
+          "engagement": {
+            "num_comments": 13,
+            "score": 11
+          },
+          "engagement_score": 20,
+          "freshness": 47,
+          "item_id": "R45",
+          "local_rank_score": 0.2545,
+          "local_relevance": 0.18,
+          "metadata": {
+            "comment_insights": [],
+            "top_comments": []
+          },
+          "published_at": "2026-12-02",
+          "relevance_hint": 0.04,
+          "snippet": "My father-in-law is an OTR trucker. He\u2019s pretty much gone for 12 days and comes home for the weekend. Usually every year for Christmas we do something like cigars or bourbon for Christmas presents, but I haven\u2019t seen him much this year because of our work schedules. I wanted to do something nice for him, especially since this is the first year that he\u2019s been my father-in-law. I don\u2019t know anything",
+          "source": "reddit",
+          "source_quality": 0.6,
+          "title": "Trucker Christmas present?",
+          "url": "https://www.reddit.com/r/Truckers/comments/1yb19pg/trucker_christmas_present/",
+          "why_relevant": "Reddit global search"
+        }
+      ],
+      "source_quality": 0.6,
+      "sources": [
+        "reddit"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "Trucker Christmas present?",
+      "url": "https://www.reddit.com/r/Truckers/comments/1yb19pg/trucker_christmas_present/"
+    },
+    {
+      "candidate_id": "https://reddit.com/r/truckers/comments/1yuwwwf/weather_app_i_made_for_truckers",
+      "cluster_id": "cluster-3",
+      "engagement": 4,
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 97,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 32.599999999999994,
+      "item_id": "R54",
+      "local_relevance": 0.17,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "R54",
+            "native_rank": 1,
+            "source": "reddit",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:reddit": 1
+      },
+      "rerank_score": 12.299999999999997,
+      "rrf_score": 0.00819672131147541,
+      "snippet": "None",
+      "source": "reddit",
+      "source_items": [
+        {
+          "body": "Weather app i made for truckers\nNone",
+          "container": "Truckers",
+          "date_confidence": "high",
+          "engagement": {
+            "num_comments": 14,
+            "score": 0
+          },
+          "engagement_score": 4,
+          "freshness": 97,
+          "item_id": "R54",
+          "local_rank_score": 0.357,
+          "local_relevance": 0.17,
+          "metadata": {
+            "comment_insights": [],
+            "top_comments": []
+          },
+          "published_at": "2026-12-27",
+          "relevance_hint": 0.44,
+          "snippet": "None",
+          "source": "reddit",
+          "source_quality": 0.6,
+          "title": "Weather app i made for truckers",
+          "url": "https://www.reddit.com/r/Truckers/comments/1yuwwwf/weather_app_i_made_for_truckers/",
+          "why_relevant": "Reddit r/Truckers search"
+        }
+      ],
+      "source_quality": 0.6,
+      "sources": [
+        "reddit"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "Weather app i made for truckers",
+      "url": "https://www.reddit.com/r/Truckers/comments/1yuwwwf/weather_app_i_made_for_truckers/"
+    }
+  ],
+  "topic": "truckers \"is there an app that\" paid",
+  "warnings": [
+    "Evidence is thin for this topic.",
+    "Top evidence is highly concentrated in one source."
+  ]
+}
