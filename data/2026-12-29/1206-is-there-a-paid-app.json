@@ -1,0 +1,185 @@
+{
+  "artifacts": {
+    "grounding": [],
+    "plan_source": "deterministic",
+    "pre_research_flags_present": false,
+    "resolved": {
+      "context": "",
+      "entity": "\"is there a paid app\"",
+      "github_repos": [],
+      "github_user": "",
+      "subreddits": [],
+      "x_handle": ""
+    }
+  },
+  "clusters": [
+    {
+      "candidate_ids": [
+        "https://tiktok.com/@swerikcodes/video/7722608783083457812"
+      ],
+      "cluster_id": "cluster-1",
+      "representative_ids": [
+        "https://tiktok.com/@swerikcodes/video/7722608783083457812"
+      ],
+      "score": 0.0,
+      "sources": [
+        "tiktok"
+      ],
+      "title": "I made $60,000 building and selling my own app. \u2800 If I had to start from scratch in 2027, here\u2019s what I\u2019d do. \u2800 1. Find a problem people alr"
+    }
+  ],
+  "errors_by_source": {},
+  "generated_at": "2026-12-29T12:06:19.026949+00:00",
+  "items_by_source": {
+    "instagram": [],
+    "tiktok": [
+      {
+        "author": "swerikcodes",
+        "body": "I made $60,000 building and selling my own app. \u2800 If I had to start from scratch in 2027, here\u2019s what I\u2019d do. \u2800 1. Find a problem people already pay to solve I\u2019d use Sensor Tower or TrustMRR to find apps making money, then read their one-star reviews to see what I could do better. \u2800 2. Pick a platform I\u2019d use Next.js for a web app or React Native and Expo Go to build for both iOS and Android. \u2800 3. Build the first version I\u2019d code with Claude Code or Codex, use Supabase for the database, Clerk for sign-in, Stripe or RevenueCat for payments and Vercel for web hosting. \u2800 4. Launch early I\u2019d put the app in someone\u2019s hands and watch where they get stuck. That\u2019s what I\u2019d fix first. \u2800 5. Get it in front of people I grew my app organically on TikTok and Instagram. I\u2019d start by showing the app solving one problem, make more videos around what works and run the best ones as ads. \u2800 Save this and follow for more. \u2800 #appdevelopment #coding #claudecode #vibecoding #softwareengineering\nI made $60,000 building and selling my own app last year. And this is everything I would do if I just start over from scratch again in 2027. First, stop obsessing over an idea. McDonald's did not need to disappear for Burger King to succeed. And the same thing is true for apps. Go to Sensor Tower or Trust m R R. Find apps that are already printing money and find ways you could tweak them or adjust them slightly in your own way. Next, decide whether you're gonna build a mobile app or a web app. For web, use Nextjs and for mobile, use React Native and Expo go so you can build for both iOS and Android at the same time. Then for actually building it, familiarize yourself with Clock Code or Codex. Use Super Base for your database clerk for your authentication, stripe a revenue cap for payments and Versailles for web hosting. Now I cannot stress this enough. Release your app as early as possible. The earlier you get it in users hands and get feedback, the better. Finally, the single most important part of building an app in 2027 is distribution. I grew my app organically through TikTok and Instagram. And you could also hire UGC creators through platforms like tribe or side shift, paying them around $20 per video. Once you find a strategy that works, rinse and repeat and run your best videos as paid ads. Save this video and follow for more.",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 60,
+          "likes": 4859,
+          "shares": 545,
+          "views": 50339
+        },
+        "engagement_score": 67,
+        "freshness": 88,
+        "item_id": "TK3",
+        "local_rank_score": 0.46900000000000003,
+        "local_relevance": 0.28,
+        "metadata": {
+          "hashtags": [
+            "appdevelopment",
+            "coding",
+            "claudecode",
+            "vibecoding",
+            "softwareengineering"
+          ],
+          "top_comments": []
+        },
+        "published_at": "2026-12-23",
+        "relevance_hint": 0.11,
+        "snippet": "I made $60,000 building and selling my own app last year. And this is everything I would do if I just start over from scratch again in 2027. First, stop obsessing over an idea. McDonald's did not need to disappear for Burger King to succeed. And the same thing is true for apps. Go to Sensor Tower or Trust m R R. Find apps that are already printing money and find ways you could tweak them or adjust them slightly in your own way. Next, decide whether you're gonna build a mobile app or a web app. For web, use Nextjs and for mobile, use React Native and Expo go so you can build for both iOS and Android at...",
+        "source": "tiktok",
+        "source_quality": 0.58,
+        "title": "I made $60,000 building and selling my own app. \u2800 If I had to start from scratch in 2027, here\u2019s what I\u2019d do. \u2800 1. Find a problem people alr",
+        "url": "https://www.tiktok.com/@swerikcodes/video/7722608783083457812",
+        "why_relevant": "TikTok: I made $60,000 building and selling my own app. \u2800 If I had t"
+      }
+    ]
+  },
+  "provider_runtime": {
+    "planner_model": "google/gemini-flash-2.0",
+    "reasoning_provider": "openrouter",
+    "rerank_model": "google/gemini-flash-2.0",
+    "x_search_backend": "bird"
+  },
+  "query_plan": {
+    "cluster_mode": "none",
+    "freshness_mode": "evergreen_ok",
+    "intent": "concept",
+    "notes": [
+      "fallback-plan (LLM error: HTTPError)"
+    ],
+    "raw_topic": "\"is there a paid app\"",
+    "source_weights": {
+      "instagram": 0.5,
+      "tiktok": 0.5
+    },
+    "subqueries": [
+      {
+        "label": "primary",
+        "ranking_query": "What recent evidence from the last 30 days is most relevant to \"is there a paid app\", especially about \"is there paid app\"?",
+        "search_query": "\"is there paid app\"",
+        "sources": [
+          "tiktok",
+          "instagram"
+        ],
+        "weight": 1.0
+      }
+    ]
+  },
+  "range_from": "2026-11-29",
+  "range_to": "2026-12-29",
+  "ranked_candidates": [
+    {
+      "candidate_id": "https://tiktok.com/@swerikcodes/video/7722608783083457812",
+      "cluster_id": "cluster-1",
+      "engagement": 67,
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 88,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 40,
+      "item_id": "TK3",
+      "local_relevance": 0.28,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "TK3",
+            "native_rank": 1,
+            "source": "tiktok",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:tiktok": 1
+      },
+      "rerank_score": 18.0,
+      "rrf_score": 0.00819672131147541,
+      "snippet": "I made $60,000 building and selling my own app last year. And this is everything I would do if I just start over from scratch again in 2027. First, stop obsessing over an idea. McDonald's did not need to disappear for Burger King to succeed. And the same thing is true for apps. Go to Sensor Tower or Trust m R R. Find apps that are already printing money and find ways you could tweak them or adjust them slightly in your own way. Next, decide whether you're gonna build a mobile app or a web app. For web, use Nextjs and for mobile, use React Native and Expo go so you can build for both iOS and Android at...",
+      "source": "tiktok",
+      "source_items": [
+        {
+          "author": "swerikcodes",
+          "body": "I made $60,000 building and selling my own app. \u2800 If I had to start from scratch in 2027, here\u2019s what I\u2019d do. \u2800 1. Find a problem people already pay to solve I\u2019d use Sensor Tower or TrustMRR to find apps making money, then read their one-star reviews to see what I could do better. \u2800 2. Pick a platform I\u2019d use Next.js for a web app or React Native and Expo Go to build for both iOS and Android. \u2800 3. Build the first version I\u2019d code with Claude Code or Codex, use Supabase for the database, Clerk for sign-in, Stripe or RevenueCat for payments and Vercel for web hosting. \u2800 4. Launch early I\u2019d put the app in someone\u2019s hands and watch where they get stuck. That\u2019s what I\u2019d fix first. \u2800 5. Get it in front of people I grew my app organically on TikTok and Instagram. I\u2019d start by showing the app solving one problem, make more videos around what works and run the best ones as ads. \u2800 Save this and follow for more. \u2800 #appdevelopment #coding #claudecode #vibecoding #softwareengineering\nI made $60,000 building and selling my own app last year. And this is everything I would do if I just start over from scratch again in 2027. First, stop obsessing over an idea. McDonald's did not need to disappear for Burger King to succeed. And the same thing is true for apps. Go to Sensor Tower or Trust m R R. Find apps that are already printing money and find ways you could tweak them or adjust them slightly in your own way. Next, decide whether you're gonna build a mobile app or a web app. For web, use Nextjs and for mobile, use React Native and Expo go so you can build for both iOS and Android at the same time. Then for actually building it, familiarize yourself with Clock Code or Codex. Use Super Base for your database clerk for your authentication, stripe a revenue cap for payments and Versailles for web hosting. Now I cannot stress this enough. Release your app as early as possible. The earlier you get it in users hands and get feedback, the better. Finally, the single most important part of building an app in 2027 is distribution. I grew my app organically through TikTok and Instagram. And you could also hire UGC creators through platforms like tribe or side shift, paying them around $20 per video. Once you find a strategy that works, rinse and repeat and run your best videos as paid ads. Save this video and follow for more.",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 60,
+            "likes": 4859,
+            "shares": 545,
+            "views": 50339
+          },
+          "engagement_score": 67,
+          "freshness": 88,
+          "item_id": "TK3",
+          "local_rank_score": 0.46900000000000003,
+          "local_relevance": 0.28,
+          "metadata": {
+            "hashtags": [
+              "appdevelopment",
+              "coding",
+              "claudecode",
+              "vibecoding",
+              "softwareengineering"
+            ],
+            "top_comments": []
+          },
+          "published_at": "2026-12-23",
+          "relevance_hint": 0.11,
+          "snippet": "I made $60,000 building and selling my own app last year. And this is everything I would do if I just start over from scratch again in 2027. First, stop obsessing over an idea. McDonald's did not need to disappear for Burger King to succeed. And the same thing is true for apps. Go to Sensor Tower or Trust m R R. Find apps that are already printing money and find ways you could tweak them or adjust them slightly in your own way. Next, decide whether you're gonna build a mobile app or a web app. For web, use Nextjs and for mobile, use React Native and Expo go so you can build for both iOS and Android at...",
+          "source": "tiktok",
+          "source_quality": 0.58,
+          "title": "I made $60,000 building and selling my own app. \u2800 If I had to start from scratch in 2027, here\u2019s what I\u2019d do. \u2800 1. Find a problem people alr",
+          "url": "https://www.tiktok.com/@swerikcodes/video/7722608783083457812",
+          "why_relevant": "TikTok: I made $60,000 building and selling my own app. \u2800 If I had t"
+        }
+      ],
+      "source_quality": 0.58,
+      "sources": [
+        "tiktok"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "I made $60,000 building and selling my own app. \u2800 If I had to start from scratch in 2027, here\u2019s what I\u2019d do. \u2800 1. Find a problem people alr",
+      "url": "https://www.tiktok.com/@swerikcodes/video/7722608783083457812"
+    }
+  ],
+  "topic": "\"is there a paid app\"",
+  "warnings": [
+    "Evidence is thin for this topic."
+  ]
+}

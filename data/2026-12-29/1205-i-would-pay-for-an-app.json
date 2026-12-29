@@ -1,0 +1,185 @@
+{
+  "artifacts": {
+    "grounding": [],
+    "plan_source": "deterministic",
+    "pre_research_flags_present": false,
+    "resolved": {
+      "context": "",
+      "entity": "\"I would pay for an app\"",
+      "github_repos": [],
+      "github_user": "",
+      "subreddits": [],
+      "x_handle": ""
+    }
+  },
+  "clusters": [
+    {
+      "candidate_ids": [
+        "https://tiktok.com/@brandonbaobao/video/7715166789755243789"
+      ],
+      "cluster_id": "cluster-1",
+      "representative_ids": [
+        "https://tiktok.com/@brandonbaobao/video/7715166789755243789"
+      ],
+      "score": 0.0,
+      "sources": [
+        "tiktok"
+      ],
+      "title": "my friends told me they wouldn't pay for my app day 8 of building my app to $10,000 MRR - i dropped out of ucla to build this and called my"
+    }
+  ],
+  "errors_by_source": {},
+  "generated_at": "2026-12-29T12:05:39.022551+00:00",
+  "items_by_source": {
+    "instagram": [],
+    "tiktok": [
+      {
+        "author": "brandonbaobao",
+        "body": "my friends told me they wouldn't pay for my app day 8 of building my app to $10,000 MRR - i dropped out of ucla to build this and called my friends to see if they'd pay $10 a month for it. every single one said no, so i asked what would actually make it worth the money and rebuilt the app from their notes. only problem is i still can't dunk, so let's see what comes first: my first dunk or my first paying customer #buildinpublic #startup #founder #dropout #friends",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 5,
+          "likes": 43,
+          "shares": 6,
+          "views": 2604
+        },
+        "engagement_score": 44,
+        "freshness": 47,
+        "item_id": "TK6",
+        "local_rank_score": 0.2915,
+        "local_relevance": 0.2,
+        "metadata": {
+          "hashtags": [
+            "buildinpublic",
+            "startup",
+            "founder",
+            "dropout",
+            "friends"
+          ],
+          "top_comments": []
+        },
+        "published_at": "2026-12-03",
+        "relevance_hint": 0.4,
+        "snippet": "my friends told me they wouldn't pay for my app day 8 of building my app to $10,000 MRR - i dropped out of ucla to build this and called my friends to see if they'd pay $10 a month for it. every single one said no, so i asked what would actually make it worth the money and rebuilt the app from their notes. only problem is i still can't dunk, so let's see what comes first: my first dunk or my first paying customer #buildinpublic #startup #founder #dropout #friends",
+        "source": "tiktok",
+        "source_quality": 0.58,
+        "title": "my friends told me they wouldn't pay for my app day 8 of building my app to $10,000 MRR - i dropped out of ucla to build this and called my",
+        "url": "https://www.tiktok.com/@brandonbaobao/video/7715166789755243789",
+        "why_relevant": "TikTok: my friends told me they wouldn't pay for my app day 8 of bui"
+      }
+    ]
+  },
+  "provider_runtime": {
+    "planner_model": "google/gemini-flash-2.0",
+    "reasoning_provider": "openrouter",
+    "rerank_model": "google/gemini-flash-2.0",
+    "x_search_backend": "bird"
+  },
+  "query_plan": {
+    "cluster_mode": "none",
+    "freshness_mode": "evergreen_ok",
+    "intent": "concept",
+    "notes": [
+      "fallback-plan (LLM error: HTTPError)"
+    ],
+    "raw_topic": "\"I would pay for an app\"",
+    "source_weights": {
+      "instagram": 0.5,
+      "tiktok": 0.5
+    },
+    "subqueries": [
+      {
+        "label": "primary",
+        "ranking_query": "What recent evidence from the last 30 days is most relevant to \"I would pay for an app\", especially about \"i pay app\"?",
+        "search_query": "\"i pay app\"",
+        "sources": [
+          "tiktok",
+          "instagram"
+        ],
+        "weight": 1.0
+      }
+    ]
+  },
+  "range_from": "2026-11-29",
+  "range_to": "2026-12-29",
+  "ranked_candidates": [
+    {
+      "candidate_id": "https://tiktok.com/@brandonbaobao/video/7715166789755243789",
+      "cluster_id": "cluster-1",
+      "engagement": 44,
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 47,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 40,
+      "item_id": "TK6",
+      "local_relevance": 0.2,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "TK6",
+            "native_rank": 1,
+            "source": "tiktok",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:tiktok": 1
+      },
+      "rerank_score": 4.199999999999999,
+      "rrf_score": 0.00819672131147541,
+      "snippet": "my friends told me they wouldn't pay for my app day 8 of building my app to $10,000 MRR - i dropped out of ucla to build this and called my friends to see if they'd pay $10 a month for it. every single one said no, so i asked what would actually make it worth the money and rebuilt the app from their notes. only problem is i still can't dunk, so let's see what comes first: my first dunk or my first paying customer #buildinpublic #startup #founder #dropout #friends",
+      "source": "tiktok",
+      "source_items": [
+        {
+          "author": "brandonbaobao",
+          "body": "my friends told me they wouldn't pay for my app day 8 of building my app to $10,000 MRR - i dropped out of ucla to build this and called my friends to see if they'd pay $10 a month for it. every single one said no, so i asked what would actually make it worth the money and rebuilt the app from their notes. only problem is i still can't dunk, so let's see what comes first: my first dunk or my first paying customer #buildinpublic #startup #founder #dropout #friends",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 5,
+            "likes": 43,
+            "shares": 6,
+            "views": 2604
+          },
+          "engagement_score": 44,
+          "freshness": 47,
+          "item_id": "TK6",
+          "local_rank_score": 0.2915,
+          "local_relevance": 0.2,
+          "metadata": {
+            "hashtags": [
+              "buildinpublic",
+              "startup",
+              "founder",
+              "dropout",
+              "friends"
+            ],
+            "top_comments": []
+          },
+          "published_at": "2026-12-03",
+          "relevance_hint": 0.4,
+          "snippet": "my friends told me they wouldn't pay for my app day 8 of building my app to $10,000 MRR - i dropped out of ucla to build this and called my friends to see if they'd pay $10 a month for it. every single one said no, so i asked what would actually make it worth the money and rebuilt the app from their notes. only problem is i still can't dunk, so let's see what comes first: my first dunk or my first paying customer #buildinpublic #startup #founder #dropout #friends",
+          "source": "tiktok",
+          "source_quality": 0.58,
+          "title": "my friends told me they wouldn't pay for my app day 8 of building my app to $10,000 MRR - i dropped out of ucla to build this and called my",
+          "url": "https://www.tiktok.com/@brandonbaobao/video/7715166789755243789",
+          "why_relevant": "TikTok: my friends told me they wouldn't pay for my app day 8 of bui"
+        }
+      ],
+      "source_quality": 0.58,
+      "sources": [
+        "tiktok"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "my friends told me they wouldn't pay for my app day 8 of building my app to $10,000 MRR - i dropped out of ucla to build this and called my",
+      "url": "https://www.tiktok.com/@brandonbaobao/video/7715166789755243789"
+    }
+  ],
+  "topic": "\"I would pay for an app\"",
+  "warnings": [
+    "Evidence is thin for this topic."
+  ]
+}

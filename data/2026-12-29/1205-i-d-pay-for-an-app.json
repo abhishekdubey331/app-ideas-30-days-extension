@@ -1,0 +1,183 @@
+{
+  "artifacts": {
+    "grounding": [],
+    "plan_source": "deterministic",
+    "pre_research_flags_present": false,
+    "resolved": {
+      "context": "",
+      "entity": "\"I.d pay for an app\"",
+      "github_repos": [],
+      "github_user": "",
+      "subreddits": [],
+      "x_handle": ""
+    }
+  },
+  "clusters": [
+    {
+      "candidate_ids": [
+        "https://tiktok.com/@itsademidegrace/video/7718996922106645782"
+      ],
+      "cluster_id": "cluster-1",
+      "representative_ids": [
+        "https://tiktok.com/@itsademidegrace/video/7718996922106645782"
+      ],
+      "score": 0.0,
+      "sources": [
+        "tiktok"
+      ],
+      "title": "The CapCut Pro allegations in my comment section were getting out of hand \ud83d\ude02 But I hear you. Not everyone wants to pay for an editing app, es"
+    }
+  ],
+  "errors_by_source": {},
+  "generated_at": "2026-12-29T12:05:54.870768+00:00",
+  "items_by_source": {
+    "instagram": [],
+    "tiktok": [
+      {
+        "author": "itsademidegrace",
+        "body": "The CapCut Pro allegations in my comment section were getting out of hand \ud83d\ude02 But I hear you. Not everyone wants to pay for an editing app, especially when they're starting out #InstagramEdits #EditsTutorial #CreativeCaptions #VideoEditing UGC Creator\nso apparently I committed a crime by showing you guys how to edit your captions in CapCut so we're gonna try this again but this time using the edits app and yes it's free first import your video into edits and generate your auto caption now decide how you want the majority of your captions to look as this will be the main font throughout the video then select the single word animation and reduce the spacing to minus 10 now let's make this a little more interesting at the bottom go to edit then highlight and select all the words that you want to emphasize so then go to edit and split your captions before and after each highlighted word so that they sit on their own individual line now select your highlighted word drag it up onto a separate layer now that it's on its own layer I can change the font the colour and even the animation without affecting the rest of my captions repeat that process for all the other words you've highlighted and this is what your caption should look like let me know if you try it and I'll see you tomorrow for day 7",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 4,
+          "likes": 96,
+          "shares": 6,
+          "views": 851
+        },
+        "engagement_score": 20,
+        "freshness": 79,
+        "item_id": "TK5",
+        "local_rank_score": 0.36700000000000005,
+        "local_relevance": 0.23,
+        "metadata": {
+          "hashtags": [
+            "instagramedits",
+            "editstutorial",
+            "creativecaptions",
+            "videoediting"
+          ],
+          "top_comments": []
+        },
+        "published_at": "2026-12-19",
+        "relevance_hint": 0.49,
+        "snippet": "so apparently I committed a crime by showing you guys how to edit your captions in CapCut so we're gonna try this again but this time using the edits app and yes it's free first import your video into edits and generate your auto caption now decide how you want the majority of your captions to look as this will be the main font throughout the video then select the single word animation and reduce the spacing to minus 10 now let's make this a little more interesting at the bottom go to edit then highlight and select all the words that you want to emphasize so then go to edit and split your captions before and after each highlighted...",
+        "source": "tiktok",
+        "source_quality": 0.58,
+        "title": "The CapCut Pro allegations in my comment section were getting out of hand \ud83d\ude02 But I hear you. Not everyone wants to pay for an editing app, es",
+        "url": "https://www.tiktok.com/@itsademidegrace/video/7718996922106645782",
+        "why_relevant": "TikTok: The CapCut Pro allegations in my comment section were gettin"
+      }
+    ]
+  },
+  "provider_runtime": {
+    "planner_model": "google/gemini-flash-2.0",
+    "reasoning_provider": "openrouter",
+    "rerank_model": "google/gemini-flash-2.0",
+    "x_search_backend": "bird"
+  },
+  "query_plan": {
+    "cluster_mode": "none",
+    "freshness_mode": "evergreen_ok",
+    "intent": "concept",
+    "notes": [
+      "fallback-plan (LLM error: HTTPError)"
+    ],
+    "raw_topic": "\"I.d pay for an app\"",
+    "source_weights": {
+      "instagram": 0.5,
+      "tiktok": 0.5
+    },
+    "subqueries": [
+      {
+        "label": "primary",
+        "ranking_query": "What recent evidence from the last 30 days is most relevant to \"I.d pay for an app\", especially about \"i.d pay app\"?",
+        "search_query": "\"i.d pay app\"",
+        "sources": [
+          "tiktok",
+          "instagram"
+        ],
+        "weight": 1.0
+      }
+    ]
+  },
+  "range_from": "2026-11-29",
+  "range_to": "2026-12-29",
+  "ranked_candidates": [
+    {
+      "candidate_id": "https://tiktok.com/@itsademidegrace/video/7718996922106645782",
+      "cluster_id": "cluster-1",
+      "engagement": 20,
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 79,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 40.0,
+      "item_id": "TK5",
+      "local_relevance": 0.23,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "TK5",
+            "native_rank": 1,
+            "source": "tiktok",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:tiktok": 1
+      },
+      "rerank_score": 12.699999999999996,
+      "rrf_score": 0.00819672131147541,
+      "snippet": "so apparently I committed a crime by showing you guys how to edit your captions in CapCut so we're gonna try this again but this time using the edits app and yes it's free first import your video into edits and generate your auto caption now decide how you want the majority of your captions to look as this will be the main font throughout the video then select the single word animation and reduce the spacing to minus 10 now let's make this a little more interesting at the bottom go to edit then highlight and select all the words that you want to emphasize so then go to edit and split your captions before and after each highlighted...",
+      "source": "tiktok",
+      "source_items": [
+        {
+          "author": "itsademidegrace",
+          "body": "The CapCut Pro allegations in my comment section were getting out of hand \ud83d\ude02 But I hear you. Not everyone wants to pay for an editing app, especially when they're starting out #InstagramEdits #EditsTutorial #CreativeCaptions #VideoEditing UGC Creator\nso apparently I committed a crime by showing you guys how to edit your captions in CapCut so we're gonna try this again but this time using the edits app and yes it's free first import your video into edits and generate your auto caption now decide how you want the majority of your captions to look as this will be the main font throughout the video then select the single word animation and reduce the spacing to minus 10 now let's make this a little more interesting at the bottom go to edit then highlight and select all the words that you want to emphasize so then go to edit and split your captions before and after each highlighted word so that they sit on their own individual line now select your highlighted word drag it up onto a separate layer now that it's on its own layer I can change the font the colour and even the animation without affecting the rest of my captions repeat that process for all the other words you've highlighted and this is what your caption should look like let me know if you try it and I'll see you tomorrow for day 7",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 4,
+            "likes": 96,
+            "shares": 6,
+            "views": 851
+          },
+          "engagement_score": 20,
+          "freshness": 79,
+          "item_id": "TK5",
+          "local_rank_score": 0.36700000000000005,
+          "local_relevance": 0.23,
+          "metadata": {
+            "hashtags": [
+              "instagramedits",
+              "editstutorial",
+              "creativecaptions",
+              "videoediting"
+            ],
+            "top_comments": []
+          },
+          "published_at": "2026-12-19",
+          "relevance_hint": 0.49,
+          "snippet": "so apparently I committed a crime by showing you guys how to edit your captions in CapCut so we're gonna try this again but this time using the edits app and yes it's free first import your video into edits and generate your auto caption now decide how you want the majority of your captions to look as this will be the main font throughout the video then select the single word animation and reduce the spacing to minus 10 now let's make this a little more interesting at the bottom go to edit then highlight and select all the words that you want to emphasize so then go to edit and split your captions before and after each highlighted...",
+          "source": "tiktok",
+          "source_quality": 0.58,
+          "title": "The CapCut Pro allegations in my comment section were getting out of hand \ud83d\ude02 But I hear you. Not everyone wants to pay for an editing app, es",
+          "url": "https://www.tiktok.com/@itsademidegrace/video/7718996922106645782",
+          "why_relevant": "TikTok: The CapCut Pro allegations in my comment section were gettin"
+        }
+      ],
+      "source_quality": 0.58,
+      "sources": [
+        "tiktok"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "The CapCut Pro allegations in my comment section were getting out of hand \ud83d\ude02 But I hear you. Not everyone wants to pay for an editing app, es",
+      "url": "https://www.tiktok.com/@itsademidegrace/video/7718996922106645782"
+    }
+  ],
+  "topic": "\"I.d pay for an app\"",
+  "warnings": [
+    "Evidence is thin for this topic."
+  ]
+}
