@@ -1,0 +1,311 @@
+{
+  "artifacts": {
+    "grounding": [],
+    "plan_source": "deterministic",
+    "pre_research_flags_present": false,
+    "resolved": {
+      "context": "",
+      "entity": "\"is there an app that\" \"pay\"",
+      "github_repos": [],
+      "github_user": "",
+      "subreddits": [],
+      "x_handle": ""
+    }
+  },
+  "clusters": [
+    {
+      "candidate_ids": [
+        "https://reddit.com/r/just_apps/comments/1ybrj6j/i_can_never_remember_which_service_has_the_show"
+      ],
+      "cluster_id": "cluster-1",
+      "representative_ids": [
+        "https://reddit.com/r/just_apps/comments/1ybrj6j/i_can_never_remember_which_service_has_the_show"
+      ],
+      "score": 0.0,
+      "sources": [
+        "reddit"
+      ],
+      "title": "I can never remember which service has the show I\u2019m watching. What\u2019s the best tv tracking app for this?"
+    },
+    {
+      "candidate_ids": [
+        "https://reddit.com/r/interiordesignadvice/comments/1yfi5wa/best_app_or_any_other_suggestions"
+      ],
+      "cluster_id": "cluster-2",
+      "representative_ids": [
+        "https://reddit.com/r/interiordesignadvice/comments/1yfi5wa/best_app_or_any_other_suggestions"
+      ],
+      "score": 0.0,
+      "sources": [
+        "reddit"
+      ],
+      "title": "Best App or any other suggestions"
+    }
+  ],
+  "errors_by_source": {},
+  "generated_at": "2026-12-31T05:29:55.427643+00:00",
+  "items_by_source": {
+    "hackernews": [],
+    "reddit": [
+      {
+        "body": "I can never remember which service has the show I\u2019m watching. What\u2019s the best tv tracking app for this?\nHey everyone. So I pay for way too many streaming services and I still end up Googling \"where can I watch [show]\" like every other day. It's embarrassing. Last week I was three episodes into something, closed the app, and then genuinely could not remember if it was Netflix or Paramount or what. Spent longer looking for it than actually watching.\n\nIs there an app that just tracks this? Not a watchlist where I manually add stuff, more something that knows what's on which service and ideally follow\nTry JustWatch. Set your country and search the show. It\u2019ll tell you where it\u2019s streaming now and whether it\u2019s included with a subscription or costs extra. All you need is the title.\n\n If you use Google TV, its Continue Watching row can take you back to your episode in supported apps.\n\n I built NextWatchTV to find new shows on the services you already have. You can look up where a specific show is You're basically looking for two things together: a universal search index that tracks catalog changes across services, and a watchlist tied to the services you actually pay for. JustWatch and Reelgood both handle that well, and Google TV's Continue Watching works nicely if you mostly watch on one d",
+        "container": "Just_Apps",
+        "date_confidence": "high",
+        "engagement": {
+          "num_comments": 3,
+          "score": 3
+        },
+        "engagement_score": 100,
+        "freshness": 43,
+        "item_id": "R1",
+        "local_rank_score": 0.38950000000000007,
+        "local_relevance": 0.28,
+        "metadata": {
+          "comment_insights": [
+            "Try JustWatch. Set your country and search the show.",
+            "You're basically looking for two things together: a universal search index that tracks catalog changes across services, and a watchlist tied to the se..."
+          ],
+          "top_comments": [
+            {
+              "author": "Burrlife55",
+              "date": "2026-12-10",
+              "excerpt": "Try JustWatch. Set your country and search the show. It\u2019ll tell you where it\u2019s streaming now and whether it\u2019s included with a subscription or costs extra. All you need is the title.\n\n If you use Google TV, its Continue Watching row can take you back to your episode in supported apps.\n\n I built NextWatchTV to find new shows on the services you already have. You can look up where a specific show is ",
+              "score": 1,
+              "url": "https://reddit.com/r/Just_Apps/comments/1ybrj6j/comment/19tw3i7heexy8/"
+            },
+            {
+              "author": "watch_mode",
+              "date": "2026-12-19",
+              "excerpt": "You're basically looking for two things together: a universal search index that tracks catalog changes across services, and a watchlist tied to the services you actually pay for. JustWatch and Reelgood both handle that well, and Google TV's Continue Watching works nicely if you mostly watch on one d",
+              "score": 1,
+              "url": "https://reddit.com/r/Just_Apps/comments/1ybrj6j/comment/19udbuzajbk2s/"
+            }
+          ]
+        },
+        "published_at": "2026-12-03",
+        "relevance_hint": 0.4,
+        "snippet": "Try JustWatch. Set your country and search the show. It\u2019ll tell you where it\u2019s streaming now and whether it\u2019s included with a subscription or costs extra. All you need is the title. If you use Google TV, its Continue Watching row can take you back to your episode in supported apps. I built NextWatchTV to find new shows on the services you already have. You can look up where a specific show is You're basically looking for two things together: a universal search index that tracks catalog changes across services, and a watchlist tied to the services you actually pay for. JustWatch and Reelgood both handle that well, and Google TV's Continue Watching works nicely if you mostly watch on...",
+        "source": "reddit",
+        "source_quality": 0.6,
+        "title": "I can never remember which service has the show I\u2019m watching. What\u2019s the best tv tracking app for this?",
+        "url": "https://www.reddit.com/r/Just_Apps/comments/1ybrj6j/i_can_never_remember_which_service_has_the_show/",
+        "why_relevant": "Reddit global search"
+      },
+      {
+        "body": "Best App or any other suggestions\nI\u2019m new here, so I apologize if this has already been addressed. My family suffered a total loss house fire back in February. After a long battle with the insurance company we are finally able to start to rebuild. With that, I now have to design an entire house from the ground up. I have architectural plans. Is there an app that you would recommend to help me design each room with the concept I have in my mind? I don\u2019t mind paying for one if it is the best and easy to use for someone who is not",
+        "container": "InteriorDesignAdvice",
+        "date_confidence": "high",
+        "engagement": {
+          "num_comments": 2,
+          "score": 1
+        },
+        "engagement_score": 42,
+        "freshness": 51,
+        "item_id": "R2",
+        "local_rank_score": 0.2865,
+        "local_relevance": 0.18,
+        "metadata": {
+          "comment_insights": [],
+          "top_comments": []
+        },
+        "published_at": "2026-12-07",
+        "relevance_hint": 0.32,
+        "snippet": "I\u2019m new here, so I apologize if this has already been addressed. My family suffered a total loss house fire back in February. After a long battle with the insurance company we are finally able to start to rebuild. With that, I now have to design an entire house from the ground up. I have architectural plans. Is there an app that you would recommend to help me design each room with the concept I ha",
+        "source": "reddit",
+        "source_quality": 0.6,
+        "title": "Best App or any other suggestions",
+        "url": "https://www.reddit.com/r/InteriorDesignAdvice/comments/1yfi5wa/best_app_or_any_other_suggestions/",
+        "why_relevant": "Reddit global search"
+      }
+    ]
+  },
+  "provider_runtime": {
+    "planner_model": "google/gemini-flash-2.0",
+    "reasoning_provider": "openrouter",
+    "rerank_model": "google/gemini-flash-2.0",
+    "x_search_backend": "bird"
+  },
+  "query_plan": {
+    "cluster_mode": "none",
+    "freshness_mode": "evergreen_ok",
+    "intent": "concept",
+    "notes": [
+      "fallback-plan (LLM error: HTTPError)"
+    ],
+    "raw_topic": "\"is there an app that\" \"pay\"",
+    "source_weights": {
+      "hackernews": 0.5,
+      "reddit": 0.5
+    },
+    "subqueries": [
+      {
+        "label": "primary",
+        "ranking_query": "What recent evidence from the last 30 days is most relevant to \"is there an app that\" \"pay\", especially about \"is there app that\" \"pay\"?",
+        "search_query": "\"is there app that\" \"pay\"",
+        "sources": [
+          "reddit",
+          "hackernews"
+        ],
+        "weight": 1.0
+      }
+    ]
+  },
+  "range_from": "2026-12-01",
+  "range_to": "2026-12-31",
+  "ranked_candidates": [
+    {
+      "candidate_id": "https://reddit.com/r/just_apps/comments/1ybrj6j/i_can_never_remember_which_service_has_the_show",
+      "cluster_id": "cluster-1",
+      "engagement": 100,
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 43,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 40,
+      "item_id": "R1",
+      "local_relevance": 0.28,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "R1",
+            "native_rank": 1,
+            "source": "reddit",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:reddit": 1
+      },
+      "rerank_score": 9.200000000000003,
+      "rrf_score": 0.00819672131147541,
+      "snippet": "Try JustWatch. Set your country and search the show. It\u2019ll tell you where it\u2019s streaming now and whether it\u2019s included with a subscription or costs extra. All you need is the title. If you use Google TV, its Continue Watching row can take you back to your episode in supported apps. I built NextWatchTV to find new shows on the services you already have. You can look up where a specific show is You're basically looking for two things together: a universal search index that tracks catalog changes across services, and a watchlist tied to the services you actually pay for. JustWatch and Reelgood both handle that well, and Google TV's Continue Watching works nicely if you mostly watch on...",
+      "source": "reddit",
+      "source_items": [
+        {
+          "body": "I can never remember which service has the show I\u2019m watching. What\u2019s the best tv tracking app for this?\nHey everyone. So I pay for way too many streaming services and I still end up Googling \"where can I watch [show]\" like every other day. It's embarrassing. Last week I was three episodes into something, closed the app, and then genuinely could not remember if it was Netflix or Paramount or what. Spent longer looking for it than actually watching.\n\nIs there an app that just tracks this? Not a watchlist where I manually add stuff, more something that knows what's on which service and ideally follow\nTry JustWatch. Set your country and search the show. It\u2019ll tell you where it\u2019s streaming now and whether it\u2019s included with a subscription or costs extra. All you need is the title.\n\n If you use Google TV, its Continue Watching row can take you back to your episode in supported apps.\n\n I built NextWatchTV to find new shows on the services you already have. You can look up where a specific show is You're basically looking for two things together: a universal search index that tracks catalog changes across services, and a watchlist tied to the services you actually pay for. JustWatch and Reelgood both handle that well, and Google TV's Continue Watching works nicely if you mostly watch on one d",
+          "container": "Just_Apps",
+          "date_confidence": "high",
+          "engagement": {
+            "num_comments": 3,
+            "score": 3
+          },
+          "engagement_score": 100,
+          "freshness": 43,
+          "item_id": "R1",
+          "local_rank_score": 0.38950000000000007,
+          "local_relevance": 0.28,
+          "metadata": {
+            "comment_insights": [
+              "Try JustWatch. Set your country and search the show.",
+              "You're basically looking for two things together: a universal search index that tracks catalog changes across services, and a watchlist tied to the se..."
+            ],
+            "top_comments": [
+              {
+                "author": "Burrlife55",
+                "date": "2026-12-10",
+                "excerpt": "Try JustWatch. Set your country and search the show. It\u2019ll tell you where it\u2019s streaming now and whether it\u2019s included with a subscription or costs extra. All you need is the title.\n\n If you use Google TV, its Continue Watching row can take you back to your episode in supported apps.\n\n I built NextWatchTV to find new shows on the services you already have. You can look up where a specific show is ",
+                "score": 1,
+                "url": "https://reddit.com/r/Just_Apps/comments/1ybrj6j/comment/19tw3i7heexy8/"
+              },
+              {
+                "author": "watch_mode",
+                "date": "2026-12-19",
+                "excerpt": "You're basically looking for two things together: a universal search index that tracks catalog changes across services, and a watchlist tied to the services you actually pay for. JustWatch and Reelgood both handle that well, and Google TV's Continue Watching works nicely if you mostly watch on one d",
+                "score": 1,
+                "url": "https://reddit.com/r/Just_Apps/comments/1ybrj6j/comment/19udbuzajbk2s/"
+              }
+            ]
+          },
+          "published_at": "2026-12-03",
+          "relevance_hint": 0.4,
+          "snippet": "Try JustWatch. Set your country and search the show. It\u2019ll tell you where it\u2019s streaming now and whether it\u2019s included with a subscription or costs extra. All you need is the title. If you use Google TV, its Continue Watching row can take you back to your episode in supported apps. I built NextWatchTV to find new shows on the services you already have. You can look up where a specific show is You're basically looking for two things together: a universal search index that tracks catalog changes across services, and a watchlist tied to the services you actually pay for. JustWatch and Reelgood both handle that well, and Google TV's Continue Watching works nicely if you mostly watch on...",
+          "source": "reddit",
+          "source_quality": 0.6,
+          "title": "I can never remember which service has the show I\u2019m watching. What\u2019s the best tv tracking app for this?",
+          "url": "https://www.reddit.com/r/Just_Apps/comments/1ybrj6j/i_can_never_remember_which_service_has_the_show/",
+          "why_relevant": "Reddit global search"
+        }
+      ],
+      "source_quality": 0.6,
+      "sources": [
+        "reddit"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "I can never remember which service has the show I\u2019m watching. What\u2019s the best tv tracking app for this?",
+      "url": "https://www.reddit.com/r/Just_Apps/comments/1ybrj6j/i_can_never_remember_which_service_has_the_show/"
+    },
+    {
+      "candidate_id": "https://reddit.com/r/interiordesignadvice/comments/1yfi5wa/best_app_or_any_other_suggestions",
+      "cluster_id": "cluster-2",
+      "engagement": 42,
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 51,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 40,
+      "item_id": "R2",
+      "local_relevance": 0.18,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "R2",
+            "native_rank": 2,
+            "source": "reddit",
+            "subquery_label": "primary"
+          }
+        ]
+      },
+      "native_ranks": {
+        "primary:reddit": 2
+      },
+      "rerank_score": 3.8000000000000007,
+      "rrf_score": 0.008064516129032258,
+      "snippet": "I\u2019m new here, so I apologize if this has already been addressed. My family suffered a total loss house fire back in February. After a long battle with the insurance company we are finally able to start to rebuild. With that, I now have to design an entire house from the ground up. I have architectural plans. Is there an app that you would recommend to help me design each room with the concept I ha",
+      "source": "reddit",
+      "source_items": [
+        {
+          "body": "Best App or any other suggestions\nI\u2019m new here, so I apologize if this has already been addressed. My family suffered a total loss house fire back in February. After a long battle with the insurance company we are finally able to start to rebuild. With that, I now have to design an entire house from the ground up. I have architectural plans. Is there an app that you would recommend to help me design each room with the concept I have in my mind? I don\u2019t mind paying for one if it is the best and easy to use for someone who is not",
+          "container": "InteriorDesignAdvice",
+          "date_confidence": "high",
+          "engagement": {
+            "num_comments": 2,
+            "score": 1
+          },
+          "engagement_score": 42,
+          "freshness": 51,
+          "item_id": "R2",
+          "local_rank_score": 0.2865,
+          "local_relevance": 0.18,
+          "metadata": {
+            "comment_insights": [],
+            "top_comments": []
+          },
+          "published_at": "2026-12-07",
+          "relevance_hint": 0.32,
+          "snippet": "I\u2019m new here, so I apologize if this has already been addressed. My family suffered a total loss house fire back in February. After a long battle with the insurance company we are finally able to start to rebuild. With that, I now have to design an entire house from the ground up. I have architectural plans. Is there an app that you would recommend to help me design each room with the concept I ha",
+          "source": "reddit",
+          "source_quality": 0.6,
+          "title": "Best App or any other suggestions",
+          "url": "https://www.reddit.com/r/InteriorDesignAdvice/comments/1yfi5wa/best_app_or_any_other_suggestions/",
+          "why_relevant": "Reddit global search"
+        }
+      ],
+      "source_quality": 0.6,
+      "sources": [
+        "reddit"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "Best App or any other suggestions",
+      "url": "https://www.reddit.com/r/InteriorDesignAdvice/comments/1yfi5wa/best_app_or_any_other_suggestions/"
+    }
+  ],
+  "topic": "\"is there an app that\" \"pay\"",
+  "warnings": [
+    "Evidence is thin for this topic."
+  ]
+}
